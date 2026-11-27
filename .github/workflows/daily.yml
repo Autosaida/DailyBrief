@@ -38,8 +38,9 @@ on:
     # saw the BJ 08-10 stretch get fully swallowed multiple times. Two
     # triggers per hour gives ~95% per-window coverage, and the gate's
     # catchup branch handles the residual misses by allowing a build any
-    # time after `earliest REPORT_HOUR - 1` if today's report is still
-    # absent from gh-pages.
+    # time at or after `earliest REPORT_HOUR` if today's report is still
+    # absent from gh-pages. Once today's report is published, subsequent
+    # triggers (including the second cron in the same hour) self-suppress.
     - cron: '7 * * * *'
     - cron: '37 * * * *'
   workflow_dispatch:
@@ -89,12 +90,19 @@ jobs:
 
           # Hour match: comma-separated list of integers (0-23).
           hour_match=false
+          hour_count=0
+          earliest_hour=99
           IFS=',' read -ra HLIST <<< "$HOURS_VAL"
           for h in "${HLIST[@]}"; do
             h_trim="${h// /}"
-            if [ "$NOW_HOUR" = "$h_trim" ]; then
+            [ -z "$h_trim" ] && continue
+            h_num=$((10#$h_trim))
+            hour_count=$((hour_count + 1))
+            if [ "$h_num" -lt "$earliest_hour" ]; then
+              earliest_hour=$h_num
+            fi
+            if [ "$NOW_HOUR" -eq "$h_num" ]; then
               hour_match=true
-              break
             fi
           done
 
@@ -106,6 +114,7 @@ jobs:
             IFS=',' read -ra DLIST <<< "$DAYS_VAL"
             for d in "${DLIST[@]}"; do
               d_trim="${d// /}"
+              [ -z "$d_trim" ] && continue
               if [[ "$d_trim" == *-* ]]; then
                 start="${d_trim%-*}"
                 end="${d_trim#*-}"
@@ -122,57 +131,89 @@ jobs:
             done
           fi
 
-          # Catchup branch — covers GitHub Actions silently dropping scheduled
-          # triggers (which happens to ~30% of cron runs, especially at the
-          # exact target hour). Fires when:
-          #   1. day matches AND
-          #   2. exact hour didn't match AND
-          #   3. we're past today's earliest REPORT_HOUR AND
-          #   4. today's report doesn't yet exist on gh-pages
-          # Once today's report is published, this branch self-suppresses on
-          # subsequent gate runs — no double-builds per day.
-          catchup_match=false
-          if [ "$day_match" = "true" ] && [ "$hour_match" = "false" ]; then
-            earliest_hour=99
-            for h in "${HLIST[@]}"; do
-              h_trim="${h// /}"
-              if [ "$h_trim" -lt "$earliest_hour" ]; then
-                earliest_hour=$h_trim
-              fi
-            done
-            # Tolerate 1h early: if BJ 07:XX is the only trigger before BJ
-            # 08:00 gets swallowed, we'd rather fire slightly early than
-            # not at all. earliest_hour=0 edge case: don't go negative.
-            catchup_threshold=$earliest_hour
-            if [ "$earliest_hour" -gt 0 ]; then
-              catchup_threshold=$((earliest_hour - 1))
+          if [ "$day_match" != "true" ]; then
+            echo "✗ Day-of-week mismatch (dow=$NOW_DOW, REPORT_DAYS='$DAYS_VAL') — skipping"
+            echo "should-run=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          TODAY=$(TZ="$TZ_VAL" date +%Y-%m-%d)
+
+          # Helper: check whether today's report already exists on gh-pages.
+          # Returns HTTP status code (404 = missing, 200 = exists).
+          check_today_report() {
+            local check_url="https://api.github.com/repos/${GITHUB_REPOSITORY}/contents/${TODAY}/${TODAY}.html?ref=gh-pages"
+            curl -s -o /dev/null -w "%{http_code}" \
+              -H "Authorization: Bearer ${GH_TOKEN}" \
+              -H "Accept: application/vnd.github+json" \
+              -H "X-GitHub-Api-Version: 2022-11-28" \
+              "$check_url" || echo "000"
+          }
+
+          if [ "$hour_count" -le 1 ]; then
+            # Single daily schedule (e.g. REPORT_HOUR=8):
+            # Never fire before earliest_hour, and run at most once per day.
+            # Covers both exact-hour runs (:07 / :37) and later catchup runs if
+            # GitHub Actions drops the target-hour cron(s).
+            if [ "$NOW_HOUR" -lt "$earliest_hour" ]; then
+              echo "✗ Before target hour ($NOW_HOUR < $earliest_hour) — skipping"
+              echo "should-run=false" >> "$GITHUB_OUTPUT"
+              exit 0
             fi
-            if [ "$NOW_HOUR" -ge "$catchup_threshold" ]; then
-              TODAY=$(TZ="$TZ_VAL" date +%Y-%m-%d)
-              CHECK_URL="https://api.github.com/repos/${GITHUB_REPOSITORY}/contents/${TODAY}/${TODAY}.html?ref=gh-pages"
-              HTTP_CODE=$(curl -s -o /dev/null -w "%{http_code}" \
+
+            HTTP_CODE=$(check_today_report)
+            if [ "$HTTP_CODE" = "404" ]; then
+              if [ "$hour_match" = "true" ]; then
+                echo "✓ Match (today's report $TODAY not yet published) — proceeding to build"
+              else
+                echo "✓ Catchup (today's report $TODAY missing from gh-pages) — proceeding to build"
+              fi
+              echo "should-run=true" >> "$GITHUB_OUTPUT"
+            elif [ "$HTTP_CODE" = "200" ]; then
+              echo "✗ Already published today ($TODAY) — skipping duplicate trigger"
+              echo "should-run=false" >> "$GITHUB_OUTPUT"
+            else
+              echo "✗ Unexpected GitHub API status (HTTP $HTTP_CODE) — skipping; next cron will retry"
+              echo "should-run=false" >> "$GITHUB_OUTPUT"
+            fi
+          else
+            # Multi-hour schedule (e.g. REPORT_HOUR="8,18"):
+            # - On an exact hour match, deduplicate the :07 and :37 triggers by
+            #   checking whether gh-pages already has a commit in this hour.
+            # - Outside exact hours (at or after earliest_hour), catch up only if
+            #   today's report is still completely absent from gh-pages.
+            if [ "$hour_match" = "true" ]; then
+              LAST_COMMIT_ISO=$(curl -s \
                 -H "Authorization: Bearer ${GH_TOKEN}" \
                 -H "Accept: application/vnd.github+json" \
                 -H "X-GitHub-Api-Version: 2022-11-28" \
-                "$CHECK_URL" || echo "000")
-              if [ "$HTTP_CODE" = "404" ]; then
-                echo "↻ Catchup: today's report ($TODAY) missing from gh-pages — recovering"
-                catchup_match=true
-              else
-                echo "Catchup check: today's report exists (HTTP $HTTP_CODE) — no action"
+                "https://api.github.com/repos/${GITHUB_REPOSITORY}/commits/gh-pages" \
+                | jq -r '.commit.committer.date // empty' 2>/dev/null || true)
+              LAST_COMMIT_SLOT=""
+              if [ -n "$LAST_COMMIT_ISO" ]; then
+                LAST_COMMIT_SLOT=$(TZ="$TZ_VAL" date -d "$LAST_COMMIT_ISO" '+%Y-%m-%d %-H' 2>/dev/null || true)
               fi
+              NOW_SLOT="${TODAY} ${NOW_HOUR}"
+              if [ "$LAST_COMMIT_SLOT" = "$NOW_SLOT" ]; then
+                echo "✗ Already built during this hour ($NOW_SLOT) — skipping duplicate cron"
+                echo "should-run=false" >> "$GITHUB_OUTPUT"
+              else
+                echo "✓ Match ($NOW_SLOT) — proceeding to build"
+                echo "should-run=true" >> "$GITHUB_OUTPUT"
+              fi
+            elif [ "$NOW_HOUR" -ge "$earliest_hour" ]; then
+              HTTP_CODE=$(check_today_report)
+              if [ "$HTTP_CODE" = "404" ]; then
+                echo "✓ Catchup (today's report $TODAY missing from gh-pages) — proceeding to build"
+                echo "should-run=true" >> "$GITHUB_OUTPUT"
+              else
+                echo "✗ Catchup check: today's report exists or unavailable (HTTP $HTTP_CODE) — skipping"
+                echo "should-run=false" >> "$GITHUB_OUTPUT"
+              fi
+            else
+              echo "✗ Before earliest target hour ($NOW_HOUR < $earliest_hour) — skipping"
+              echo "should-run=false" >> "$GITHUB_OUTPUT"
             fi
-          fi
-
-          if [ "$hour_match" = "true" ] && [ "$day_match" = "true" ]; then
-            echo "✓ Match — proceeding to build"
-            echo "should-run=true" >> "$GITHUB_OUTPUT"
-          elif [ "$catchup_match" = "true" ]; then
-            echo "✓ Catchup — proceeding to build"
-            echo "should-run=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "✗ No match — skipping (hour=$hour_match day=$day_match catchup=$catchup_match)"
-            echo "should-run=false" >> "$GITHUB_OUTPUT"
           fi
 
   build:
