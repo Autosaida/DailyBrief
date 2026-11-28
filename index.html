@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>区块链每日论文追踪 · 2026-11-28</title>
+<title>区块链每日论文追踪 · 2026-11-29</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -379,7 +379,7 @@
   <header>
     <div>
       <h1>区块链每日论文追踪</h1>
-      <p class="subtitle">2026年11月28日周六 <span class="model-subtle" title="当日生成所用大模型">· openai-gemini-3.6-flash</span></p>
+      <p class="subtitle">2026年11月29日周日 <span class="model-subtle" title="当日生成所用大模型">· openai-gemini-3.6-flash</span></p>
     </div>
     <a class="archive-link" href="./archive.html">← 历史归档</a>
   </header>
@@ -391,11 +391,11 @@
     </button>
     <button class="primary-tab" data-tab="venues" role="tab" aria-selected="false">
       会议 / 期刊正式发表论文
-      <span class="tab-badge">0</span>
+      <span class="tab-badge">1</span>
     </button>
     <button class="primary-tab" data-tab="news" role="tab" aria-selected="false">
       安全与行业快讯
-      <span class="tab-badge">15</span>
+      <span class="tab-badge">10</span>
     </button>
   </nav>
 
@@ -406,9 +406,9 @@
     <span class="stat-pill">去噪过滤 <strong>0</strong> 篇</span>
     <span class="stat-pill">关键词 <strong>blockchain / smart contract / defi</strong></span>
   </div>
-  <div class="date-notice">查询日期：<code>2026-11-27</code>（arXiv OAI-PMH <code>set=cs</code> 全量增量检索，含新投稿与版本更新）</div>
+  <div class="date-notice">查询日期：<code>2026-11-28</code>（arXiv OAI-PMH <code>set=cs</code> 全量增量检索，含新投稿与版本更新）</div>
   <div class="paper-list">
-    <div class="empty-state">前一天（2026-11-27）无新投稿：可能由于 arXiv 当日无匹配投稿、节假日休刊或索引延迟（数量：0）。</div>
+    <div class="empty-state">前一天（2026-11-28）无新投稿：由于周末 arXiv 通常休刊不发布新公告（数量：0）。</div>
   </div>
   
   </section>
@@ -416,14 +416,35 @@
   <section class="tab-panel" id="panel-venues" role="tabpanel">
     <div class="stats-row">
     <span class="stat-pill">追踪会议 / 期刊 <strong>68</strong> 个</span>
-    <span class="stat-pill">新入库候选 <strong>0</strong> 篇</span>
-    <span class="stat-pill">保留 <strong>0</strong> 篇</span>
+    <span class="stat-pill">新入库候选 <strong>1</strong> 篇</span>
+    <span class="stat-pill">保留 <strong>1</strong> 篇</span>
     <span class="stat-pill">去噪过滤 <strong>0</strong> 篇</span>
   </div>
-  <div class="date-notice">查询 OpenAlex 入库日期：<code>2026-11-27</code></div>
-  
+  <div class="date-notice">查询 OpenAlex 入库日期：<code>2026-11-28</code></div>
+  <div class="subtab-bar" id="venueSubtabBar">
+  <button class="subtab-btn active" data-venue-filter="ALL">全部 (1)</button>
+  <button class="subtab-btn" data-venue-filter="TDSC">TDSC (1)</button>
+</div>
   <div class="paper-list" id="venuePaperList">
-    <div class="empty-state">前一天（2026-11-27）在追踪的 68 个会议与期刊中无新入库论文（数量：0）。</div>
+    <article class="paper-card venue-card" data-venue="TDSC">
+  <div class="paper-meta-row">
+    <span class="tag tag-venue-ccfa">TDSC · CCF-A</span>
+    <span class="tag tag-topic">智能合约重入漏洞检测</span>
+    <span class="paper-id">2026-01-01</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://doi.org/10.1109/tdsc.2026.3758224" target="_blank" rel="noopener noreferrer">面向量化指导安全的复杂智能合约重入漏洞检测框架</a>
+  </h3>
+  <div class="paper-title-en">Toward Quantification-Guided Security: A Reentrancy Detection Framework for Complex Smart Contracts</div>
+  <div class="paper-authors"><span class="authors-label">作者：</span>Binqin Lu (Jiangsu University), Huijuan Zhu (Jiangsu University), Yi Wang (Jiangsu University), Sheng Gao (Central University of Finance and Economics), Lu Liu (University of Exeter)</div>
+  <div class="paper-comment"><span class="comment-label">出处：</span>IEEE Transactions on Dependable and Secure Computing · 发表 2026-01-01 · 入库 2026-11-28</div>
+  <p class="paper-summary">针对复杂智能合约中重入漏洞隐蔽性强、检测难度大的痛点，提出一种量化指导的重入漏洞检测框架。该框架通过结合代码静态分析与动态评估技术，构建了针对控制流与状态变迁的量化评估模型，有效提升对多合约交互及复杂重入场景的检测能力，显著降低安全分析中的误报率与漏报率。</p>
+  <ul class="highlights"><li>提出基于量化指导的智能合约重入漏洞检测框架</li><li>针对复杂与多合约交互场景提升重入漏洞检测准确率</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://doi.org/10.1109/tdsc.2026.3758224" target="_blank" rel="noopener noreferrer">DOI 论文页 ↗</a>
+    
+  </div>
+</article>
   </div>
   
   </section>
@@ -431,67 +452,50 @@
   <section class="tab-panel" id="panel-news" role="tabpanel">
     <div class="stats-row">
     <span class="stat-pill">监控信源 <strong>21</strong> 个</span>
-    <span class="stat-pill">前日候选 <strong>20</strong> 条</span>
-    <span class="stat-pill">保留 <strong>15</strong> 条</span>
-    <span class="stat-pill">去噪过滤 <strong>5</strong> 条</span>
+    <span class="stat-pill">前日候选 <strong>16</strong> 条</span>
+    <span class="stat-pill">保留 <strong>10</strong> 条</span>
+    <span class="stat-pill">去噪过滤 <strong>6</strong> 条</span>
   </div>
-  <div class="date-notice">查询发布日期：<code>2026-11-27</code>（覆盖链上攻击事件、安全情报机构、核心协议研究论坛与主流行业媒体）</div>
+  <div class="date-notice">查询发布日期：<code>2026-11-28</code>（覆盖链上攻击事件、安全情报机构、核心协议研究论坛与主流行业媒体）</div>
   <div class="subtab-bar" id="newsSubtabBar">
-  <button class="subtab-btn active" data-news-filter="ALL">全部 (15)</button>
+  <button class="subtab-btn active" data-news-filter="ALL">全部 (10)</button>
   <button class="subtab-btn" data-news-filter="安全事件与情报">安全事件与情报 (2)</button>
-  <button class="subtab-btn" data-news-filter="安全与协议研究">安全与协议研究 (5)</button>
-  <button class="subtab-btn" data-news-filter="行业与监管动态">行业与监管动态 (8)</button>
+  <button class="subtab-btn" data-news-filter="安全与协议研究">安全与协议研究 (6)</button>
+  <button class="subtab-btn" data-news-filter="行业与监管动态">行业与监管动态 (2)</button>
 </div>
   <div class="paper-list" id="newsItemList">
     <article class="paper-card news-card" data-news-section="安全事件与情报">
   <div class="paper-meta-row">
     <span class="tag tag-sec-alert">安全事件与情报</span>
-    <span class="tag tag-topic">安全事件</span>
-    <span class="tag tag-cat">The Defiant</span>
-    <span class="paper-id">2026-11-27</span>
+    <span class="tag tag-topic">黑客攻击</span>
+    <span class="tag tag-cat">CoinDesk</span>
+    <span class="paper-id">2026-11-28</span>
   </div>
   <h3 class="paper-title-zh">
-    <a href="https://thedefiant.io/news/hacks/chainflip-tallies-hack-losses-payout-plan-still-pending" target="_blank" rel="noopener noreferrer">跨链协议 Chainflip 清算金库被盗损失，拟通过 SwapKit 恢复交易</a>
+    <a href="https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it" target="_blank" rel="noopener noreferrer">Bybit 已完成 14 亿美元被盗案内部复盘报告但不对外公开</a>
   </h3>
-  <div class="paper-title-en">Chainflip Tallies Hack Losses, Payout Plan Still Pending</div>
-  <p class="paper-summary">跨链交易协议 Chainflip 在经历 11 月金库盗窃事件后正在统计最终损失并拟定赔付方案。在主协议暂停期间，Chainflip 计划将新交易路由至 SwapKit 处理，以在赔偿细节敲定前维持基本交易功能。</p>
-  <ul class="highlights"><li>协议维持暂停状态，交易路由至 SwapKit</li><li>损失清算中，赔偿方案仍在拟定</li></ul>
+  <div class="paper-title-en">Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.</div>
+  <p class="paper-summary">针对涉案金额达 14 亿美元的黑客攻击事件，加密交易所 Bybit 表示已完成内部取证与复盘报告，但出于安全考量决定不对外公开细节。其首席技术官 Rockman Zhang 表示，透露过多技术细节可能会为黑客攻击其他平台提供可乘之机。</p>
+  <ul class="highlights"><li>14 亿美元黑客攻击案内部取证报告已完成</li><li>官方以避免暴露潜在漏洞为由拒绝公开报告细节</li></ul>
   <div class="paper-actions">
-    <a class="btn-link" href="https://thedefiant.io/news/hacks/chainflip-tallies-hack-losses-payout-plan-still-pending" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+    <a class="btn-link" href="https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
   </div>
 </article>
 <article class="paper-card news-card" data-news-section="安全事件与情报">
   <div class="paper-meta-row">
     <span class="tag tag-sec-alert">安全事件与情报</span>
-    <span class="tag tag-topic">链上攻击</span>
-    <span class="tag tag-cat">DeFiLlama Hacks</span>
-    <span class="paper-id">2026-11-27</span>
+    <span class="tag tag-topic">资金流动风险</span>
+    <span class="tag tag-cat">The Defiant</span>
+    <span class="paper-id">2026-11-28</span>
   </div>
   <h3 class="paper-title-zh">
-    <a href="https://defillama.com/hacks" target="_blank" rel="noopener noreferrer">DeFi 协议 Atoshi Bridge 遭部署者私钥泄露攻击，损失 6.03 万美元</a>
+    <a href="https://thedefiant.io/news/defi/dolomite-s-usd1-liquidity-thins-after-24-6m-withdrawn" target="_blank" rel="noopener noreferrer">Dolomite 以太坊借贷池遭遇 2460 万美元提现致流动性紧缩</a>
   </h3>
-  <div class="paper-title-en">[Hack] Atoshi Bridge ($60.3K · Ethereum)</div>
-  <p class="paper-summary">以太坊链上 DeFi 协议 Atoshi Bridge 因部署者私钥泄露（Deployer Key Compromised）遭到攻击。本次安全事件导致协议损失约 6.03 万美元，目前已被确定为私钥妥协类攻击事件。</p>
-  <ul class="highlights"><li>Atoshi Bridge 部署者私钥泄露导致攻击</li><li>以太坊链上资金损失约 6.03 万美元</li></ul>
+  <div class="paper-title-en">Dolomite’s USD1 Liquidity Thins After 24.6M Withdrawn</div>
+  <p class="paper-summary">DeFi 借贷协议 Dolomite 在以太坊上的借贷合约遭遇 2460 万美元提现，导致 USD1 流动性被大幅抽干，合约仅剩约 4.55 万枚 USD1。受此影响，该池 USD1 的市场借贷利率飙升至接近 35% APY。</p>
+  <ul class="highlights"><li>2460 万美元提款导致池内仅存约 4.55 万 USD1</li><li>USD1 借贷年化利率升至接近 35%</li></ul>
   <div class="paper-actions">
-    <a class="btn-link" href="https://defillama.com/hacks" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
-  </div>
-</article>
-<article class="paper-card news-card" data-news-section="安全与协议研究">
-  <div class="paper-meta-row">
-    <span class="tag tag-sec-research">安全与协议研究</span>
-    <span class="tag tag-topic">密码学安全</span>
-    <span class="tag tag-cat">The Block</span>
-    <span class="paper-id">2026-11-27</span>
-  </div>
-  <h3 class="paper-title-zh">
-    <a href="https://www.theblock.co/news/ecosystems/2026-11-27-ai-math-breakthroughs-revive-bitcoin-security-fears-but-practical-threat-remains-unproven-k33-447549" target="_blank" rel="noopener noreferrer">K33：人工智能数学突破引发比特币安全隐忧，但实际威胁未证定</a>
-  </h3>
-  <div class="paper-title-en">AI math breakthroughs revive Bitcoin security fears, but practical threat remains unproven: K33</div>
-  <p class="paper-summary">加密研究机构 K33 报告指出，虽然近期 AI 在数学领域的突破再次引发了对比特币底层密码学安全的担忧，但目前尚无证据表明这些突破能够破译比特币的算法。K33 呼吁行业密切关注 AI 技术对密码学的潜在影响。</p>
-  <ul class="highlights"><li>尚无证据表明 AI 已对比特币密码学构成实质破译</li><li>K33 建议行业密切关注 AI 数学突破的发展轨迹</li></ul>
-  <div class="paper-actions">
-    <a class="btn-link" href="https://www.theblock.co/news/ecosystems/2026-11-27-ai-math-breakthroughs-revive-bitcoin-security-fears-but-practical-threat-remains-unproven-k33-447549" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+    <a class="btn-link" href="https://thedefiant.io/news/defi/dolomite-s-usd1-liquidity-thins-after-24-6m-withdrawn" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
   </div>
 </article>
 <article class="paper-card news-card" data-news-section="安全与协议研究">
@@ -499,253 +503,194 @@
     <span class="tag tag-sec-research">安全与协议研究</span>
     <span class="tag tag-topic">EIP 提案</span>
     <span class="tag tag-cat">Ethereum Magicians</span>
-    <span class="paper-id">2026-11-27</span>
+    <span class="paper-id">2026-11-28</span>
   </div>
   <h3 class="paper-title-zh">
-    <a href="https://ethereum-magicians.org/t/erc-8519-post-quantum-validator-and-builder-keystore/30525" target="_blank" rel="noopener noreferrer">以太坊社区提出 ERC-8519：定义验证者与构建者后量子 Keystore</a>
+    <a href="https://ethereum-magicians.org/t/draft-erc-cryptographic-proof-attachment-standard/30541" target="_blank" rel="noopener noreferrer">以太坊社区提出加密证明附加标准草案 ERC-XXXX</a>
   </h3>
-  <div class="paper-title-en">ERC-8519: Post-Quantum Validator and Builder Keystore</div>
-  <p class="paper-summary">Ethereum Magicians 社区提出 ERC-8519 提案，旨在规范以太坊验证者与区块构建者的后量子密钥存储库（Keystore）标准，为以太坊底层抵御量子计算威胁提供基础密钥管理架构。</p>
-  <ul class="highlights"><li>规范验证者与构建者的后量子 Keystore</li><li>为以太坊抗量子迁移提供标准架构</li></ul>
+  <div class="paper-title-en">Draft ERC: Cryptographic Proof Attachment Standard</div>
+  <p class="paper-summary">该草案定义了一个中立的通用链上接口（IERCXXXX），用于将链外生成的密码学证明绑定至任意 bytes32 资产，并将其组合为有界依赖的有向无环图（DAG）。该标准填补了现有证明标准缺乏统一局部 ABI 接口的空白，依赖上限设为 16 个。</p>
+  <ul class="highlights"><li>提供通用的链上接口用于附加密码学证明</li><li>支持构建有界依赖的有向无环图（DAG）</li></ul>
   <div class="paper-actions">
-    <a class="btn-link" href="https://ethereum-magicians.org/t/erc-8519-post-quantum-validator-and-builder-keystore/30525" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+    <a class="btn-link" href="https://ethereum-magicians.org/t/draft-erc-cryptographic-proof-attachment-standard/30541" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
   </div>
 </article>
 <article class="paper-card news-card" data-news-section="安全与协议研究">
   <div class="paper-meta-row">
     <span class="tag tag-sec-research">安全与协议研究</span>
-    <span class="tag tag-topic">密码学研究</span>
-    <span class="tag tag-cat">ethresear.ch</span>
-    <span class="paper-id">2026-11-27</span>
+    <span class="tag tag-topic">协议研究</span>
+    <span class="tag tag-cat">Ethereum Magicians</span>
+    <span class="paper-id">2026-11-28</span>
   </div>
   <h3 class="paper-title-zh">
-    <a href="https://ethresear.ch/t/stealth-addresses-after-secp256k1-falls-payer-clawback-signature-derived-keys-and-a-recovery-statement-for-erc-8441-outputs/26305" target="_blank" rel="noopener noreferrer">研究探讨后量子时代隐蔽地址安全性与 ERC-8441 修复方案</a>
+    <a href="https://ethereum-magicians.org/t/draft-erc-ai-cell-completeness-framework-accf-a-verifiable-expiring-state-of-ai-units-across-infrastructure-protocol-and-economic-conditions-with-rules-for-how-it-survives-change/30539" target="_blank" rel="noopener noreferrer">以太坊社区拟议 ACCF 框架提案以规范 AI 单元状态验证</a>
   </h3>
-  <div class="paper-title-en">Stealth addresses after secp256k1 falls: payer clawback, signature-derived keys, and a recovery statement for ERC-8441 outputs</div>
-  <p class="paper-summary">ethresear.ch 研讨显示，若 secp256k1 被量子破解，ERC-5564 隐蔽地址易被关联盗取。研究提出基于 ML-KEM 的 ERC-8441 方案，并引入付款人追回与签名衍生密钥机制，提升抗量子能力。</p>
-  <ul class="highlights"><li>指出 ERC-5564 在量子威胁下的暴露风险</li><li>引入基于 ML-KEM 的 ERC-8441 优化隐蔽地址</li></ul>
+  <div class="paper-title-en">Draft ERC: AI Cell Completeness Framework (ACCF) - a verifiable, expiring state of AI units across infrastructure, protocol and economic conditions, with rules for how it survives change</div>
+  <p class="paper-summary">以太坊论坛提出 AI 单元完整性框架（ACCF）标准草案，旨在定义链上 AI 代理或机器人等独立 AI 单元的可验证状态。该框架从基础设施运行、协议身份识别及经济自给自足三个维度设立规范，确保 AI 单元能在协议与环境变更中安全存续。</p>
+  <ul class="highlights"><li>建立 AI 代理跨基础设施与协议的可验证状态标准</li><li>从运行、身份及经济三个维度约束 AI 单元生命周期</li></ul>
   <div class="paper-actions">
-    <a class="btn-link" href="https://ethresear.ch/t/stealth-addresses-after-secp256k1-falls-payer-clawback-signature-derived-keys-and-a-recovery-statement-for-erc-8441-outputs/26305" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+    <a class="btn-link" href="https://ethereum-magicians.org/t/draft-erc-ai-cell-completeness-framework-accf-a-verifiable-expiring-state-of-ai-units-across-infrastructure-protocol-and-economic-conditions-with-rules-for-how-it-survives-change/30539" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="安全与协议研究">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-research">安全与协议研究</span>
+    <span class="tag tag-topic">以太坊升级</span>
+    <span class="tag tag-cat">The Defiant</span>
+    <span class="paper-id">2026-11-28</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://thedefiant.io/news/blockchains/buterin-backs-glamsterdam-gas-change-but-warns-against-rush" target="_blank" rel="noopener noreferrer">Vitalik 支持 Glamsterdam 的 Gas 规则变更但提醒勿操之过急</a>
+  </h3>
+  <div class="paper-title-en">Buterin Backs Glamsterdam Gas Change but Warns Against Rush</div>
+  <p class="paper-summary">以太坊核心开发者保留了带有争议的 Gas 规则改动，并将 Hoodi 测试网部署时间定于 12 月 15 日。Vitalik Buterin 表示支持相关变更，但建议开发者协助因依赖旧固定规则而受影响的应用进行平滑过渡。</p>
+  <ul class="highlights"><li>Hoodi 测试网部署定于 12 月 15 日</li><li>Vitalik 建议为受影响的应用提供过渡支持</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://thedefiant.io/news/blockchains/buterin-backs-glamsterdam-gas-change-but-warns-against-rush" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="安全与协议研究">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-research">安全与协议研究</span>
+    <span class="tag tag-topic">以太坊升级</span>
+    <span class="tag tag-cat">Ethereum Magicians</span>
+    <span class="paper-id">2026-11-28</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://ethereum-magicians.org/t/all-core-devs-consensus-acdc-193-december-10-2026/30538" target="_blank" rel="noopener noreferrer">以太坊共识层核心开发者第 193 次会议议程公布</a>
+  </h3>
+  <div class="paper-title-en">All Core Devs - Consensus (ACDC) #193, December 10, 2026</div>
+  <p class="paper-summary">以太坊共识层核心开发者（ACDC）第 193 次会议议程已公布，会议聚焦于 Glamsterdam 和 Hegotá 等以太坊后续网络升级提案及底层共识机制的最新进展。</p>
+  <ul class="highlights"><li>讨论重点包括 Glamsterdam 与 Hegotá 升级议题</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://ethereum-magicians.org/t/all-core-devs-consensus-acdc-193-december-10-2026/30538" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="安全与协议研究">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-research">安全与协议研究</span>
+    <span class="tag tag-topic">协议架构</span>
+    <span class="tag tag-cat">Vitalik Buterin</span>
+    <span class="paper-id">2026-11-28</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://vitalik.ca/general/2026/11/28/contra_scott_on_sura.html" target="_blank" rel="noopener noreferrer">Vitalik 发表《Contra Scott on SURA》探讨协议资源分配</a>
+  </h3>
+  <div class="paper-title-en">Contra Scott on SURA</div>
+  <p class="paper-summary">Vitalik Buterin 发文就 SURA 机制展开探讨，深入分析其在以太坊协议层资源分配方面的设计逻辑，探讨安全与效率的权衡，为底层资源定价与管理提供重要理论依据。</p>
+  <ul class="highlights"><li>Vitalik 深入探讨 SURA 机制与资源分配逻辑</li><li>分析协议安全性与系统运行效率的权衡</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://vitalik.ca/general/2026/11/28/contra_scott_on_sura.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
   </div>
 </article>
 <article class="paper-card news-card" data-news-section="安全与协议研究">
   <div class="paper-meta-row">
     <span class="tag tag-sec-research">安全与协议研究</span>
     <span class="tag tag-topic">后量子密码学</span>
-    <span class="tag tag-cat">ethresear.ch</span>
+    <span class="tag tag-cat">Ethereum Magicians</span>
     <span class="paper-id">2026-11-27</span>
   </div>
   <h3 class="paper-title-zh">
-    <a href="https://ethresear.ch/t/paths-to-post-quantum-execution-in-hegota-an-experimental-comparison/26304" target="_blank" rel="noopener noreferrer">ethresear.ch 探索以太坊 Hegotá 分叉的抗量子签名迁移路线</a>
+    <a href="https://ethereum-magicians.org/t/pq-cl-breakout-6-december-1-2026/30529" target="_blank" rel="noopener noreferrer">以太坊共识层后量子密码学讨论会 PQ-CL Breakout #6 举行</a>
   </h3>
-  <div class="paper-title-en">Paths to post-quantum execution in Hegotá: an experimental comparison</div>
-  <p class="paper-summary">以太坊研究员在 Hegotá 硬分叉背景下评估了账户迁移至抗量子密码学的路径。结合 EIP-8141、EIP-8298 及 EIP-8151，协议可支持自定义授权与无缝迁移，关键补充在于引入无状态基于哈希的签名方案 leanSPHINCS。</p>
-  <ul class="highlights"><li>探索 Hegotá 分叉下的以太坊抗量子迁移方案</li><li>拟结合 EIP-8141/8298/8151 并引入 leanSPHINCS 签名</li></ul>
+  <div class="paper-title-en">PQ-CL Breakout #6, December 1, 2026</div>
+  <p class="paper-summary">Ethereum Magicians 举行第 6 次共识层后量子密码学（PQ-CL）专题研讨会，重点围绕以太坊共识层抵御量子计算威胁的技术路径、密码学工程落地及相关共识规范演进展开讨论。</p>
+  <ul class="highlights"><li>聚焦以太坊共识层抗量子攻击技术方案</li><li>推进后量子密码学工程落地与规范演进</li></ul>
   <div class="paper-actions">
-    <a class="btn-link" href="https://ethresear.ch/t/paths-to-post-quantum-execution-in-hegota-an-experimental-comparison/26304" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
-  </div>
-</article>
-<article class="paper-card news-card" data-news-section="安全与协议研究">
-  <div class="paper-meta-row">
-    <span class="tag tag-sec-research">安全与协议研究</span>
-    <span class="tag tag-topic">EIP 提案研究</span>
-    <span class="tag tag-cat">ethresear.ch</span>
-    <span class="paper-id">2026-11-27</span>
-  </div>
-  <h3 class="paper-title-zh">
-    <a href="https://ethresear.ch/t/a-state-backed-validation-of-setcodefrom/26300" target="_blank" rel="noopener noreferrer">研究人员通过主网字节码验证 EIP-8298 并提出修订提案</a>
-  </h3>
-  <div class="paper-title-en">A state-backed validation of SETCODEFROM</div>
-  <p class="paper-summary">以太坊研究团队在主网字节码上对 EIP-8298（SETCODEFROM）草案进行测试，发现在极端情况下存在潜在风险。为此研究人员提出了两条新增规则以优化指令执行逻辑，确保账户模式切换时的协议安全性。</p>
-  <ul class="highlights"><li>针对主网字节码测试 EIP-8298 潜在极端风险</li><li>提出两条修订规则以提升智能合约账户安全性</li></ul>
-  <div class="paper-actions">
-    <a class="btn-link" href="https://ethresear.ch/t/a-state-backed-validation-of-setcodefrom/26300" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+    <a class="btn-link" href="https://ethereum-magicians.org/t/pq-cl-breakout-6-december-1-2026/30529" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
   </div>
 </article>
 <article class="paper-card news-card" data-news-section="行业与监管动态">
   <div class="paper-meta-row">
     <span class="tag tag-sec-industry">行业与监管动态</span>
-    <span class="tag tag-topic">基础设施</span>
+    <span class="tag tag-topic">行业动态</span>
     <span class="tag tag-cat">The Defiant</span>
-    <span class="paper-id">2026-11-27</span>
+    <span class="paper-id">2026-11-28</span>
   </div>
   <h3 class="paper-title-zh">
-    <a href="https://thedefiant.io/news/blockchains/layerzero-names-40-plus-validators-for-zero-launch" target="_blank" rel="noopener noreferrer">LayerZero 为 Zero 主网上线公布 40 多家初始验证节点阵容</a>
+    <a href="https://thedefiant.io/news/markets/world-liberty-says-binance-closed-wlfi-futures-bets" target="_blank" rel="noopener noreferrer">World Liberty 称 Binance 已平仓 WLFI 期货合约并引发结算争议</a>
   </h3>
-  <div class="paper-title-en">LayerZero Names 40-Plus Validators for Zero Launch</div>
-  <p class="paper-summary">跨链基础设施 LayerZero 宣布其 Zero 主网上线的首批 40 多家验证节点，其中包括 Kakao Pay、Broadridge 和 ZAN 等机构。LayerZero 官方质押平台最初会将每笔 ZRO 存款均分至各个启动验证节点。</p>
-  <ul class="highlights"><li>Kakao Pay、ZAN 等 40 多家机构成为首批验证者</li><li>ZRO 质押存款将在启动阶段均分至各个验证节点</li></ul>
+  <div class="paper-title-en">World Liberty Says Binance Closed WLFI Futures Bets</div>
+  <p class="paper-summary">项目方 World Liberty 表示 Binance 已强制平仓 WLFI 衍生品合约。部分交易者反映，原本处于盈利状态的合约头寸在强制平仓后被按亏损结算。目前 Binance 尚未公开说明具体的离场定价标准与结算机制。</p>
+  <ul class="highlights"><li>Binance 强制平仓 WLFI 衍生品合约引发交易者不满</li><li>部分盈利头寸被按亏损结算，定价格式尚待官方说明</li></ul>
   <div class="paper-actions">
-    <a class="btn-link" href="https://thedefiant.io/news/blockchains/layerzero-names-40-plus-validators-for-zero-launch" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+    <a class="btn-link" href="https://thedefiant.io/news/markets/world-liberty-says-binance-closed-wlfi-futures-bets" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
   </div>
 </article>
 <article class="paper-card news-card" data-news-section="行业与监管动态">
   <div class="paper-meta-row">
     <span class="tag tag-sec-industry">行业与监管动态</span>
-    <span class="tag tag-topic">机构动态</span>
-    <span class="tag tag-cat">The Block</span>
-    <span class="paper-id">2026-11-27</span>
-  </div>
-  <h3 class="paper-title-zh">
-    <a href="https://www.theblock.co/news/business/2026-11-27-tether-buys-10-million-of-bitdeer-shares-as-stock-hovers-near-all-time-low-447554" target="_blank" rel="noopener noreferrer">Tether 在比特小鹿股价低迷之际斥资 1000 万美元增持其股票</a>
-  </h3>
-  <div class="paper-title-en">Tether buys $10 million of Bitdeer shares as stock hovers near all-time low</div>
-  <p class="paper-summary">USDT 发行商 Tether 在比特小鹿（Bitdeer）股价接近历史低点之际，出资约 1000 万美元购买了 372 万股 Bitdeer A 类普通股，进一步扩展其在加密挖矿与算力基础设施领域的战略布局。</p>
-  <ul class="highlights"><li>Tether 耗资 1000 万美元购入 372 万股 Bitdeer 股票</li><li>投资时值 Bitdeer 股价处于历史低位区域</li></ul>
-  <div class="paper-actions">
-    <a class="btn-link" href="https://www.theblock.co/news/business/2026-11-27-tether-buys-10-million-of-bitdeer-shares-as-stock-hovers-near-all-time-low-447554" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
-  </div>
-</article>
-<article class="paper-card news-card" data-news-section="行业与监管动态">
-  <div class="paper-meta-row">
-    <span class="tag tag-sec-industry">行业与监管动态</span>
-    <span class="tag tag-topic">加密 ETF</span>
+    <span class="tag tag-topic">稳定币试点</span>
     <span class="tag tag-cat">The Defiant</span>
-    <span class="paper-id">2026-11-27</span>
+    <span class="paper-id">2026-11-28</span>
   </div>
   <h3 class="paper-title-zh">
-    <a href="https://thedefiant.io/converge/tradfi-and-fintech/halogen-s-shariah-bitcoin-etf-set-for-dec-2-bursa-debut" target="_blank" rel="noopener noreferrer">Halogen 首只符合伊斯兰教法的现货比特币 ETF 拟于 12 月 2 日上市</a>
+    <a href="https://thedefiant.io/converge/tradfi-and-fintech/bnb-chain-names-woori-bank-in-planned-stablecoin-pilot" target="_blank" rel="noopener noreferrer">BNB Chain 与友利银行合作开展跨国稳定币支付试点</a>
   </h3>
-  <div class="paper-title-en">Halogen’s Shariah Bitcoin ETF Set for Dec. 2 Bursa Debut</div>
-  <p class="paper-summary">Halogen 旗下符合伊斯兰教法（Shariah）的现货比特币 ETF 计划于 12 月 2 日在马来西亚证券交易所（Bursa Malaysia）上市。届时散户投资者可通过经纪商以林吉特或美元直接参与交易。</p>
-  <ul class="highlights"><li>符合伊斯兰教法的现货比特币 ETF 即将在大马交易所上市</li><li>支持散户以马来西亚林吉特或美元结算交易</li></ul>
+  <div class="paper-title-en">BNB Chain Names Woori Bank in Planned Stablecoin Pilot</div>
+  <p class="paper-summary">BNB Chain 宣布计划与韩国友利银行（Woori Bank）合作推进稳定币试点项目。该探索性项目将首先从「巴西—韩国」以及「香港—韩国」的跨国支付通道切入，推动 TradFi 与 Web3 支付设施的整合。</p>
+  <ul class="highlights"><li>试点将覆盖巴西与香港至韩国的支付通道</li></ul>
   <div class="paper-actions">
-    <a class="btn-link" href="https://thedefiant.io/converge/tradfi-and-fintech/halogen-s-shariah-bitcoin-etf-set-for-dec-2-bursa-debut" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
-  </div>
-</article>
-<article class="paper-card news-card" data-news-section="行业与监管动态">
-  <div class="paper-meta-row">
-    <span class="tag tag-sec-industry">行业与监管动态</span>
-    <span class="tag tag-topic">监管与业务</span>
-    <span class="tag tag-cat">CoinDesk</span>
-    <span class="paper-id">2026-11-27</span>
-  </div>
-  <h3 class="paper-title-zh">
-    <a href="https://www.coindesk.com/business/2026/11/27/kalshi-turns-to-small-businesses-as-legal-battles-threaten-forecasts-on-sports" target="_blank" rel="noopener noreferrer">面临体育押注监管诉讼，预测市场 Kalshi 转向小企业风险对冲</a>
-  </h3>
-  <div class="paper-title-en">Kalshi turns to small businesses as legal battles threaten forecasts on sports</div>
-  <p class="paper-summary">受体育博彩预测合法性诉讼审查影响，合规预测市场 Kalshi 开始将业务重点转向小企业领域，推广针对关税、极端天气等商业风险的对冲预测产品，以降低单一依赖体育市场的法律风险。</p>
-  <ul class="highlights"><li>面临体育押注诉讼压力转向 B 端业务</li><li>推出关税与天气风险对冲对赌产品</li></ul>
-  <div class="paper-actions">
-    <a class="btn-link" href="https://www.coindesk.com/business/2026/11/27/kalshi-turns-to-small-businesses-as-legal-battles-threaten-forecasts-on-sports" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
-  </div>
-</article>
-<article class="paper-card news-card" data-news-section="行业与监管动态">
-  <div class="paper-meta-row">
-    <span class="tag tag-sec-industry">行业与监管动态</span>
-    <span class="tag tag-topic">监管动态</span>
-    <span class="tag tag-cat">CoinDesk</span>
-    <span class="paper-id">2026-11-27</span>
-  </div>
-  <h3 class="paper-title-zh">
-    <a href="https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin" target="_blank" rel="noopener noreferrer">候任欧洲央行行长更倾向于代币化银行存款而非稳定币与比特币</a>
-  </h3>
-  <div class="paper-title-en">Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin</div>
-  <p class="paper-summary">候任欧洲央行行长 Pablo Hernández de Cos 表示，相比私有数字货币与稳定币，他更倾向于推动基于区块链的代币化银行存款，并警告商业银行持有比特币及私有数字货币存在金融风险。</p>
-  <ul class="highlights"><li>候任欧洲央行行长表态支持代币化存款</li><li>警告私有稳定币及银行持有比特币风险</li></ul>
-  <div class="paper-actions">
-    <a class="btn-link" href="https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
-  </div>
-</article>
-<article class="paper-card news-card" data-news-section="行业与监管动态">
-  <div class="paper-meta-row">
-    <span class="tag tag-sec-industry">行业与监管动态</span>
-    <span class="tag tag-topic">稳定币监管</span>
-    <span class="tag tag-cat">The Block</span>
-    <span class="paper-id">2026-11-27</span>
-  </div>
-  <h3 class="paper-title-zh">
-    <a href="https://www.theblock.co/news/regulation/2026-11-27-bank-of-japan-official-says-stablecoins-need-reserve-rules-to-preserve-singleness-of-money-447059" target="_blank" rel="noopener noreferrer">日本央行官员：稳定币需设立严格储备规则以维护货币单一性</a>
-  </h3>
-  <div class="paper-title-en">Bank of Japan official says stablecoins need reserve rules to preserve ‘singleness of money’</div>
-  <p class="paper-summary">日本央行官员警告称，稳定币和代币化存款需要建立严格的保障措施与储备规则，以防止金融体系出现碎片化，确保代币化资产与法定货币保持 1:1 的即时兑换能力，维护「货币单一性」。</p>
-  <ul class="highlights"><li>日本央行呼吁对稳定币制定储备规则</li><li>强调防范金融碎片化与维护货币单一性</li></ul>
-  <div class="paper-actions">
-    <a class="btn-link" href="https://www.theblock.co/news/regulation/2026-11-27-bank-of-japan-official-says-stablecoins-need-reserve-rules-to-preserve-singleness-of-money-447059" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
-  </div>
-</article>
-<article class="paper-card news-card" data-news-section="行业与监管动态">
-  <div class="paper-meta-row">
-    <span class="tag tag-sec-industry">行业与监管动态</span>
-    <span class="tag tag-topic">以太坊升级</span>
-    <span class="tag tag-cat">The Block</span>
-    <span class="paper-id">2026-11-27</span>
-  </div>
-  <h3 class="paper-title-zh">
-    <a href="https://www.theblock.co/news/ecosystems/2026-11-27-ethereum-devs-schedule-glamsterdam-upgrade-hoodi-447051" target="_blank" rel="noopener noreferrer">Glamsterdam 升级确定于 12 月 15 日上线 Hoodi 测试网</a>
-  </h3>
-  <div class="paper-title-en">Ethereum devs schedule Glamsterdam upgrade for Hoodi testnet on Dec. 15</div>
-  <p class="paper-summary">以太坊核心开发者确定将于 12 月 15 日在 Hoodi 测试网上线 Glamsterdam 升级。此外，开发者还讨论了在后续的 Hegotá 升级中，是否应将抗量子准备提案列为最高优先级。</p>
-  <ul class="highlights"><li>Glamsterdam 升级计划于 12 月 15 日上线 Hoodi 测试网</li><li>讨论后续 Hegotá 升级中抗量子准备的优先级</li></ul>
-  <div class="paper-actions">
-    <a class="btn-link" href="https://www.theblock.co/news/ecosystems/2026-11-27-ethereum-devs-schedule-glamsterdam-upgrade-hoodi-447051" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
-  </div>
-</article>
-<article class="paper-card news-card" data-news-section="行业与监管动态">
-  <div class="paper-meta-row">
-    <span class="tag tag-sec-industry">行业与监管动态</span>
-    <span class="tag tag-topic">监管动态</span>
-    <span class="tag tag-cat">The Block</span>
-    <span class="paper-id">2026-11-27</span>
-  </div>
-  <h3 class="paper-title-zh">
-    <a href="https://www.theblock.co/news/regulation/2026-11-26-china-japan-south-korea-asean-digital-payments-447029" target="_blank" rel="noopener noreferrer">中日韩与东盟将成立联合工作组，推动数字支付与加密监管合作</a>
-  </h3>
-  <div class="paper-title-en">China, Japan, South Korea and ASEAN to form working group on digital payments, crypto regulation</div>
-  <p class="paper-summary">中日韩及东盟（ASEAN）成员国决定成立专门工作组，重点聚焦跨境数字支付与加密货币监管合作。该决定延续了此前会议成果，旨在深化区域内数字支付基础设施互联互通，并加强对加密资产的跨国监管协同。</p>
-  <ul class="highlights"><li>中日韩与东盟拟成立数字支付工作组</li><li>聚焦跨境支付互联与加密货币监管</li></ul>
-  <div class="paper-actions">
-    <a class="btn-link" href="https://www.theblock.co/news/regulation/2026-11-26-china-japan-south-korea-asean-digital-payments-447029" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+    <a class="btn-link" href="https://thedefiant.io/converge/tradfi-and-fintech/bnb-chain-names-woori-bank-in-planned-stablecoin-pilot" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
   </div>
 </article>
   </div>
   <details class="filtered-box">
-  <summary>已去噪过滤论文（5 篇）— 点击展开复查</summary>
+  <summary>已去噪过滤论文（6 篇）— 点击展开复查</summary>
   <ul class="filtered-list">
 <li class="filtered-item">
   <div class="filtered-head">
+    <span class="tag tag-cat" style="margin-right:0.4rem">The Block</span>
+    <a href="https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599" target="_blank" rel="noopener noreferrer">CZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking to lawyers</a>
+  </div>
+  <div class="filtered-en">CZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking to lawyers</div>
+  
+  <div class="filtered-reason">去噪原因：属于个人言论与影视娱乐报道，缺乏区块链底层技术、安全及监管实质内容。</div>
+</li>
+<li class="filtered-item">
+  <div class="filtered-head">
+    <span class="tag tag-cat" style="margin-right:0.4rem">CoinDesk</span>
+    <a href="https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value" target="_blank" rel="noopener noreferrer">Bitcoin not delivering: The bear market has digital asset veteran questioning BTC&#39;s value</a>
+  </div>
+  <div class="filtered-en">Bitcoin not delivering: The bear market has digital asset veteran questioning BTC&#39;s value</div>
+  
+  <div class="filtered-reason">去噪原因：属于纯粹的熊市情绪抒发与市场观点讨论，缺乏实质性技术或安全研判价值。</div>
+</li>
+<li class="filtered-item">
+  <div class="filtered-head">
+    <span class="tag tag-cat" style="margin-right:0.4rem">CoinDesk</span>
+    <a href="https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50" target="_blank" rel="noopener noreferrer">Trump-linked crypto token WLFI plunges 50% to record lows</a>
+  </div>
+  <div class="filtered-en">Trump-linked crypto token WLFI plunges 50% to record lows</div>
+  
+  <div class="filtered-reason">去噪原因：属于纯代币价格暴跌与市场行情波动播报，缺乏底层技术或安全事件信息。</div>
+</li>
+<li class="filtered-item">
+  <div class="filtered-head">
     <span class="tag tag-cat" style="margin-right:0.4rem">The Defiant</span>
-    <a href="https://thedefiant.io/frontier/technology/tesla-files-to-buy-assets-from-german-toolmaker-emag" target="_blank" rel="noopener noreferrer">特斯拉申请购买德国设备制造商 EMAG 资产</a>
+    <a href="https://thedefiant.io/frontier/ai/clear-rules-curbed-claude-s-sandbox-probing-in-tests" target="_blank" rel="noopener noreferrer">Clear Rules Curbed Claude’s Sandbox Probing in Tests</a>
   </div>
-  <div class="filtered-en">Tesla Files to Buy Assets From German Toolmaker EMAG</div>
+  <div class="filtered-en">Clear Rules Curbed Claude’s Sandbox Probing in Tests</div>
   
-  <div class="filtered-reason">去噪原因：属于非加密领域的特斯拉收购传统制造资产新闻，缺乏区块链相关性。</div>
+  <div class="filtered-reason">去噪原因：属于纯 AI 模型沙箱测试新闻，缺乏区块链、智能合约或加密安全关联信息。</div>
 </li>
 <li class="filtered-item">
   <div class="filtered-head">
-    <span class="tag tag-cat" style="margin-right:0.4rem">The Defiant</span>
-    <a href="https://thedefiant.io/frontier/ai/nvidia-blackwell-chips-found-in-shanghai-bloomberg-says" target="_blank" rel="noopener noreferrer">彭博社报道在上海数据中心发现英伟达 Blackwell 芯片</a>
+    <span class="tag tag-cat" style="margin-right:0.4rem">The Block</span>
+    <a href="https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571" target="_blank" rel="noopener noreferrer">Bitcoin recovery needs USDT supply growth: CryptoQuant, K33 weighs AI threat to Bitcoin, and more</a>
   </div>
-  <div class="filtered-en">Nvidia Blackwell Chips Found in Shanghai, Bloomberg Says</div>
+  <div class="filtered-en">Bitcoin recovery needs USDT supply growth: CryptoQuant, K33 weighs AI threat to Bitcoin, and more</div>
   
-  <div class="filtered-reason">去噪原因：属于硬件与芯片供应链领域的通用科技新闻，与 Web3 无直接关联。</div>
+  <div class="filtered-reason">去噪原因：该条目为日常新闻综述，主打行情预测，缺乏实质安全与技术信息量。</div>
 </li>
 <li class="filtered-item">
   <div class="filtered-head">
-    <span class="tag tag-cat" style="margin-right:0.4rem">CoinDesk</span>
-    <a href="https://www.coindesk.com/daybook-us/2026/11/27/bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13" target="_blank" rel="noopener noreferrer">Bitcoin &#39;death cross&#39; is coming. Here&#39;s what happened after previous 13.</a>
+    <span class="tag tag-cat" style="margin-right:0.4rem">The Block</span>
+    <a href="https://www.theblock.co/news/markets/2026-11-27-cryptoquant-bitcoin-price-recovery-usdt-supply-growth-447560" target="_blank" rel="noopener noreferrer">CryptoQuant says bitcoin price recovery needs USDT supply growth</a>
   </div>
-  <div class="filtered-en">Bitcoin &#39;death cross&#39; is coming. Here&#39;s what happened after previous 13.</div>
+  <div class="filtered-en">CryptoQuant says bitcoin price recovery needs USDT supply growth</div>
   
-  <div class="filtered-reason">去噪原因：纯 BTC 图表与历史走势 K 线分析，缺乏实质技术或监管信息。</div>
-</li>
-<li class="filtered-item">
-  <div class="filtered-head">
-    <span class="tag tag-cat" style="margin-right:0.4rem">CoinDesk</span>
-    <a href="https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound" target="_blank" rel="noopener noreferrer">Bitcoin on course to end seven-week losing streak while trailing stock rebound</a>
-  </div>
-  <div class="filtered-en">Bitcoin on course to end seven-week losing streak while trailing stock rebound</div>
-  
-  <div class="filtered-reason">去噪原因：纯币价短期涨跌与 K 线行情播报，缺乏实质技术或生态信息量。</div>
-</li>
-<li class="filtered-item">
-  <div class="filtered-head">
-    <span class="tag tag-cat" style="margin-right:0.4rem">CoinDesk</span>
-    <a href="https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains" target="_blank" rel="noopener noreferrer">Live updates: Bitcoin&#39;s Thanksgiving gains prove fleeting</a>
-  </div>
-  <div class="filtered-en">Live updates: Bitcoin&#39;s Thanksgiving gains prove fleeting</div>
-  
-  <div class="filtered-reason">去噪原因：属于常规币价涨跌与市场行情播报，缺乏实质技术或行业政策价值。</div>
+  <div class="filtered-reason">去噪原因：该条目属于常规币价分析与预测，缺乏链上安全与底层技术价值。</div>
 </li>
   </ul>
 </details>
