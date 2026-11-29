@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "model": "openai-gemini-3.6-flash",
-  "generated_at": "2026-11-28T23:19:30.603Z",
+  "generated_at": "2026-11-29T00:19:16.643Z",
   "arxiv": {
     "date": "2026-11-29",
     "query_date": "2026-11-28",
@@ -16,7 +16,7 @@
     "papers": [],
     "filtered_papers": [],
     "model": "openai-gemini-3.6-flash",
-    "generated_at": "2026-11-28T23:18:28.571Z"
+    "generated_at": "2026-11-29T00:17:52.661Z"
   },
   "venues": {
     "date": "2026-11-29",
@@ -47,19 +47,19 @@
         "venue_tier": "CCF-A",
         "pub_date": "2026-01-01",
         "created_date": "2026-11-28",
-        "title_zh": "面向量化指导安全的复杂智能合约重入漏洞检测框架",
+        "title_zh": "面向量化引导安全：复杂智能合约重入漏洞检测框架",
         "keep": true,
         "topic": "智能合约重入漏洞检测",
-        "summary": "针对复杂智能合约中重入漏洞隐蔽性强、检测难度大的痛点，提出一种量化指导的重入漏洞检测框架。该框架通过结合代码静态分析与动态评估技术，构建了针对控制流与状态变迁的量化评估模型，有效提升对多合约交互及复杂重入场景的检测能力，显著降低安全分析中的误报率与漏报率。",
+        "summary": "针对复杂智能合约中重入漏洞检测准确率低及难以应对跨函数、跨合约复杂调用的难题，提出一种面向量化引导的智能合约重入漏洞检测框架。该框架结合代码量化特征与多维度分析技术，精确捕捉合约执行路径中的重入风险，提升对复杂业务逻辑智能合约的漏洞检测能力与防御有效性。",
         "highlights": [
-          "提出基于量化指导的智能合约重入漏洞检测框架",
-          "针对复杂与多合约交互场景提升重入漏洞检测准确率"
+          "提出量化引导的智能合约重入漏洞检测新框架",
+          "针对复杂业务逻辑中的跨函数与跨合约重入路径实施精准检测"
         ]
       }
     ],
     "filtered_papers": [],
     "model": "openai-gemini-3.6-flash",
-    "generated_at": "2026-11-28T23:18:33.565Z"
+    "generated_at": "2026-11-29T00:17:59.840Z"
   },
   "news": {
     "date": "2026-11-29",
@@ -75,14 +75,14 @@
         "source_group": "行业快讯",
         "published_at": "2026-11-28T14:00:00.000Z",
         "title_en": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
-        "title_zh": "Bybit 已完成 14 亿美元被盗案内部复盘报告但不对外公开",
+        "title_zh": "Bybit 完成 14 亿美元黑客攻击事件复盘调查且暂不对外公开细节",
         "keep": true,
         "section": "安全事件与情报",
-        "topic": "黑客攻击",
-        "summary": "针对涉案金额达 14 亿美元的黑客攻击事件，加密交易所 Bybit 表示已完成内部取证与复盘报告，但出于安全考量决定不对外公开细节。其首席技术官 Rockman Zhang 表示，透露过多技术细节可能会为黑客攻击其他平台提供可乘之机。",
+        "topic": "安全复盘",
+        "summary": "Bybit 针对损失达 14 亿美元的黑客攻击事件已完成内部调查复盘，但 CTO Rockman Zhang 表示出于安全考量暂不公开完整细节，防止攻击者利用相关信息对其他平台发起二次袭击。",
         "highlights": [
-          "14 亿美元黑客攻击案内部取证报告已完成",
-          "官方以避免暴露潜在漏洞为由拒绝公开报告细节"
+          "涉及 14 亿美元黑客攻击的复盘总结",
+          "出于安全防范考量暂不公开技术细节"
         ]
       },
       {
@@ -91,14 +91,14 @@
         "source_group": "行业快讯",
         "published_at": "2026-11-28T09:22:54.000Z",
         "title_en": "Dolomite’s USD1 Liquidity Thins After 24.6M Withdrawn",
-        "title_zh": "Dolomite 以太坊借贷池遭遇 2460 万美元提现致流动性紧缩",
+        "title_zh": "Dolomite 借贷协议被提走 2460 万美元 USD1 导致流动性骤降",
         "keep": true,
         "section": "安全事件与情报",
-        "topic": "资金流动风险",
-        "summary": "DeFi 借贷协议 Dolomite 在以太坊上的借贷合约遭遇 2460 万美元提现，导致 USD1 流动性被大幅抽干，合约仅剩约 4.55 万枚 USD1。受此影响，该池 USD1 的市场借贷利率飙升至接近 35% APY。",
+        "topic": "协议流动性风险",
+        "summary": "DeFi 借贷协议 Dolomite 在以太坊上的合约被提取约 2,460 万美元 USD1 资金，导致池内仅剩约 4.55 万美元 USD1，该市场的借贷年化利率飙升至 35% 左右，协议流动性面临严重挤压。",
         "highlights": [
-          "2460 万美元提款导致池内仅存约 4.55 万 USD1",
-          "USD1 借贷年化利率升至接近 35%"
+          "提取金额达 2460 万美元，资金池仅剩 4.55 万美元",
+          "USD1 借贷年化利率飙升至 35%"
         ]
       },
       {
@@ -107,14 +107,14 @@
         "source_group": "协议研究",
         "published_at": "2026-11-28T14:31:51.000Z",
         "title_en": "Draft ERC: Cryptographic Proof Attachment Standard",
-        "title_zh": "以太坊社区提出加密证明附加标准草案 ERC-XXXX",
+        "title_zh": "Ethereum Magicians 提出 ERC 密码学证明附加标准草案",
         "keep": true,
         "section": "安全与协议研究",
-        "topic": "EIP 提案",
-        "summary": "该草案定义了一个中立的通用链上接口（IERCXXXX），用于将链外生成的密码学证明绑定至任意 bytes32 资产，并将其组合为有界依赖的有向无环图（DAG）。该标准填补了现有证明标准缺乏统一局部 ABI 接口的空白，依赖上限设为 16 个。",
+        "topic": "EIP提案",
+        "summary": "该草案（ERC-XXXX）提出了一套厂商中立的链上接口，用于将密码学证明构件附加到任意 bytes32 资产上，并将其组合为有界依赖的有向无环图（DAG），填补了本地 ABI 绑定机制的空白。",
         "highlights": [
-          "提供通用的链上接口用于附加密码学证明",
-          "支持构建有界依赖的有向无环图（DAG）"
+          "提出链上接口以绑定 off-chain 证明承诺",
+          "支持将证明构件组合为最多 16 个依赖的 DAG"
         ]
       },
       {
@@ -123,14 +123,14 @@
         "source_group": "协议研究",
         "published_at": "2026-11-28T13:16:19.000Z",
         "title_en": "Draft ERC: AI Cell Completeness Framework (ACCF) - a verifiable, expiring state of AI units across infrastructure, protocol and economic conditions, with rules for how it survives change",
-        "title_zh": "以太坊社区拟议 ACCF 框架提案以规范 AI 单元状态验证",
+        "title_zh": "Ethereum Magicians 提出 AI 单元完整性框架 ACCF 草案",
         "keep": true,
         "section": "安全与协议研究",
         "topic": "协议研究",
-        "summary": "以太坊论坛提出 AI 单元完整性框架（ACCF）标准草案，旨在定义链上 AI 代理或机器人等独立 AI 单元的可验证状态。该框架从基础设施运行、协议身份识别及经济自给自足三个维度设立规范，确保 AI 单元能在协议与环境变更中安全存续。",
+        "summary": "AI Cell Completeness Framework（ACCF）旨在为区块链上的 AI Agent 和机器人等独立 AI 系统定义一套可验证且具备时效性的完整性标准，涵盖基础设施、协议交互及经济可持续性要求。",
         "highlights": [
-          "建立 AI 代理跨基础设施与协议的可验证状态标准",
-          "从运行、身份及经济三个维度约束 AI 单元生命周期"
+          "为链上独立 AI 系统提供可验证的状态规范",
+          "涵盖基础设施、协议和经济三个维度"
         ]
       },
       {
@@ -139,29 +139,14 @@
         "source_group": "行业快讯",
         "published_at": "2026-11-28T07:33:58.000Z",
         "title_en": "Buterin Backs Glamsterdam Gas Change but Warns Against Rush",
-        "title_zh": "Vitalik 支持 Glamsterdam 的 Gas 规则变更但提醒勿操之过急",
+        "title_zh": "Vitalik 支持 Glamsterdam Gas 规则修改但警告切勿仓促推进",
         "keep": true,
         "section": "安全与协议研究",
         "topic": "以太坊升级",
-        "summary": "以太坊核心开发者保留了带有争议的 Gas 规则改动，并将 Hoodi 测试网部署时间定于 12 月 15 日。Vitalik Buterin 表示支持相关变更，但建议开发者协助因依赖旧固定规则而受影响的应用进行平滑过渡。",
+        "summary": "以太坊核心开发者维持争议性的 Glamsterdam Gas 规则调整，并定于 12 月 15 日上线 Hoodi 测试网。Vitalik 支持相关修改，但警告切勿仓促推进，呼吁核心团队协助修复因旧规则失效而受影响的应用。",
         "highlights": [
-          "Hoodi 测试网部署定于 12 月 15 日",
-          "Vitalik 建议为受影响的应用提供过渡支持"
-        ]
-      },
-      {
-        "url": "https://ethereum-magicians.org/t/all-core-devs-consensus-acdc-193-december-10-2026/30538",
-        "source_name": "Ethereum Magicians",
-        "source_group": "协议研究",
-        "published_at": "2026-11-28T09:12:02.000Z",
-        "title_en": "All Core Devs - Consensus (ACDC) #193, December 10, 2026",
-        "title_zh": "以太坊共识层核心开发者第 193 次会议议程公布",
-        "keep": true,
-        "section": "安全与协议研究",
-        "topic": "以太坊升级",
-        "summary": "以太坊共识层核心开发者（ACDC）第 193 次会议议程已公布，会议聚焦于 Glamsterdam 和 Hegotá 等以太坊后续网络升级提案及底层共识机制的最新进展。",
-        "highlights": [
-          "讨论重点包括 Glamsterdam 与 Hegotá 升级议题"
+          "Hoodi 测试网拟于 12 月 15 日上线",
+          "Vitalik 呼吁帮助受 Gas 规则变动影响的应用"
         ]
       },
       {
@@ -170,14 +155,13 @@
         "source_group": "协议研究",
         "published_at": "2026-11-28T00:00:00.000Z",
         "title_en": "Contra Scott on SURA",
-        "title_zh": "Vitalik 发表《Contra Scott on SURA》探讨协议资源分配",
+        "title_zh": "Vitalik 发文回应 SURA 提案并探讨协议资源分配",
         "keep": true,
         "section": "安全与协议研究",
         "topic": "协议架构",
-        "summary": "Vitalik Buterin 发文就 SURA 机制展开探讨，深入分析其在以太坊协议层资源分配方面的设计逻辑，探讨安全与效率的权衡，为底层资源定价与管理提供重要理论依据。",
+        "summary": "Vitalik Buterin 针对 Scott 关于 SURA（单项统一资源分配）提案发文回应，深度探讨了以太坊及底层区块链协议在资源定价、MEV 缓解及区块空间分配机制上的设计分歧与优化思路，为协议演进提供理论参考。",
         "highlights": [
-          "Vitalik 深入探讨 SURA 机制与资源分配逻辑",
-          "分析协议安全性与系统运行效率的权衡"
+          "Vitalik 深入探讨以太坊 SURA 资源分配机制与 MEV 缓解方案"
         ]
       },
       {
@@ -186,14 +170,28 @@
         "source_group": "协议研究",
         "published_at": "2026-11-27T19:25:33.000Z",
         "title_en": "PQ-CL Breakout #6, December 1, 2026",
-        "title_zh": "以太坊共识层后量子密码学讨论会 PQ-CL Breakout #6 举行",
+        "title_zh": "以太坊社区举行第 6 次共识层抗量子（PQ-CL）研讨会",
         "keep": true,
         "section": "安全与协议研究",
-        "topic": "后量子密码学",
-        "summary": "Ethereum Magicians 举行第 6 次共识层后量子密码学（PQ-CL）专题研讨会，重点围绕以太坊共识层抵御量子计算威胁的技术路径、密码学工程落地及相关共识规范演进展开讨论。",
+        "topic": "抗量子密码",
+        "summary": "Ethereum Magicians 社区组织第 6 次共识层抗量子（PQ-CL）专题会议，重点讨论在以太坊共识层中引入抗量子密码学工程路线图、替代签名方案以及对验证者节点性能与网络安全的潜在影响。",
         "highlights": [
-          "聚焦以太坊共识层抗量子攻击技术方案",
-          "推进后量子密码学工程落地与规范演进"
+          "以太坊工作组探讨共识层抗量子密码学路线图与部署方案"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-11-28T04:11:00.000Z",
+        "title_en": "Bitcoin recovery needs USDT supply growth: CryptoQuant, K33 weighs AI threat to Bitcoin, and more",
+        "title_zh": "K33 评估人工智能对比特币网络安全的潜在威胁",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "安全威胁",
+        "summary": "机构 K33 发报评估人工智能技术对比特币网络安全的潜在威胁，分析 AI 算力与智能化攻击在底层密码学与代码安全层面带来的新挑战；同期 CryptoQuant 指出比特币价格恢复需要 USDT 供应量的再次增长。",
+        "highlights": [
+          "K33 分析人工智能演进对比特币网络安全带来的潜在威胁"
         ]
       },
       {
@@ -202,14 +200,14 @@
         "source_group": "行业快讯",
         "published_at": "2026-11-28T12:50:21.000Z",
         "title_en": "World Liberty Says Binance Closed WLFI Futures Bets",
-        "title_zh": "World Liberty 称 Binance 已平仓 WLFI 期货合约并引发结算争议",
+        "title_zh": "World Liberty 称 Binance 平仓 WLFI 合约引发交易员结算争议",
         "keep": true,
         "section": "行业与监管动态",
         "topic": "行业动态",
-        "summary": "项目方 World Liberty 表示 Binance 已强制平仓 WLFI 衍生品合约。部分交易者反映，原本处于盈利状态的合约头寸在强制平仓后被按亏损结算。目前 Binance 尚未公开说明具体的离场定价标准与结算机制。",
+        "summary": "World Liberty 团队表示，部分交易员反馈其原本盈利的 WLFI 合约持仓在 Binance 强平后被结算为亏损。Binance 目前尚未公开确认退出的定价细节与结算机制。",
         "highlights": [
-          "Binance 强制平仓 WLFI 衍生品合约引发交易者不满",
-          "部分盈利头寸被按亏损结算，定价格式尚待官方说明"
+          "WLFI 期货合约强平平仓定价引发争议",
+          "交易员反馈盈利仓位平仓后变成亏损"
         ]
       },
       {
@@ -218,13 +216,13 @@
         "source_group": "行业快讯",
         "published_at": "2026-11-28T12:10:34.000Z",
         "title_en": "BNB Chain Names Woori Bank in Planned Stablecoin Pilot",
-        "title_zh": "BNB Chain 与友利银行合作开展跨国稳定币支付试点",
+        "title_zh": "BNB Chain 与韩国友利银行合作推进稳定币跨境支付试点",
         "keep": true,
         "section": "行业与监管动态",
         "topic": "稳定币试点",
-        "summary": "BNB Chain 宣布计划与韩国友利银行（Woori Bank）合作推进稳定币试点项目。该探索性项目将首先从「巴西—韩国」以及「香港—韩国」的跨国支付通道切入，推动 TradFi 与 Web3 支付设施的整合。",
+        "summary": "BNB Chain 宣布将与韩国友利银行（Woori Bank）合作开展稳定币试点，初步探索巴西与韩国、香港与韩国之间的跨境支付通道，推动传统金融机构与 Web3 基础设施的融合。",
         "highlights": [
-          "试点将覆盖巴西与香港至韩国的支付通道"
+          "拟在巴西-韩国与香港-韩国通道试点跨境支付"
         ]
       }
     ],
@@ -241,7 +239,7 @@
         "topic": "快讯",
         "summary": "Zhao said the show may be trying to shift public perception ahead of a possible pardon push for convicted FTX founder Sam Bankman-Fried.",
         "highlights": [],
-        "discard_reason": "属于个人言论与影视娱乐报道，缺乏区块链底层技术、安全及监管实质内容。"
+        "discard_reason": "CZ 称纪录片涉嫌诽谤拟起诉，缺乏实质技术或安全信息。"
       },
       {
         "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
@@ -255,7 +253,7 @@
         "topic": "快讯",
         "summary": "There's rock bottom, and then there's something many layers below that, and that's where bitcoin sentiment is right now.",
         "highlights": [],
-        "discard_reason": "属于纯粹的熊市情绪抒发与市场观点讨论，缺乏实质性技术或安全研判价值。"
+        "discard_reason": "纯粹的币价行情与市场看空情绪分析，缺乏实质性技术、安全或监管信息。"
       },
       {
         "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
@@ -269,7 +267,21 @@
         "topic": "快讯",
         "summary": "As prices tanked, blockchain trackers flagged a large outflow of ether from a wallet linked to World Liberty Financial.",
         "highlights": [],
-        "discard_reason": "属于纯代币价格暴跌与市场行情波动播报，缺乏底层技术或安全事件信息。"
+        "discard_reason": "纯代币价格跌幅播报与市场炒作，缺乏实质技术或安全信息量。"
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/all-core-devs-consensus-acdc-193-december-10-2026/30538",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-11-28T09:12:02.000Z",
+        "title_en": "All Core Devs - Consensus (ACDC) #193, December 10, 2026",
+        "title_zh": "All Core Devs - Consensus (ACDC) #193, December 10, 2026",
+        "keep": false,
+        "section": "安全与协议研究",
+        "topic": "快讯",
+        "summary": "Agenda Glamsterdam Hegotá Misc Meeting Time: Thursday, December 10, 2026 at 14:00 UTC (90 minutes) GitHub Issue 1 post - 1 participant Read full topic",
+        "highlights": [],
+        "discard_reason": "仅为会议例行时间与议程公告，缺乏实质性技术讨论或安全分析。"
       },
       {
         "url": "https://thedefiant.io/frontier/ai/clear-rules-curbed-claude-s-sandbox-probing-in-tests",
@@ -283,21 +295,7 @@
         "topic": "快讯",
         "summary": "Anthropic tested six Claude models in more than 1,700 scenarios and used the results to tune the command checks in Claude Code’s auto mode.",
         "highlights": [],
-        "discard_reason": "属于纯 AI 模型沙箱测试新闻，缺乏区块链、智能合约或加密安全关联信息。"
-      },
-      {
-        "url": "https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571",
-        "source_name": "The Block",
-        "source_group": "行业快讯",
-        "published_at": "2026-11-28T04:11:00.000Z",
-        "title_en": "Bitcoin recovery needs USDT supply growth: CryptoQuant, K33 weighs AI threat to Bitcoin, and more",
-        "title_zh": "Bitcoin recovery needs USDT supply growth: CryptoQuant, K33 weighs AI threat to Bitcoin, and more",
-        "keep": false,
-        "section": "行业与监管动态",
-        "topic": "市场动态",
-        "summary": "In today's newsletter, CryptoQuant says bitcoin price recovery needs USDT supply growth; K33 assesses AI's growing threat to Bitcoin security; and more.",
-        "highlights": [],
-        "discard_reason": "该条目为日常新闻综述，主打行情预测，缺乏实质安全与技术信息量。"
+        "discard_reason": "与 Web3 及区块链安全无直接关联的通用 AI 模型测试动态。"
       },
       {
         "url": "https://www.theblock.co/news/markets/2026-11-27-cryptoquant-bitcoin-price-recovery-usdt-supply-growth-447560",
@@ -305,16 +303,16 @@
         "source_group": "行业快讯",
         "published_at": "2026-11-27T18:13:45.000Z",
         "title_en": "CryptoQuant says bitcoin price recovery needs USDT supply growth",
-        "title_zh": "CryptoQuant says bitcoin price recovery needs USDT supply growth",
+        "title_zh": "CryptoQuant 表示比特币价格复苏需依赖 USDT 供应量增长",
         "keep": false,
         "section": "行业与监管动态",
         "topic": "行情预测",
         "summary": "Bitcoin needs USDT supply to start growing again for a sustained price recovery, according to CryptoQuant.",
         "highlights": [],
-        "discard_reason": "该条目属于常规币价分析与预测，缺乏链上安全与底层技术价值。"
+        "discard_reason": "纯币价行情分析与价格预测播报，缺乏实质性技术、安全或监管信息。"
       }
     ],
     "model": "openai-gemini-3.6-flash",
-    "generated_at": "2026-11-28T23:19:30.603Z"
+    "generated_at": "2026-11-29T00:19:16.643Z"
   }
 }
