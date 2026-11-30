@@ -1,0 +1,254 @@
+{
+  "date": "2026-11-30",
+  "model": "openai-gemini-3.6-flash",
+  "generated_at": "2026-11-30T00:23:25.951Z",
+  "arxiv": {
+    "date": "2026-11-30",
+    "query_date": "2026-11-29",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "total_fetched": 0,
+    "kept_count": 0,
+    "filtered_count": 0,
+    "papers": [],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-11-30T00:22:21.050Z"
+  },
+  "venues": {
+    "date": "2026-11-30",
+    "query_date": "2026-11-29",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "venue_count": 68,
+    "total_fetched": 0,
+    "kept_count": 0,
+    "filtered_count": 0,
+    "papers": [],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-11-30T00:22:21.050Z"
+  },
+  "news": {
+    "date": "2026-11-30",
+    "query_date": "2026-11-29",
+    "source_count": 21,
+    "total_fetched": 13,
+    "kept_count": 10,
+    "filtered_count": 3,
+    "items": [
+      {
+        "url": "https://thedefiant.io/news/hacks/pots-money-pool-loses-5-72-million-usdt-in-two-trades",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-11-29T05:11:27.000Z",
+        "title_en": "Pots Money Pool Loses 5.72 Million USDT in Two Trades",
+        "title_zh": "Pots Money Pool 遭特权账户攻击，损失 572 万 USDT",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "链上攻击",
+        "summary": "位于 PancakeSwap 的 Pots Money Pool 在两次交易中遭黑客攻击，损失达 572 万 USDT，池内仅剩余约 76 USDT。安全机构 Blockaid 分析指出，攻击中的初始铸币异常操作归因于一个具备特权权限的治理账户。",
+        "highlights": [
+          "Pancakeswap 上 Pots 池遭遇黑客资金清空",
+          "Blockaid 指出漏洞源于特权治理账户"
+        ]
+      },
+      {
+        "url": "https://defillama.com/hacks",
+        "source_name": "DeFiLlama Hacks",
+        "source_group": "安全事件",
+        "published_at": "2026-11-29T00:00:00.000Z",
+        "title_en": "[Hack] POTS Money ($5.72M · BSC)",
+        "title_zh": "BSC 上的 DeFi 协议 POTS Money 因私钥泄露遭黑客攻击，损失约 572 万美元",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "链上攻击",
+        "summary": "BSC 链上的 DeFi 协议 POTS Money 遭受黑客攻击，损失金额达 572 万美元。本次安全事件的根本原因为私钥泄露（Private Key Compromised），攻击者非法获取权限后将协议资金转出。",
+        "highlights": [
+          "POTS Money 协议在 BSC 上被盗 572 万美元",
+          "攻击根本原因为私钥泄露"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/unrig-a-prediction-market-protocol-that-needs-no-liquidity-and-cant-be-rigged/26313",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-11-29T10:28:34.000Z",
+        "title_en": "Unrig: A Prediction Market Protocol That Needs No Liquidity and Can't Be Rigged",
+        "title_zh": "以太坊社区提出无需流动性且抗操纵的预测市场协议 Unrig",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "协议研究",
+        "summary": "ethresear.ch 提出全新以太坊预测市场协议 Unrig。该协议通过数学结构自然匹配交易对手方，无需任何流动性提供者（LP），同时在机制上消除了获利性市场操纵空间，打破了传统预测市场受限于流动性的瓶颈。",
+        "highlights": [
+          "无需 LP 即可自然匹配预测交易对手方",
+          "纯数学机制设计使市场操纵无法获利"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/erc-8525-fhe-interaction-framework-fhe-if/30542",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-11-28T16:17:40.000Z",
+        "title_en": "ERC-8525: FHE Interaction Framework (FHE-IF)",
+        "title_zh": "以太坊社区提出 ERC-8525 草案：全同态加密交互框架 FHE-IF",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP 提案",
+        "summary": "以太坊社区提出 ERC-8525（FHE-IF）规范草案，该框架旨在规范全同态加密（FHE）对象的链上交互。其支持多方在无需解密数据的情况下提交与计算保护对象，主要面向自主智能体等场景。",
+        "highlights": [
+          "规范全同态加密对象在链上的授权与计算交互",
+          "主要应用于自主智能体与隐私保护场景"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/converge/tradfi-and-fintech/samsung-wallet-supports-usdc-on-both-solana-and-sui",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-11-29T15:09:33.000Z",
+        "title_en": "Samsung Wallet Supports USDC on Both Solana and Sui",
+        "title_zh": "Samsung Wallet 正式支持 Solana 和 Sui 链上 USDC",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "生态集成",
+        "summary": "三星电子旗下的 Samsung Wallet 已宣布接入 Solana 与 Sui 生态，支持用户在其钱包内直接存储与传输两条公链上的 USDC 稳定币，进一步推动 Web3 稳定币支付向传统智能手机终端生态渗透。",
+        "highlights": [
+          "Samsung Wallet 接入 Solana 与 Sui 生态",
+          "支持原生 USDC 的直接存储与钱包间转账"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/converge/tradfi-and-fintech/binance-plans-dec-1-launch-for-hong-kong-stock-trading",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-11-29T06:11:56.000Z",
+        "title_en": "Binance Plans Dec. 1 Launch for Hong Kong Stock Trading",
+        "title_zh": "Binance 计划支持合规用户使用 USDC 购买超 1000 只港股及 ETF",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "基础设施",
+        "summary": "Binance 宣布计划上线港股交易服务，符合条件的非香港本土用户将能够直接使用 USDC 购买超过 1,000 只港股及 ETF，拓宽了稳定币在传统金融资产配置中的实际应用场景。",
+        "highlights": [
+          "支持使用 USDC 购买超 1000 只港股和 ETF",
+          "服务仅面向符合条件的非香港本土居民"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-11-28T22:09:15.000Z",
+        "title_en": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
+        "title_zh": "金融时报披露俄罗斯风险投资人持有 Tether 数十亿美元股份",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "生态动态",
+        "summary": "据金融时报报道，前卡巴斯基实验室高管、俄罗斯风投人 Bezrodnykh 被证实为稳定币发行商 Tether 的数十亿美元大股东。其早在 2017 年左右便投资了 Tether 并持股至今。",
+        "highlights": [
+          "俄风投人 Bezrodnykh 被披露为 Tether 重磅股东",
+          "早在 2017 年即参与投资并持有数十亿美元股份"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-11-28T20:33:47.000Z",
+        "title_en": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+        "title_zh": "World Liberty 借贷引发争议，WLFI 代币跌至新低且稳定币短暂停牌",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "生态动态",
+        "summary": "在 World Liberty 为其在其 CTO 参与创办协议上的贷款进行辩护后，Binance 上出现大量抛售，导致 WLFI 代币创下历史新低，旗下稳定币 USD1 也一度发生脱锚。",
+        "highlights": [
+          "WLFI 在大量抛售下创下历史新低",
+          "关联稳定币 USD1 短暂发生脱锚"
+        ]
+      },
+      {
+        "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+        "source_name": "CoinDesk",
+        "source_group": "行业快讯",
+        "published_at": "2026-11-28T19:06:11.000Z",
+        "title_en": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+        "title_zh": "拉脱维亚央行反对比特币储备计划，对代币化持谨慎态度",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管动态",
+        "summary": "拉脱维亚央行公开反对设立国家比特币储备的计划，并对资产代币化持谨慎态度。同时，该国金融情报机构（FIU）支持设立 10% 的加密税申报窗口，并将加密企业的风险评级上调至中高水平。",
+        "highlights": [
+          "拉脱维亚央行拒绝比特币国家储备提案",
+          "FIU 将加密企业风险评级提升至中高级"
+        ]
+      },
+      {
+        "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+        "source_name": "CoinDesk",
+        "source_group": "行业快讯",
+        "published_at": "2026-11-28T16:01:54.000Z",
+        "title_en": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+        "title_zh": "Tether 在 Bitdeer 股价大跌后加仓 1000 万美元股票",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "产业投资",
+        "summary": "稳定币发行商 Tether 近期斥资 1000 万美元增持比特币矿业公司 Bitdeer（比特小鹿）股票。此前 Tether 经历该股票从高点下跌 87% 仍持续持有。本次加仓使其持股总量增加近 10% 至 4145 万股，由于股权稀释，其 A 类投票权降至 17.9%。",
+        "highlights": [
+          "Tether 斥资 1000 万美元增持 Bitdeer 股票",
+          "持股总量增至 4145 万股，A 类投票权降至 17.9%"
+        ]
+      }
+    ],
+    "filtered_items": [
+      {
+        "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+        "source_name": "CoinDesk",
+        "source_group": "行业快讯",
+        "published_at": "2026-11-29T12:43:57.000Z",
+        "title_en": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+        "title_zh": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "In an interview during Binance Blockchain Week in Bangkok, former Binance CEO Changpeng Zhao said he was shocked by clips of the Netflix show running on X.",
+        "highlights": [],
+        "discard_reason": "属于创始人针对影视剧集的舆论回应，缺乏实质技术或安全信息量。"
+      },
+      {
+        "url": "https://thedefiant.io/converge/tradfi-and-fintech/msci-to-drop-strategy-from-key-indexes-at-monday-s-close",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-11-29T11:21:19.000Z",
+        "title_en": "MSCI to Drop Strategy From Key Indexes at Monday’s Close",
+        "title_zh": "MSCI to Drop Strategy From Key Indexes at Monday’s Close",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Funds that hold every stock in the affected indexes to fully replicate them will need to drop Strategy shares. The rebalance does not require Strategy to sell bitcoin.",
+        "highlights": [],
+        "discard_reason": "属于美股指数成分股调整的传统金融市场动态，缺乏区块链技术与安全信息量。"
+      },
+      {
+        "url": "https://thedefiant.io/converge/tradfi-and-fintech/five-us-exchanges-target-dec-6-for-overnight-trading",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-11-29T01:28:06.000Z",
+        "title_en": "Five US Exchanges Target Dec. 6 for Overnight Trading",
+        "title_zh": "Five US Exchanges Target Dec. 6 for Overnight Trading",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "The move would put overnight stock quotes and trades on the consolidated tape. Clearing is already available, but the exchanges still depend on the data feeds being ready.",
+        "highlights": [],
+        "discard_reason": "属于传统美股市场夜盘交易系统升级，与 Web3 及区块链技术无实质关联。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-11-30T00:23:25.951Z"
+  }
+}
