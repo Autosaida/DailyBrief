@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>区块链每日论文追踪 · 2026-12-01</title>
+<title>区块链每日论文追踪 · 2026-12-02</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -379,7 +379,7 @@
   <header>
     <div>
       <h1>区块链每日论文追踪</h1>
-      <p class="subtitle">2026年12月1日周二 <span class="model-subtle" title="当日生成所用大模型">· openai-gemini-3.6-flash</span></p>
+      <p class="subtitle">2026年12月2日周三 <span class="model-subtle" title="当日生成所用大模型">· openai-gemini-3.6-flash</span></p>
     </div>
     <a class="archive-link" href="./archive.html">← 历史归档</a>
   </header>
@@ -387,145 +387,165 @@
   <nav class="primary-tabs" id="primaryTabs" role="tablist">
     <button class="primary-tab active" data-tab="arxiv" role="tab" aria-selected="true">
       arXiv 今日论文（区块链）
-      <span class="tab-badge">6</span>
+      <span class="tab-badge">7</span>
     </button>
     <button class="primary-tab" data-tab="venues" role="tab" aria-selected="false">
       会议 / 期刊正式发表论文
-      <span class="tab-badge">0</span>
+      <span class="tab-badge">2</span>
     </button>
     <button class="primary-tab" data-tab="news" role="tab" aria-selected="false">
       安全与行业快讯
-      <span class="tab-badge">14</span>
+      <span class="tab-badge">15</span>
     </button>
   </nav>
 
   <section class="tab-panel active" id="panel-arxiv" role="tabpanel">
     <div class="stats-row">
-    <span class="stat-pill">检索候选 <strong>7</strong> 篇</span>
-    <span class="stat-pill">保留 <strong>6</strong> 篇</span>
+    <span class="stat-pill">检索候选 <strong>8</strong> 篇</span>
+    <span class="stat-pill">保留 <strong>7</strong> 篇</span>
     <span class="stat-pill">去噪过滤 <strong>1</strong> 篇</span>
     <span class="stat-pill">关键词 <strong>blockchain / smart contract / defi</strong></span>
   </div>
-  <div class="date-notice">查询日期：<code>2026-11-30</code>（arXiv OAI-PMH <code>set=cs</code> 全量增量检索，含新投稿与版本更新）</div>
+  <div class="date-notice">查询日期：<code>2026-12-01</code>（arXiv OAI-PMH <code>set=cs</code> 全量增量检索，含新投稿与版本更新）</div>
   <div class="paper-list">
     <article class="paper-card">
   <div class="paper-meta-row">
-    <span class="tag tag-new">v1 新投稿</span>
-    <span class="tag tag-topic">智能合约漏洞数据集构建</span>
-    <span class="tag tag-cat">cs.CR</span><span class="tag tag-cat">cs.SE</span>
-    <span class="paper-id">arXiv:2611.37105</span>
+    <span class="tag tag-update" title="初版日期：2026-11-24">v2 更新</span>
+    <span class="tag tag-topic">智能合约漏洞审计</span>
+    <span class="tag tag-cat">cs.SE</span>
+    <span class="paper-id">arXiv:2611.31929</span>
   </div>
   <h3 class="paper-title-zh">
-    <a href="https://arxiv.org/abs/2611.37105" target="_blank" rel="noopener noreferrer">LineageForge：基于大语言模型的高质量可验证智能合约漏洞数据集构建框架</a>
+    <a href="https://arxiv.org/abs/2611.31929" target="_blank" rel="noopener noreferrer">基于依赖归因工作流演化的智能合约审计框架</a>
   </h3>
-  <div class="paper-title-en">LineageForge: Large Language Model for Constructing Verifiable Smart Contract Vulnerability Datasets at Scale</div>
-  <div class="paper-authors"><span class="authors-label">作者：</span>Yucheng Huang, Jinbo Wen, Jiawen Kang, Tenghui Huang, Ming Li, Chengjun Cai, Hongfa Ding, Shuyuan Lin</div>
-  <div class="paper-comment"><span class="comment-label">备注：</span>12 pages, 5 figures, 6 tables</div>
-  <p class="paper-summary">针对智能合约漏洞数据集缺乏真实事件溯源、缺少实证验证及样本数量有限的问题，LineageForge 框架利用大语言模型构建规模化可验证的智能合约漏洞数据集。该框架包含事件引导发现与证据接地合约构建（EGCC）模块，从真实攻击事件中提取证据，生成配对的安全与漏洞合约并构造可执行 PoC。基于 7 起真实漏洞事件，成功构建出 1,059 个经过实际运行验证的合约样本对。</p>
-  <ul class="highlights"><li>提出基于 LLM 的可验证智能合约漏洞数据集构建框架 LineageForge</li><li>通过 EGCC 模块自动生成安全/漏洞对照合约与可执行 PoC</li><li>基于真实攻击事件成功构建 1,059 个包含严密验证的合约样本</li></ul>
+  <div class="paper-title-en">Shuttle: Dependency-Attributed Workflow Evolution for Smart Contract Auditing</div>
+  <div class="paper-authors"><span class="authors-label">作者：</span>Yue Xue, Yi Rong, Ziqiao Kong, Ronghui Gu, Dan She, Yuannan Yang, Zhiju Yang, Yuqiang Sun</div>
+  <div class="paper-comment"><span class="comment-label">备注：</span>15 pages, 9 figures, 11 tables</div>
+  <p class="paper-summary">针对大语言模型在智能合约审计中面对跨函数漏洞容易遗失关键线索且粗粒度重写易引发性能倒退的痛点，提出基于溯源图归因的工作流演化系统 Shuttle 及审计框架 LucidScan。该系统将执行展开为实例级依赖图，定位线索遗失节点并保护有效编辑。验证集召回率从 28.6% 提升至 70.3%，在 896 名选手参加的公开审计比赛中高危漏洞召回率并列第一（75.0%）。</p>
+  <ul class="highlights"><li>提出基于溯源图归因的约束化 LLM 工作流演化机制</li><li>验证集平均召回率从 28.6% 提升至 70.3%</li><li>在实战公开审计大赛高危漏洞召回率并列第一</li></ul>
   <div class="paper-actions">
-    <a class="btn-link" href="https://arxiv.org/abs/2611.37105" target="_blank" rel="noopener noreferrer">arXiv 摘要页 ↗</a>
-    <a class="btn-link btn-pdf" href="https://arxiv.org/pdf/2611.37105" target="_blank" rel="noopener noreferrer">PDF 原文 ↗</a>
+    <a class="btn-link" href="https://arxiv.org/abs/2611.31929" target="_blank" rel="noopener noreferrer">arXiv 摘要页 ↗</a>
+    <a class="btn-link btn-pdf" href="https://arxiv.org/pdf/2611.31929" target="_blank" rel="noopener noreferrer">PDF 原文 ↗</a>
   </div>
 </article>
 <article class="paper-card">
   <div class="paper-meta-row">
     <span class="tag tag-new">v1 新投稿</span>
-    <span class="tag tag-topic">NFT智能合约与LLM基准</span>
-    <span class="tag tag-cat">cs.CR</span><span class="tag tag-cat">cs.AI</span><span class="tag tag-cat">cs.CY</span><span class="tag tag-cat">cs.ET</span>
-    <span class="paper-id">arXiv:2611.35667</span>
-  </div>
-  <h3 class="paper-title-zh">
-    <a href="https://arxiv.org/abs/2611.35667" target="_blank" rel="noopener noreferrer">NFTBench：针对可执行 NFT 任务的大语言模型 Agent 基准测试</a>
-  </h3>
-  <div class="paper-title-en">NFTBench: LLM Agents on Executable NFT Tasks</div>
-  <div class="paper-authors"><span class="authors-label">作者：</span>Qin Wang, Guangsheng Yu, Ruiqiang Li, Shiping Chen</div>
-  
-  <p class="paper-summary">现有区块链 Agent 基准测试多侧重交易执行，忽视了智能合约状态感知与意图对齐。NFTBench 包含 510 个源自 NFT 标准与实操合约的可执行任务，通过构建状态反事实任务对与基于规则的轨迹判定器，系统评估 15 个主流大语言模型的决策能力。实验表明，Agent 在处理多变 NFT 状态与澄清请求时能力欠缺（澄清任务最高成功率仅 30%），且终态正确往往掩盖了中间执行违规。</p>
-  <ul class="highlights"><li>构建包含 510 个可执行 NFT 任务的 Agent 基准测试 NFTBench</li><li>采用状态反事实任务对与规则判分器评估 LLM 决策轨迹</li><li>揭示大语言模型在复杂 NFT 智能合约状态交互中的决策缺陷</li></ul>
-  <div class="paper-actions">
-    <a class="btn-link" href="https://arxiv.org/abs/2611.35667" target="_blank" rel="noopener noreferrer">arXiv 摘要页 ↗</a>
-    <a class="btn-link btn-pdf" href="https://arxiv.org/pdf/2611.35667" target="_blank" rel="noopener noreferrer">PDF 原文 ↗</a>
-  </div>
-</article>
-<article class="paper-card">
-  <div class="paper-meta-row">
-    <span class="tag tag-new">v1 新投稿</span>
-    <span class="tag tag-topic">自主可控身份与链上治理</span>
-    <span class="tag tag-cat">cs.DC</span><span class="tag tag-cat">cs.CR</span><span class="tag tag-cat">cs.ET</span>
-    <span class="paper-id">arXiv:2611.36952</span>
-  </div>
-  <h3 class="paper-title-zh">
-    <a href="https://arxiv.org/abs/2611.36952" target="_blank" rel="noopener noreferrer">基于可信执行环境与零知识证明的自主可控 EUDI 身份钱包去中心化治理</a>
-  </h3>
-  <div class="paper-title-en">Towards Decentralized Trust and Governance for SSI-Compliant EUDI Wallets using Trusted Execution Environments and Zero-Knowledge Proofs</div>
-  <div class="paper-authors"><span class="authors-label">作者：</span>Nacereddine Sitouah, Francesco Bruschi</div>
-  
-  <p class="paper-summary">欧洲数字身份钱包（EUDI/IT-Wallet）因依托中心化信任锚点而削弱了用户自主可控性（SSI）。为此，设计了一种基于可信执行环境（TEE）与智能合约的机密验证器架构，将 IT-Wallet 凭证无缝接入符合 SSI 规范的区块链生态中。该架构利用 Shamir 秘密共享与可公开审计的智能合约建立去中心化治理层，在满足 eIDAS 2.0 合规要求的同时实现了用户身份的去中心化自主控制。</p>
-  <ul class="highlights"><li>结合 TEE 与智能合约构建符合 SSI 规范的机密凭证验证器</li><li>引入 Shamir 秘密共享与链上智能合约实现去中心化治理</li><li>在满足 eIDAS 2.0 合规要求的同时保障用户身份自主可控</li></ul>
-  <div class="paper-actions">
-    <a class="btn-link" href="https://arxiv.org/abs/2611.36952" target="_blank" rel="noopener noreferrer">arXiv 摘要页 ↗</a>
-    <a class="btn-link btn-pdf" href="https://arxiv.org/pdf/2611.36952" target="_blank" rel="noopener noreferrer">PDF 原文 ↗</a>
-  </div>
-</article>
-<article class="paper-card">
-  <div class="paper-meta-row">
-    <span class="tag tag-update" title="初版日期：2025-07-22">v2 更新</span>
-    <span class="tag tag-topic">智能合约资源分配算法</span>
-    <span class="tag tag-cat">cs.DC</span>
-    <span class="paper-id">arXiv:2507.16350</span>
-  </div>
-  <h3 class="paper-title-zh">
-    <a href="https://arxiv.org/abs/2507.16350" target="_blank" rel="noopener noreferrer">面向区块链生态系统的自主主导资源公平分配算法</a>
-  </h3>
-  <div class="paper-title-en">Autonomous Dominant Resource Fairness for Blockchain Ecosystems</div>
-  <div class="paper-authors"><span class="authors-label">作者：</span>Serdar Metin</div>
-  <div class="paper-comment"><span class="comment-label">备注：</span>12 pages, 4 figures</div>
-  <p class="paper-summary">针对区块链系统在多异构资源分配时采用固定捆绑包导致的资源浪费问题，自主主导资源公平（ADRF）算法将预计算主导资源公平（DRF）算法适配为智能合约实现。该算法无需迭代任务分配，有效克服了区块 Gas 限制瓶颈。实证测试表明，ADRF 每次函数调用的 Gas 成本随资源类型数量线性增长，且与用户数量无关，分配结果精确匹配理论值，实现了高效的链上多资源管理。</p>
-  <ul class="highlights"><li>提出适配链上 Gas 限制的自主主导资源公平算法 ADRF</li><li>单次调用的 Gas 成本随资源类型线性增长且与用户数无关</li><li>消除多异构资源配置中的资源浪费并实现精准公平分配</li></ul>
-  <div class="paper-actions">
-    <a class="btn-link" href="https://arxiv.org/abs/2507.16350" target="_blank" rel="noopener noreferrer">arXiv 摘要页 ↗</a>
-    <a class="btn-link btn-pdf" href="https://arxiv.org/pdf/2507.16350" target="_blank" rel="noopener noreferrer">PDF 原文 ↗</a>
-  </div>
-</article>
-<article class="paper-card">
-  <div class="paper-meta-row">
-    <span class="tag tag-new">v1 新投稿</span>
-    <span class="tag tag-topic">区块链治理与网络扩展性</span>
-    <span class="tag tag-cat">cs.CY</span>
-    <span class="paper-id">arXiv:2611.37435</span>
-  </div>
-  <h3 class="paper-title-zh">
-    <a href="https://arxiv.org/abs/2611.37435" target="_blank" rel="noopener noreferrer">区块链治理对网络扩展性的影响研究</a>
-  </h3>
-  <div class="paper-title-en">The Impact of Blockchain Governance on Network Scaling</div>
-  <div class="paper-authors"><span class="authors-label">作者：</span>Alex Lynham, Tomaso Aste, Geoffrey Goodell</div>
-  <div class="paper-comment"><span class="comment-label">备注：</span>27 pages, 2 figures, 4 tables</div>
-  <p class="paper-summary">从价值与成本视角对区块链网络扩展性进行分析，指出全复制拓扑下的复制成本与治理拓扑下的协调成本是影响网络可持续性的关键。研究打破了成本线性的传统假设，揭示了去中心化、验证者规模扩充与高效治理之间构成的三向博弈关系。通过对 Ethereum、Cosmos 和 Bloxberg 进行案例分析，阐明了不同治理机制在三大成本范式下对网络单位价值成本与长期扩展性的具体影响。</p>
-  <ul class="highlights"><li>从复制与协调成本视角建立区块链网络扩展性经济分析模型</li><li>揭示去中心化、验证者扩充与治理效率之间的三向博弈关系</li><li>对 Ethereum、Cosmos 等网络进行案例研究以定量分析治理成本</li></ul>
-  <div class="paper-actions">
-    <a class="btn-link" href="https://arxiv.org/abs/2611.37435" target="_blank" rel="noopener noreferrer">arXiv 摘要页 ↗</a>
-    <a class="btn-link btn-pdf" href="https://arxiv.org/pdf/2611.37435" target="_blank" rel="noopener noreferrer">PDF 原文 ↗</a>
-  </div>
-</article>
-<article class="paper-card">
-  <div class="paper-meta-row">
-    <span class="tag tag-update" title="初版日期：2026-10-02">v3 更新</span>
-    <span class="tag tag-topic">门限签名安全增强</span>
+    <span class="tag tag-topic">DeFi安全与攻击成本</span>
     <span class="tag tag-cat">cs.CR</span>
-    <span class="paper-id">arXiv:2610.02805</span>
+    <span class="paper-id">arXiv:2611.39610</span>
   </div>
   <h3 class="paper-title-zh">
-    <a href="https://arxiv.org/abs/2610.02805" target="_blank" rel="noopener noreferrer">从 TS-SUF-2 到 TS-SUF-4：FROST2 门限签名的实用安全增强</a>
+    <a href="https://arxiv.org/abs/2611.39610" target="_blank" rel="noopener noreferrer">901个DeFi攻击概念验证解构：沉没滑点非通用成本</a>
   </h3>
-  <div class="paper-title-en">From TS-SUF-2 to TS-SUF-4: Practical Security Enhancements for FROST2 Threshold Signatures</div>
-  <div class="paper-authors"><span class="authors-label">作者：</span>Will Wang, Syh-Yuan Tan, Ryan Chow, Chanson Chan, Martin Zhao</div>
-  
-  <p class="paper-summary">针对 FROST2 门限 Schnorr 签名方案在静态腐败和集中式密钥生成设置下易受 TS-UF-3 攻击、仅具备 TS-SUF-2 安全性的缺陷，提出增强变体 FROST2+。通过引入预处理令牌验证机制，FROST2+ 在相同计算假设及配合 PedPoP 等分布式密钥生成协议时均能达到 TS-SUF-4 安全级别。在 ZCash FROST 库上的基准测试显示，其性能与 FROST2 相当，开启预计算时比 FROST 快 64% 至 79%。</p>
-  <ul class="highlights"><li>提出 FROST2+ 方案，将门限签名安全性提升至 TS-SUF-4</li><li>集成预处理令牌验证机制，有效防御 TS-UF-3/4 漏洞</li><li>基准测试显示开启预计算时比 FROST 性能提升 64%-79%</li></ul>
+  <div class="paper-title-en">Sunk Slippage Is Not a General Cost: A Structural Census of 901 DeFi Exploit Proofs-of-Concept</div>
+  <div class="paper-authors"><span class="authors-label">作者：</span>Sihao Kou, Qingni Shen</div>
+  <div class="paper-comment"><span class="comment-label">备注：</span>Work in progress; full version to follow</div>
+  <p class="paper-summary">针对DeFi攻击模型将价格滑点盲目视作通用沉没成本的假设缺陷，对DeFiHackLabs中901个攻击概念验证（PoC）进行结构化解构与实证测量。研究发现在149起价格/预言机操纵事件中，仅6.7%的事件真实存在沉没滑点成本；超过半数攻击通过直接写入或账目膨胀触发，几乎无交易滑点。攻击者的核心成本在于Gas费、闪电贷手续费与抢跑竞争。</p>
+  <ul class="highlights"><li>首次对901个DeFi攻击PoC进行结构性分类与实证解构</li><li>证实仅6.7%的价格操纵攻击存在真实的沉没滑点成本</li><li>揭示Gas与闪电贷手续费才是绝大多数DeFi攻击的核心成本</li></ul>
   <div class="paper-actions">
-    <a class="btn-link" href="https://arxiv.org/abs/2610.02805" target="_blank" rel="noopener noreferrer">arXiv 摘要页 ↗</a>
-    <a class="btn-link btn-pdf" href="https://arxiv.org/pdf/2610.02805" target="_blank" rel="noopener noreferrer">PDF 原文 ↗</a>
+    <a class="btn-link" href="https://arxiv.org/abs/2611.39610" target="_blank" rel="noopener noreferrer">arXiv 摘要页 ↗</a>
+    <a class="btn-link btn-pdf" href="https://arxiv.org/pdf/2611.39610" target="_blank" rel="noopener noreferrer">PDF 原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card">
+  <div class="paper-meta-row">
+    <span class="tag tag-new">v1 新投稿</span>
+    <span class="tag tag-topic">DeFi稳定币脱锚风险</span>
+    <span class="tag tag-cat">cs.CR</span><span class="tag tag-cat">q-fin.RM</span>
+    <span class="paper-id">arXiv:2611.41377</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://arxiv.org/abs/2611.41377" target="_blank" rel="noopener noreferrer">当锚定打破：DeFi中稳定币脱锚损失的模型与实证度量</a>
+  </h3>
+  <div class="paper-title-en">When the Peg Breaks: Modeling and Measuring Stablecoin Depeg Losses across DeFi</div>
+  <div class="paper-authors"><span class="authors-label">作者：</span>Weilin Li, Jiahua Xu</div>
+  
+  <p class="paper-summary">针对稳定币脱锚损失沿DeFi借贷与AMM协议拓扑网络传导扩散的现象，首次提出DeFi集成脱锚损失传导模型。研究分析了过去三年34起市值超千万美元的脱锚事件，发现在15起借贷市场预言机按原价定价的事件中共造成6.868亿美元损失，其中66%由未持币的出借人承担（预言机套利）。评估显示若USDT价格减半，出借人潜在损失可达10.5亿美元。</p>
+  <ul class="highlights"><li>构建首个基于协议拓扑图的DeFi脱锚损失传导与计算模型</li><li>实证揭示15起预言机套利事件中66%损失由未持币出借人承担</li><li>评估顶级稳定币价格减半对DeFi借贷市场的最大清算风险</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://arxiv.org/abs/2611.41377" target="_blank" rel="noopener noreferrer">arXiv 摘要页 ↗</a>
+    <a class="btn-link btn-pdf" href="https://arxiv.org/pdf/2611.41377" target="_blank" rel="noopener noreferrer">PDF 原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card">
+  <div class="paper-meta-row">
+    <span class="tag tag-new">v1 新投稿</span>
+    <span class="tag tag-topic">区块链反洗钱与安全</span>
+    <span class="tag tag-cat">cs.LG</span>
+    <span class="paper-id">arXiv:2611.41303</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://arxiv.org/abs/2611.41303" target="_blank" rel="noopener noreferrer">匿名世界中的合规：用于非法地址筛查的联合混合专家模型</a>
+  </h3>
+  <div class="paper-title-en">Keep Compliance in a Pseudonymous World: A Federated Mixture of Experts for Illicit-Address Screening</div>
+  <div class="paper-authors"><span class="authors-label">作者：</span>Qian&#39;ang Mao, Shujing Qiu, Yuxuan Zhang, Jiaqi Yan</div>
+  
+  <p class="paper-summary">针对虚拟资产服务商（VASP）因数据隐私隔离导致反洗钱风险视图碎片化的问题，提出具备可审计性的联合混合专家框架AEGIS。该方案将FedSage模型迁移至双路径GraphSAGE基座，结合七类洗钱模式特征与客户专属残差专家网络，通过双轨专家自适应机制筛选监督路径。在以太坊钓鱼与制裁图谱等8个场景下，平均F1值从基线的0.751提升至0.839。</p>
+  <ul class="highlights"><li>提出适用于VASP数据合规约束的联合混合专家图神经网络</li><li>引入结合洗钱特征与客户残差专家的双轨自适应评估机制</li><li>在8个跨链与以太坊真实反洗钱数据集上平均F1值达0.839</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://arxiv.org/abs/2611.41303" target="_blank" rel="noopener noreferrer">arXiv 摘要页 ↗</a>
+    <a class="btn-link btn-pdf" href="https://arxiv.org/pdf/2611.41303" target="_blank" rel="noopener noreferrer">PDF 原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card">
+  <div class="paper-meta-row">
+    <span class="tag tag-new">v1 新投稿</span>
+    <span class="tag tag-topic">链上共识治理实证</span>
+    <span class="tag tag-cat">cs.GT</span>
+    <span class="paper-id">arXiv:2611.39871</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://arxiv.org/abs/2611.39871" target="_blank" rel="noopener noreferrer">委托机制是否履约？委托权益证明机制的实证挑战</a>
+  </h3>
+  <div class="paper-title-en">Does Delegation Deliver? Identifying Challenges in Proof of Stake with Delegation</div>
+  <div class="paper-authors"><span class="authors-label">作者：</span>Saidu Sokoto, Leonhard Balduf, Onur Ascigil, Wen Yang, Qiming Ye, Gareth Tyson, Micha{\l} Kr\&#39;ol</div>
+  
+  <p class="paper-summary">针对基于委托的权益证明（PoSD）机制在去中心化与经济可持续性方面的假设缺失问题，对最大的 PoSD 网络 Solana 进行为期 15 个月的实证测量。研究发现 Solana 的控制权高度集中，仅 0.003% 的委托人控制着具备阻断能力的质押份额；经济生态脆弱，高达 45% 的验证者处于亏损运营状态；且委托人做出质押决策时更关注佣金与生态关联度而非验证者的服务质量与可靠性。</p>
+  <ul class="highlights"><li>首次对Solana最大规模PoSD网络展开长达15个月的全面实证</li><li>揭示仅0.003%的委托人控制着足以阻断网络的关键质押份额</li><li>发现高达45%的验证者长期亏损且委托行为严重脱离质量指标</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://arxiv.org/abs/2611.39871" target="_blank" rel="noopener noreferrer">arXiv 摘要页 ↗</a>
+    <a class="btn-link btn-pdf" href="https://arxiv.org/pdf/2611.39871" target="_blank" rel="noopener noreferrer">PDF 原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card">
+  <div class="paper-meta-row">
+    <span class="tag tag-new">v1 新投稿</span>
+    <span class="tag tag-topic">数据完整性验证</span>
+    <span class="tag tag-cat">cs.CR</span><span class="tag tag-cat">cs.DC</span>
+    <span class="paper-id">arXiv:2611.38890</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://arxiv.org/abs/2611.38890" target="_blank" rel="noopener noreferrer">面向数据集与模型完整性篡改定位的结构感知默克尔树</a>
+  </h3>
+  <div class="paper-title-en">Structure-Aware Merkle Trees for Tamper-Localizable Dataset and Model Integrity on Blockchain and Distributed Storage</div>
+  <div class="paper-authors"><span class="authors-label">作者：</span>Zeeshan Ali, Dajana Cassioli</div>
+  <div class="paper-comment"><span class="comment-label">备注：</span>6 pages. Accepted for presentation at the 15th International Workshop on Cloud and Edge Computing, and Applications Management (CloudAM 2026), co-located with the 19th IEEE/ACM International Conference on Utility and Cloud Computing (UCC 2026), Florianopolis, Brazil. Publication in IEEE Xplore pending</div>
+  <p class="paper-summary">针对传统默克尔树仅能校验整文件哈希而无法准确定位局部篡改位置的缺陷，提出一种结构感知默克尔树框架。该框架按表格列或模型张量逐项构建树结构并将叶节点绑定至属性名，仅将根哈希与哈希方案标识锚定至链上智能合约。验证者通过重构树对比即可在无需信任第三方的情况下精确定位发生变化的行列或张量。原型测试显示在秒级开销内实现了 100% 的精准篡改定位。</p>
+  <ul class="highlights"><li>提出按列或张量建立层级关联的结构感知默克尔树设计</li><li>结合智能合约链上锚定，实现无须第三方的精细化篡改定位</li><li>实验证实哈希开销小于1秒且能精确定位到具体数据单元</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://arxiv.org/abs/2611.38890" target="_blank" rel="noopener noreferrer">arXiv 摘要页 ↗</a>
+    <a class="btn-link btn-pdf" href="https://arxiv.org/pdf/2611.38890" target="_blank" rel="noopener noreferrer">PDF 原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card">
+  <div class="paper-meta-row">
+    <span class="tag tag-update" title="初版日期：2025-09-24">v2 更新</span>
+    <span class="tag tag-topic">Layer-2扩容架构</span>
+    <span class="tag tag-cat">cs.CR</span>
+    <span class="paper-id">arXiv:2509.20356</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://arxiv.org/abs/2509.20356" target="_blank" rel="noopener noreferrer">去中心化资源市场中面向功能的分层二层扩容架构</a>
+  </h3>
+  <div class="paper-title-en">Hierarchical Functionality-oriented Layer-2 Scaling for Decentralized Resource Markets</div>
+  <div class="paper-authors"><span class="authors-label">作者：</span>Mohamed E. Najd, Ghada Almashaqbeh</div>
+  
+  <p class="paper-summary">针对去中心化资源市场在大规模实时交易场景下的吞吐量瓶颈，提出混合侧链与分片架构 Layer-2 方案 marketPrism。该方案通过依赖侧链与面向功能的业务拆分实现并行化处理，避免了高昂的跨链交易；并引入分层工作量共享机制与质押矿工权重分配以应对超载模块。分布式存储市场原型评估表明，相比单侧链方案吞吐量提升 4 倍，确认延迟降低 5 倍。</p>
+  <ul class="highlights"><li>提出面向功能的侧链与分层工作量拆分 Layer-2 扩容架构</li><li>消除了传统分片机制带来的跨侧链交易开销与延迟</li><li>原型测试显示吞吐量提升4倍且确认延迟降低5倍</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://arxiv.org/abs/2509.20356" target="_blank" rel="noopener noreferrer">arXiv 摘要页 ↗</a>
+    <a class="btn-link btn-pdf" href="https://arxiv.org/pdf/2509.20356" target="_blank" rel="noopener noreferrer">PDF 原文 ↗</a>
   </div>
 </article>
   </div>
@@ -535,11 +555,11 @@
 <li class="filtered-item">
   <div class="filtered-head">
     
-    <a href="https://arxiv.org/abs/2611.35553" target="_blank" rel="noopener noreferrer">Incentive-Driven Access Control Framework with Smart Contracts for Secure P2P Networks</a>
+    <a href="https://arxiv.org/abs/2611.38874" target="_blank" rel="noopener noreferrer">Confidential Model Sharing Protocol for Distributed Transfer Learning and Blockchain-Governed Access</a>
   </div>
-  <div class="filtered-en">Incentive-Driven Access Control Framework with Smart Contracts for Secure P2P Networks</div>
-  <div class="filtered-authors">Saurav Ghosh, Batuhan Tanrikulu, Reshmi Mitra, Indranil Roy, Bidyut Gupta</div>
-  <div class="filtered-reason">去噪原因：将智能合约与代币简单用于传统 P2P 网络访问控制，缺乏区块链核心技术创新。</div>
+  <div class="filtered-en">Confidential Model Sharing Protocol for Distributed Transfer Learning and Blockchain-Governed Access</div>
+  <div class="filtered-authors">Zeeshan Ali, Walter Tiberti, Andrea Marotta, Dajana Cassioli</div>
+  <div class="filtered-reason">去噪原因：仅将区块链用于迁移学习模型的存取控制，缺乏区块链核心技术贡献。</div>
 </li>
   </ul>
 </details>
@@ -548,14 +568,55 @@
   <section class="tab-panel" id="panel-venues" role="tabpanel">
     <div class="stats-row">
     <span class="stat-pill">追踪会议 / 期刊 <strong>68</strong> 个</span>
-    <span class="stat-pill">新入库候选 <strong>0</strong> 篇</span>
-    <span class="stat-pill">保留 <strong>0</strong> 篇</span>
+    <span class="stat-pill">新入库候选 <strong>2</strong> 篇</span>
+    <span class="stat-pill">保留 <strong>2</strong> 篇</span>
     <span class="stat-pill">去噪过滤 <strong>0</strong> 篇</span>
   </div>
-  <div class="date-notice">查询 OpenAlex 入库日期：<code>2026-11-30</code></div>
-  
+  <div class="date-notice">查询 OpenAlex 入库日期：<code>2026-12-01</code></div>
+  <div class="subtab-bar" id="venueSubtabBar">
+  <button class="subtab-btn active" data-venue-filter="ALL">全部 (2)</button>
+  <button class="subtab-btn" data-venue-filter="TSC">TSC (1)</button>
+  <button class="subtab-btn" data-venue-filter="TDSC">TDSC (1)</button>
+</div>
   <div class="paper-list" id="venuePaperList">
-    <div class="empty-state">前一天（2026-11-30）在追踪的 68 个会议与期刊中无新入库论文（数量：0）。</div>
+    <article class="paper-card venue-card" data-venue="TSC">
+  <div class="paper-meta-row">
+    <span class="tag tag-venue-ccfa">TSC · CCF-A</span>
+    <span class="tag tag-topic">DeFi可组合性安全分析</span>
+    <span class="paper-id">2026-01-01</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://doi.org/10.1109/tsc.2026.3758671" target="_blank" rel="noopener noreferrer">DOMINO：可组合 DeFi 生态系统中的跨服务安全影响传播追踪</a>
+  </h3>
+  <div class="paper-title-en">DOMINO: Tracing Cross-Service Security Impact Propagation in Composable DeFi Ecosystems</div>
+  <div class="paper-authors"><span class="authors-label">作者：</span>Pengfei Li (Zhejiang University), Lei Wu (Zhejiang University), Yajin Zhou (Chinese University of Hong Kong)</div>
+  <div class="paper-comment"><span class="comment-label">出处：</span>IEEE Transactions on Services Computing · 发表 2026-01-01 · 入库 2026-12-01</div>
+  <p class="paper-summary">针对可组合 DeFi 生态系统中跨服务安全风险级联传播的问题，提出了 DOMINO 分析框架，用于追踪和评估服务间安全影响的动态传播链条。该技术解决了复杂协议交互下安全事件影响范围难以精确定位与界定的难题，为保护 DeFi 生态系统的整体安全防护与威胁溯源提供了重要技术支撑。</p>
+  <ul class="highlights"><li>提出 DOMINO 框架以追踪 DeFi 生态内的跨服务安全风险传播</li><li>揭示复杂可组合协议交互下的级联安全威胁机制</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://doi.org/10.1109/tsc.2026.3758671" target="_blank" rel="noopener noreferrer">DOI 论文页 ↗</a>
+    
+  </div>
+</article>
+<article class="paper-card venue-card" data-venue="TDSC">
+  <div class="paper-meta-row">
+    <span class="tag tag-venue-ccfa">TDSC · CCF-A</span>
+    <span class="tag tag-topic">无托管跨链资产交换</span>
+    <span class="paper-id">2026-01-01</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://doi.org/10.1109/tdsc.2026.3758738" target="_blank" rel="noopener noreferrer">基于智能多输入纠缠机制的无托管区块链跨链原子资产交换</a>
+  </h3>
+  <div class="paper-title-en">Escrow-free Atomic Cross-Chain Asset Swap with Smart Multi-input Entanglement Mechanisms in Blockchains</div>
+  <div class="paper-authors"><span class="authors-label">作者：</span>Yongdong Wu (Jinan University), Shishi Huang (Jinan University), Jiao Lü (Jinan University), Tong Li (Jinan University), Ming Li (Guangzhou University), Zhiquan Liu (Jinan University), Jian Weng (Guangzhou University)</div>
+  <div class="paper-comment"><span class="comment-label">出处：</span>IEEE Transactions on Dependable and Secure Computing · 发表 2026-01-01 · 入库 2026-12-01</div>
+  <p class="paper-summary">针对传统跨链资产交换依赖第三方托管或存在资金锁死风险的问题，提出了基于智能多输入纠缠机制的无托管原子跨链资产交换协议。该方案在无需可信第三方中介的前提下保障了多链资产交换的原子性，有效提升了跨链交易的安全与结算效率。</p>
+  <ul class="highlights"><li>设计智能多输入纠缠机制实现无托管跨链原子资产交换</li><li>消除对第三方托管中介的信任依赖并保障跨链交易原子性</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://doi.org/10.1109/tdsc.2026.3758738" target="_blank" rel="noopener noreferrer">DOI 论文页 ↗</a>
+    
+  </div>
+</article>
   </div>
   
   </section>
@@ -563,349 +624,348 @@
   <section class="tab-panel" id="panel-news" role="tabpanel">
     <div class="stats-row">
     <span class="stat-pill">监控信源 <strong>21</strong> 个</span>
-    <span class="stat-pill">前日候选 <strong>24</strong> 条</span>
-    <span class="stat-pill">保留 <strong>14</strong> 条</span>
-    <span class="stat-pill">去噪过滤 <strong>10</strong> 条</span>
+    <span class="stat-pill">前日候选 <strong>23</strong> 条</span>
+    <span class="stat-pill">保留 <strong>15</strong> 条</span>
+    <span class="stat-pill">去噪过滤 <strong>8</strong> 条</span>
   </div>
-  <div class="date-notice">查询发布日期：<code>2026-11-30</code>（覆盖链上攻击事件、安全情报机构、核心协议研究论坛与主流行业媒体）</div>
+  <div class="date-notice">查询发布日期：<code>2026-12-01</code>（覆盖链上攻击事件、安全情报机构、核心协议研究论坛与主流行业媒体）</div>
   <div class="subtab-bar" id="newsSubtabBar">
-  <button class="subtab-btn active" data-news-filter="ALL">全部 (14)</button>
+  <button class="subtab-btn active" data-news-filter="ALL">全部 (15)</button>
   <button class="subtab-btn" data-news-filter="安全事件与情报">安全事件与情报 (1)</button>
-  <button class="subtab-btn" data-news-filter="安全与协议研究">安全与协议研究 (9)</button>
-  <button class="subtab-btn" data-news-filter="行业与监管动态">行业与监管动态 (4)</button>
+  <button class="subtab-btn" data-news-filter="安全与协议研究">安全与协议研究 (7)</button>
+  <button class="subtab-btn" data-news-filter="行业与监管动态">行业与监管动态 (7)</button>
 </div>
   <div class="paper-list" id="newsItemList">
     <article class="paper-card news-card" data-news-section="安全事件与情报">
   <div class="paper-meta-row">
     <span class="tag tag-sec-alert">安全事件与情报</span>
-    <span class="tag tag-topic">供应链攻击</span>
-    <span class="tag tag-cat">The Defiant</span>
-    <span class="paper-id">2026-11-30</span>
+    <span class="tag tag-topic">执法与司法</span>
+    <span class="tag tag-cat">CoinDesk</span>
+    <span class="paper-id">2026-12-01</span>
   </div>
   <h3 class="paper-title-zh">
-    <a href="https://thedefiant.io/frontier/ai/microsoft-keeps-agent-framework-repository-offline" target="_blank" rel="noopener noreferrer">微软 Agent Framework 仓库下线 两个 Python 版本含凭据窃取代码</a>
+    <a href="https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme" target="_blank" rel="noopener noreferrer">拉斯维加斯诈骗犯因涉 2400 万美元虚假 AI 挖矿资金盘被判刑 12 年</a>
   </h3>
-  <div class="paper-title-en">Microsoft Keeps Agent Framework Repository Offline</div>
-  <p class="paper-summary">微软确认在其 Agent Framework 相关的两个非授权 Python 发布版本中检测到凭据窃取恶意代码，目前已下线相关仓库。微软建议所有曾安装上述版本的开发者全面重构受影响的环境，并立即更换相关凭据。</p>
-  <ul class="highlights"><li>受影响环境需重构并轮换凭据</li><li>恶意代码包含凭据窃取功能</li></ul>
+  <div class="paper-title-en">Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme</div>
+  <p class="paper-summary">拉斯维加斯居民 Brent Kovar 因运作涉案 2400 万美元的虚假 AI 加密挖矿项目被判处 12 年监禁。该计划以高达 30% 的年化收益率诱骗投资者，导致 400 多名受害者遭受资金损失。</p>
+  <ul class="highlights"><li>主犯被判处 12 年监禁，涉及金额达 2400 万美元</li><li>以 30% 年化收益率虚构 AI 挖矿，受害者超 400 人</li></ul>
   <div class="paper-actions">
-    <a class="btn-link" href="https://thedefiant.io/frontier/ai/microsoft-keeps-agent-framework-repository-offline" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
-  </div>
-</article>
-<article class="paper-card news-card" data-news-section="安全与协议研究">
-  <div class="paper-meta-row">
-    <span class="tag tag-sec-research">安全与协议研究</span>
-    <span class="tag tag-topic">状态存储研究</span>
-    <span class="tag tag-cat">ethresear.ch</span>
-    <span class="paper-id">2026-11-30</span>
-  </div>
-  <h3 class="paper-title-zh">
-    <a href="https://ethresear.ch/t/exploring-grouping-storage-slots-in-the-database-layer/26315" target="_blank" rel="noopener noreferrer">ethresear.ch：数据库层存储槽分组对以太坊及 BSC 状态存储的影响研究</a>
-  </h3>
-  <div class="paper-title-en">Exploring grouping storage slots in the database layer</div>
-  <p class="paper-summary">研究探讨了在数据库层将智能合约存储槽分组对底层性能的影响。测试显示，将 BSC 的 72.1 亿个存储槽按 16 或 32 个相邻槽分组可缩小 20% 至 22% 的存储体积，但无法提高读写速度。数据统计显示以太坊与 BSC 中约 88% 的 16 槽分组仅含 1 个实际有效槽。</p>
-  <ul class="highlights"><li>分组存储可减少约 20% 的表空间，但无法加速读写</li><li>以太坊与 BSC 约 88% 的相邻分组仅包含单个有效存储槽</li></ul>
-  <div class="paper-actions">
-    <a class="btn-link" href="https://ethresear.ch/t/exploring-grouping-storage-slots-in-the-database-layer/26315" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
-  </div>
-</article>
-<article class="paper-card news-card" data-news-section="安全与协议研究">
-  <div class="paper-meta-row">
-    <span class="tag tag-sec-research">安全与协议研究</span>
-    <span class="tag tag-topic">密码学与抗量子</span>
-    <span class="tag tag-cat">The Defiant</span>
-    <span class="paper-id">2026-11-30</span>
-  </div>
-  <h3 class="paper-title-zh">
-    <a href="https://thedefiant.io/news/security/coinbase-security-chief-plays-down-quantum-claims" target="_blank" rel="noopener noreferrer">Coinbase 首席安全官回应量子计算威胁：目前对区块链尚无即时风险</a>
-  </h3>
-  <div class="paper-title-en">Coinbase Security Chief Plays Down Quantum Claims</div>
-  <p class="paper-summary">Coinbase 首席安全官 Jeff Lunglhofer 针对 Anthropic 相关研究表示，虽然量子计算进展可能影响后量子密码学（Post-Quantum Cryptography）的路线规划，但目前对区块链不构成直接威胁，加密协议仍有足够时间升级部署抗量子算法。</p>
-  <ul class="highlights"><li>评估认为量子计算突破短期内不威胁链上安全</li></ul>
-  <div class="paper-actions">
-    <a class="btn-link" href="https://thedefiant.io/news/security/coinbase-security-chief-plays-down-quantum-claims" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
-  </div>
-</article>
-<article class="paper-card news-card" data-news-section="安全与协议研究">
-  <div class="paper-meta-row">
-    <span class="tag tag-sec-research">安全与协议研究</span>
-    <span class="tag tag-topic">漏洞挖掘与安全 AI</span>
-    <span class="tag tag-cat">The Defiant</span>
-    <span class="paper-id">2026-11-30</span>
-  </div>
-  <h3 class="paper-title-zh">
-    <a href="https://thedefiant.io/frontier/ai/anthropic-confirms-limited-mythos-5-2-access-in-aws-govcloud" target="_blank" rel="noopener noreferrer">Anthropic 在 AWS GovCloud 开放 Mythos 5.2 漏洞挖掘权限</a>
-  </h3>
-  <div class="paper-title-en">Anthropic Confirms Limited Mythos 5.2 Access in AWS GovCloud</div>
-  <p class="paper-summary">Anthropic 确认已在 AWS GovCloud 环境中向获得批准的团队有限开放其 AI 模型 Mythos 5.2。该模型可协助安全人员在符合国际武器贸易条例（ITAR）的工作负载中检测软件缺陷并拟定修复方案。</p>
-  <ul class="highlights"><li>AI 模型获准用于漏洞检测与修复</li><li>支持符合合规要求的工作负载</li></ul>
-  <div class="paper-actions">
-    <a class="btn-link" href="https://thedefiant.io/frontier/ai/anthropic-confirms-limited-mythos-5-2-access-in-aws-govcloud" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
-  </div>
-</article>
-<article class="paper-card news-card" data-news-section="安全与协议研究">
-  <div class="paper-meta-row">
-    <span class="tag tag-sec-research">安全与协议研究</span>
-    <span class="tag tag-topic">密码学研究</span>
-    <span class="tag tag-cat">The Block</span>
-    <span class="paper-id">2026-11-30</span>
-  </div>
-  <h3 class="paper-title-zh">
-    <a href="https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079" target="_blank" rel="noopener noreferrer">密码学家称 Anthropic 最新密码分析成果预计不影响 BTC 和 ETH</a>
-  </h3>
-  <div class="paper-title-en">Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum</div>
-  <p class="paper-summary">密码学家 Nadim Kobeissi 表示，AI 巨头 Anthropic 即将发布的密码分析（cryptanalytic）研究成果，预计不会影响目前部署运行的 Bitcoin 或 Ethereum 网络安全性。该表态回应了市场对 AI 密码破译能力的担忧。</p>
-  <ul class="highlights"><li>Anthropic 密码分析成果预计不影响当前 BTC 与 ETH 安全</li><li>密码学家 Nadim Kobeissi 对网络底层安全性给出正面评估</li></ul>
-  <div class="paper-actions">
-    <a class="btn-link" href="https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
-  </div>
-</article>
-<article class="paper-card news-card" data-news-section="安全与协议研究">
-  <div class="paper-meta-row">
-    <span class="tag tag-sec-research">安全与协议研究</span>
-    <span class="tag tag-topic">协议研究</span>
-    <span class="tag tag-cat">Ethereum Magicians</span>
-    <span class="paper-id">2026-11-30</span>
-  </div>
-  <h3 class="paper-title-zh">
-    <a href="https://ethereum-magicians.org/t/p2p-networking-12-december-02-2026/30557" target="_blank" rel="noopener noreferrer">以太坊核心开发者召开第 12 次 P2P 网络研讨会</a>
-  </h3>
-  <div class="paper-title-en">P2P networking #12 December 02, 2026</div>
-  <p class="paper-summary">以太坊 Magicians 社区宣布将于 2026 年 12 月 2 日 09:00 UTC 举行第 12 次 P2P 网络专题会议。本次研讨会核心议题包括由 Vlad 引导的 Silver P2P 架构优化与底层网络传输效率讨论。</p>
-  <ul class="highlights"><li>以太坊核心开发者探讨 Silver P2P 网络架构改进</li></ul>
-  <div class="paper-actions">
-    <a class="btn-link" href="https://ethereum-magicians.org/t/p2p-networking-12-december-02-2026/30557" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
-  </div>
-</article>
-<article class="paper-card news-card" data-news-section="安全与协议研究">
-  <div class="paper-meta-row">
-    <span class="tag tag-sec-research">安全与协议研究</span>
-    <span class="tag tag-topic">密码学研究</span>
-    <span class="tag tag-cat">ethresear.ch</span>
-    <span class="paper-id">2026-11-30</span>
-  </div>
-  <h3 class="paper-title-zh">
-    <a href="https://ethresear.ch/t/should-we-account-for-the-extractor-caused-security-loss/26314" target="_blank" rel="noopener noreferrer">ethresear.ch 研讨基于哈希签名与 SNARK 聚合中的提取器安全损失</a>
-  </h3>
-  <div class="paper-title-en">Should we account for the extractor-caused security loss?</div>
-  <p class="paper-summary">密码学研究者探讨在以太坊拟采用的基于哈希的签名及 SNARK 聚合方案中，提取器（Extractor）造成的证明安全强度下降问题，分析基础签名方案在聚合后的安全级别是否能保持在 128 位。</p>
-  <ul class="highlights"><li>分析 SNARK 聚合下的密码学安全强度</li><li>评估提取器对签名安全性的隐性削弱</li></ul>
-  <div class="paper-actions">
-    <a class="btn-link" href="https://ethresear.ch/t/should-we-account-for-the-extractor-caused-security-loss/26314" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+    <a class="btn-link" href="https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
   </div>
 </article>
 <article class="paper-card news-card" data-news-section="安全与协议研究">
   <div class="paper-meta-row">
     <span class="tag tag-sec-research">安全与协议研究</span>
     <span class="tag tag-topic">协议架构</span>
-    <span class="tag tag-cat">Ethereum Magicians</span>
-    <span class="paper-id">2026-11-30</span>
+    <span class="tag tag-cat">The Defiant</span>
+    <span class="paper-id">2026-12-01</span>
   </div>
   <h3 class="paper-title-zh">
-    <a href="https://ethereum-magicians.org/t/focil-breakout-48-december-1-2026/30555" target="_blank" rel="noopener noreferrer">以太坊开发者讨论 FOCIL 与 Frames 及 EIP-7934 的交互</a>
+    <a href="https://thedefiant.io/news/defi/morpho-midnight-lets-borrowers-back-one-loan-with-a-basket" target="_blank" rel="noopener noreferrer">Morpho 推出 Midnight 功能：支持借款人打包最多 16 种资产进行单笔固定利率贷款</a>
   </h3>
-  <div class="paper-title-en">FOCIL Breakout #48, December 1, 2026</div>
-  <p class="paper-summary">以太坊开发者就 FOCIL（分层提议者-构建者分离/抗审查机制）展开研讨，重点评估其与 EIP-7934 及 Frames 的交互复杂性，为 ACD 会议决策提供依据，并更新了 EIP-7805 规范。</p>
-  <ul class="highlights"><li>评估 FOCIL 与 Frames 交互复杂性</li><li>更新 EIP-7805 规范细节</li></ul>
+  <div class="paper-title-en">Morpho Midnight Lets Borrowers Back One Loan With a Basket</div>
+  <p class="paper-summary">DeFi 借贷协议 Morpho 推出 Midnight 功能，允许借款人使用由最多 16 种不同资产组成的资产篮子作为抵押品，借入单笔固定利率贷款。该机制为借款人提供了组合抵押灵活性，但也需要贷款人承担该市场允许的所有抵押资产的系统风险。</p>
+  <ul class="highlights"><li>支持最多 16 种资产打包抵押</li><li>固定利率单笔贷款机制</li></ul>
   <div class="paper-actions">
-    <a class="btn-link" href="https://ethereum-magicians.org/t/focil-breakout-48-december-1-2026/30555" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+    <a class="btn-link" href="https://thedefiant.io/news/defi/morpho-midnight-lets-borrowers-back-one-loan-with-a-basket" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
   </div>
 </article>
 <article class="paper-card news-card" data-news-section="安全与协议研究">
   <div class="paper-meta-row">
     <span class="tag tag-sec-research">安全与协议研究</span>
-    <span class="tag tag-topic">EIP提案</span>
-    <span class="tag tag-cat">Ethereum Magicians</span>
-    <span class="paper-id">2026-11-30</span>
-  </div>
-  <h3 class="paper-title-zh">
-    <a href="https://ethereum-magicians.org/t/eip-8526-ssz-keccak-merkleization/30554" target="_blank" rel="noopener noreferrer">以太坊社区提出 EIP-8526 草案：SSZ Keccak 默克尔化</a>
-  </h3>
-  <div class="paper-title-en">EIP-8526: SSZ Keccak Merkleization</div>
-  <p class="paper-summary">以太坊社区提出 EIP-8526 讨论草案，旨在规范基于 SSZ（简单序列化）与 Keccak 哈希算法的默克尔化标准，以提升数据序列化与默克尔树构建的效率与兼容性。</p>
-  <ul class="highlights"><li>规范 SSZ Keccak 默克尔化标准</li><li>优化数据序列化与验证架构</li></ul>
-  <div class="paper-actions">
-    <a class="btn-link" href="https://ethereum-magicians.org/t/eip-8526-ssz-keccak-merkleization/30554" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
-  </div>
-</article>
-<article class="paper-card news-card" data-news-section="安全与协议研究">
-  <div class="paper-meta-row">
-    <span class="tag tag-sec-research">安全与协议研究</span>
-    <span class="tag tag-topic">审计技术</span>
-    <span class="tag tag-cat">SlowMist 慢雾</span>
-    <span class="paper-id">2026-11-30</span>
-  </div>
-  <h3 class="paper-title-zh">
-    <a href="https://slowmist.medium.com/slowmist-launches-ai-driven-penetration-testing-to-transform-offensive-and-defensive-security-207a0be54cd6?source=rss-4ceeedda40e8------2" target="_blank" rel="noopener noreferrer">慢雾 SlowMist 推出 AI 驱动渗透测试服务</a>
-  </h3>
-  <div class="paper-title-en">SlowMist Launches AI-Driven Penetration Testing to Transform Offensive and Defensive Security…</div>
-  <p class="paper-summary">慢雾（SlowMist）宣布推出 AI 驱动的渗透测试服务，结合大语言模型与自动化攻防技术，重塑 Web3 攻防安全范式，以提升智能合约与基础设施的漏洞挖掘与防御效率。</p>
-  <ul class="highlights"><li>慢雾推出 AI 驱动渗透测试</li><li>结合大模型提升 Web3 攻防效率</li></ul>
-  <div class="paper-actions">
-    <a class="btn-link" href="https://slowmist.medium.com/slowmist-launches-ai-driven-penetration-testing-to-transform-offensive-and-defensive-security-207a0be54cd6?source=rss-4ceeedda40e8------2" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
-  </div>
-</article>
-<article class="paper-card news-card" data-news-section="行业与监管动态">
-  <div class="paper-meta-row">
-    <span class="tag tag-sec-industry">行业与监管动态</span>
-    <span class="tag tag-topic">监管与 ETF</span>
-    <span class="tag tag-cat">CoinDesk</span>
-    <span class="paper-id">2026-11-30</span>
-  </div>
-  <h3 class="paper-title-zh">
-    <a href="https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in" target="_blank" rel="noopener noreferrer">马来西亚推出首只合规现货 Bitcoin ETF 首次面向散户投资者开放</a>
-  </h3>
-  <div class="paper-title-en">Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in</div>
-  <p class="paper-summary">马来西亚迎来首只获得伊斯兰教法（Shariah）认证的现货 Bitcoin ETF，允许当地散户投资者直接参与加密资产投资。此前该国的相关加密基金仅允许高净值专业投资者购买。</p>
-  <ul class="highlights"><li>马来西亚首只符合伊斯兰教法的现货 ETF</li><li>首次正式向散户开放</li></ul>
-  <div class="paper-actions">
-    <a class="btn-link" href="https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
-  </div>
-</article>
-<article class="paper-card news-card" data-news-section="行业与监管动态">
-  <div class="paper-meta-row">
-    <span class="tag tag-sec-industry">行业与监管动态</span>
-    <span class="tag tag-topic">稳定币支付</span>
-    <span class="tag tag-cat">CoinDesk</span>
-    <span class="paper-id">2026-11-30</span>
-  </div>
-  <h3 class="paper-title-zh">
-    <a href="https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing" target="_blank" rel="noopener noreferrer">稳定币深入拉丁美洲日常支付 成为对冲通胀与跨境汇款的核心工具</a>
-  </h3>
-  <div class="paper-title-en">Crypto powers daily payments across Latin America, frequently without users knowing</div>
-  <p class="paper-summary">稳定币正在加速融入拉丁美洲的日常金融体系。从抵御本币通胀、储蓄避险到跨境汇款与海外支付，加密货币已在许多用户无感知的情况下承载着该地区日常支付的基础设施功能。</p>
-  <ul class="highlights"><li>稳定币在拉丁美洲日常金融中加速普及</li><li>广泛用于对抗通胀与跨境汇款</li></ul>
-  <div class="paper-actions">
-    <a class="btn-link" href="https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
-  </div>
-</article>
-<article class="paper-card news-card" data-news-section="行业与监管动态">
-  <div class="paper-meta-row">
-    <span class="tag tag-sec-industry">行业与监管动态</span>
-    <span class="tag tag-topic">机构储备动态</span>
+    <span class="tag tag-topic">抗量子密码</span>
     <span class="tag tag-cat">The Block</span>
+    <span class="paper-id">2026-12-01</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://www.theblock.co/news/web3/2026-12-01-fireblocks-quantum-safe-bitcoin-transactions-cheap-as-coffee-446110" target="_blank" rel="noopener noreferrer">Fireblocks 发布开源研究，大幅降低比特币抗量子交易成本</a>
+  </h3>
+  <div class="paper-title-en">Fireblocks makes quantum-safe bitcoin transactions cheap as coffee in new open-source research</div>
+  <p class="paper-summary">Fireblocks 基于 StarkWare 此前的交易格式发布最新开源研究，成功将比特币主网上的抗量子安全交易成本降低至如同购买咖啡般低廉，为应对未来量子计算对比特币网络和加密密码学的潜在威胁提供了高性价比的防护方案。</p>
+  <ul class="highlights"><li>基于 StarkWare 技术大幅降低比特币抗量子交易手续费</li><li>开源研究提升比特币网络对未来量子计算威胁的防御能力</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://www.theblock.co/news/web3/2026-12-01-fireblocks-quantum-safe-bitcoin-transactions-cheap-as-coffee-446110" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="安全与协议研究">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-research">安全与协议研究</span>
+    <span class="tag tag-topic">密码学研究</span>
+    <span class="tag tag-cat">CoinDesk</span>
+    <span class="paper-id">2026-12-01</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes" target="_blank" rel="noopener noreferrer">以太坊研究员 Justin Drake 与 Vitalik 讨论抗量子密码学与哈希函数优势</a>
+  </h3>
+  <div class="paper-title-en">Ethereum researcher says Anthropic&#39;s AI finding vindicates Bitcoin&#39;s bet on hashes</div>
+  <p class="paper-summary">以太坊研究员 Justin Drake 表示，Anthropic 的最新发现证实了比特币与以太坊依赖哈希算法防范量子计算的先见之明，呼吁其他公链效仿；而 Vitalik Buterin 则指出，加密行业目前用于保障隐私的密码学工具基础正面临更具挑战的确定性检验。</p>
+  <ul class="highlights"><li>Justin Drake 强调哈希算法是公链应对抗量子攻击的关键保障</li><li>Vitalik 提醒现有隐私计算底层密码学工具面临的新考验</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="安全与协议研究">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-research">安全与协议研究</span>
+    <span class="tag tag-topic">治理与安全</span>
+    <span class="tag tag-cat">Ethereum Magicians</span>
+    <span class="paper-id">2026-12-01</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://ethereum-magicians.org/t/ai-agents-in-daos-what-should-be-the-boundary-of-agent-authority/30564" target="_blank" rel="noopener noreferrer">Ethereum Magicians 社区探讨 DAO 中 AI Agent 的权限边界与安全风险</a>
+  </h3>
+  <div class="paper-title-en">AI Agents in DAOs: What Should Be the Boundary of Agent Authority..?</div>
+  <p class="paper-summary">Ethereum Magicians 论坛发起关于 AI Agent 在 DAO 中权限边界的讨论。随着自主 Agent 逐步接管国库管理、提案分析与链上交易，缺乏严格权限隔离可能引发治理攻击与国库资金风险，社区正探讨如何在提升效率的同时设计强确定性的权限限制体系。</p>
+  <ul class="highlights"><li>探讨 AI Agent 接管 DAO 治理与国库时的权限边界设计</li><li>分析自主 Agent 缺乏权限隔离可能带来的链上攻击面</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://ethereum-magicians.org/t/ai-agents-in-daos-what-should-be-the-boundary-of-agent-authority/30564" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="安全与协议研究">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-research">安全与协议研究</span>
+    <span class="tag tag-topic">密码学与 FHE</span>
+    <span class="tag tag-cat">ethresear.ch</span>
+    <span class="paper-id">2026-12-01</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://ethresear.ch/t/some-non-consensus-optimistic-predictions-on-the-future-of-fhe-and-obfuscation-given-recent-lattice-news/26316" target="_blank" rel="noopener noreferrer">以太坊研究探讨格密码算法量子破解进展及 FHE 未来路线</a>
+  </h3>
+  <div class="paper-title-en">Some non-consensus optimistic predictions on the future of FHE (and obfuscation) given recent lattice news</div>
+  <p class="paper-summary">针对近期针对环上带错误学习（Ring-LWE）及模带错误学习（Module-LWE）等格密码假设的量子攻击研究，ethresear.ch 文章探讨了对 BFV、CKKS 等主流全同态加密算法的影响，并提出了转向纯 LWE 及探索备选可编程密码原型的非共识乐观预测。</p>
+  <ul class="highlights"><li>分析格密码理论新突破对主流 FHE 算法的安全冲击</li><li>提出应对抗量子威胁的新型可编程密码学替代方案与演化方向</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://ethresear.ch/t/some-non-consensus-optimistic-predictions-on-the-future-of-fhe-and-obfuscation-given-recent-lattice-news/26316" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="安全与协议研究">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-research">安全与协议研究</span>
+    <span class="tag tag-topic">密码学研究</span>
+    <span class="tag tag-cat">a16z Crypto</span>
+    <span class="paper-id">2026-12-01</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://a16zfrontier.com/posts/article/anthropic-quantum-lattice-jolt/" target="_blank" rel="noopener noreferrer">Anthropic量子算法对格密码零知识证明系统与Jolt的影响分析</a>
+  </h3>
+  <div class="paper-title-en">What Anthropic’s quantum algorithms mean for lattice-based proof systems and Jolt</div>
+  <p class="paper-summary">Anthropic近期提出了一种可在拟多项式时间内解决特定模格问题的量子算法，对NIST的ML-KEM与ML-DSA标准产生影响。a16z Crypto分析了该算法对基于格的零知识证明系统及Jolt zkVM架构的潜在安全性冲击与工程应对策略。</p>
+  <ul class="highlights"><li>分析量子算法对格密码学及SNARK/Jolt系统的影响</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://a16zfrontier.com/posts/article/anthropic-quantum-lattice-jolt/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="安全与协议研究">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-research">安全与协议研究</span>
+    <span class="tag tag-topic">MEV与基础设施</span>
+    <span class="tag tag-cat">Flashbots Collective</span>
     <span class="paper-id">2026-11-30</span>
   </div>
   <h3 class="paper-title-zh">
-    <a href="https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095" target="_blank" rel="noopener noreferrer">Bitmine 增持 7640 枚 ETH 储备资产达 109 亿美元占比 4.98%</a>
+    <a href="https://collective.flashbots.net/t/mev-boost-is-moving-to-the-pbs-foundation/6151" target="_blank" rel="noopener noreferrer">Flashbots宣布将MEV-Boost移交至PBS Foundation</a>
   </h3>
-  <div class="paper-title-en">Bitmine adds 7,640 ETH as Tom Lee warns AI threats could speed blockchain shift</div>
-  <p class="paper-summary">Bitmine 再次买入 7640 枚 ETH，使其以太坊持仓占到 ETH 总供应量的 4.98%，国库总资产规模达到 109 亿美元。同时 Tom Lee 警告称 AI 威胁或将加速传统机构向区块链架构转型。</p>
-  <ul class="highlights"><li>Bitmine 持有 ETH 供应量达 4.98%</li><li>国库资产总额升至 109 亿美元</li></ul>
+  <div class="paper-title-en">MEV-Boost is moving to the PBS Foundation</div>
+  <p class="paper-summary">Flashbots宣布将其核心公共基础设施MEV-Boost的维护与管理权移交至非营利组织PBS Foundation。过去一年PBSF已承接其主要开发工作，此次过渡旨在确保以太坊PBS生态核心组件的独立治理与长期可持续发展。</p>
+  <ul class="highlights"><li>MEV-Boost治理权正式移交至非营利组织PBS Foundation</li></ul>
   <div class="paper-actions">
-    <a class="btn-link" href="https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+    <a class="btn-link" href="https://collective.flashbots.net/t/mev-boost-is-moving-to-the-pbs-foundation/6151" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
   </div>
 </article>
 <article class="paper-card news-card" data-news-section="行业与监管动态">
   <div class="paper-meta-row">
     <span class="tag tag-sec-industry">行业与监管动态</span>
-    <span class="tag tag-topic">行业动态</span>
+    <span class="tag tag-topic">监管与合规</span>
+    <span class="tag tag-cat">The Block</span>
+    <span class="paper-id">2026-12-01</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261" target="_blank" rel="noopener noreferrer">Uphold 收购德国 DLT Finance 以在欧洲拓展代币化证券业务</a>
+  </h3>
+  <div class="paper-title-en">Uphold acquires Germany’s DLT Finance to expand tokenized securities in Europe</div>
+  <p class="paper-summary">加密平台 Uphold 宣布已完成对德国加密基础设施公司 DLT Finance 的收购。通过此次收购，Uphold 获得了 9 项 MiFID 许可证以及欧洲 MiCA 框架下的合规授权，将正式在欧洲市场推出合规的代币化证券服务。</p>
+  <ul class="highlights"><li>获取 9 项 MiFID 许可证及 MiCA 授权</li><li>加速欧洲代币化证券市场布局</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="行业与监管动态">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-industry">行业与监管动态</span>
+    <span class="tag tag-topic">稳定币动态</span>
+    <span class="tag tag-cat">The Defiant</span>
+    <span class="paper-id">2026-12-01</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://thedefiant.io/news/tokens/ripple-s-rlusd-pulls-ahead-as-usd1-supply-shrinks" target="_blank" rel="noopener noreferrer">Ripple RLUSD 竞争优势扩大，World Liberty 旗下 USD1 单日缩水 2.58 亿枚</a>
+  </h3>
+  <div class="paper-title-en">Ripple’s RLUSD Pulls Ahead as USD1 Supply Shrinks</div>
+  <p class="paper-summary">稳定币市场格局发生变动，World Liberty Financial 旗下的 USD1 稳定币供应量单日锐减 2.58 亿枚，流失主要集中在 Ethereum 和 Solana 链上。与此同时，Ripple 发行的稳定币 RLUSD 市场份额逐步扩大。</p>
+  <ul class="highlights"><li>USD1 单日供应量减少 2.58 亿枚</li><li>资金流失主要集中于 Ethereum 和 Solana</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://thedefiant.io/news/tokens/ripple-s-rlusd-pulls-ahead-as-usd1-supply-shrinks" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="行业与监管动态">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-industry">行业与监管动态</span>
+    <span class="tag tag-topic">稳定币动态</span>
     <span class="tag tag-cat">CoinDesk</span>
+    <span class="paper-id">2026-12-01</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead" target="_blank" rel="noopener noreferrer">Ripple 旗下稳定币 RLUSD 流通量突破，领先特朗普家族关联稳定币 USD1</a>
+  </h3>
+  <div class="paper-title-en">Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead</div>
+  <p class="paper-summary">Ripple 发行的美元稳定币 RLUSD 流通量较 World Liberty Financial 的 USD1 高出约 12%，形成 2.8 亿美元的领先优势。此前 USD1 单日减少约 2.58 亿枚代币，促使 RLUSD 实现反超。</p>
+  <ul class="highlights"><li>RLUSD 流通量超越特朗普家族稳定币 USD1 2.8 亿美元</li><li>USD1 单日销毁/缩减超 2.58 亿枚代币</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="行业与监管动态">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-industry">行业与监管动态</span>
+    <span class="tag tag-topic">RWA与代币化</span>
+    <span class="tag tag-cat">The Block</span>
+    <span class="paper-id">2026-12-01</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://www.theblock.co/news/web3/2026-12-01-moonpays-dflow-api-tokenized-stock-trading-solana-448231" target="_blank" rel="noopener noreferrer">DFlow 推出美股代币化 API，拟在 Solana 生态扩大股票交易流动性</a>
+  </h3>
+  <div class="paper-title-en">MoonPay’s DFlow launches API to expand tokenized stock trading on Solana</div>
+  <p class="paper-summary">MoonPay 旗下 DFlow 宣布即将向 6 款 Solana 应用开放其股票交易 API，旨在推动美股代币化资产在 Solana 链上的流动性与交易生态发展，为 Web3 用户提供更多 RWA 交易服务。</p>
+  <ul class="highlights"><li>DFlow 推出股票交易 API，覆盖 6 款 Solana 应用</li><li>旨在扩展 Solana 链上美股代币化交易流动性</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://www.theblock.co/news/web3/2026-12-01-moonpays-dflow-api-tokenized-stock-trading-solana-448231" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="行业与监管动态">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-industry">行业与监管动态</span>
+    <span class="tag tag-topic">监管与并购</span>
+    <span class="tag tag-cat">CoinDesk</span>
+    <span class="paper-id">2026-12-01</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe" target="_blank" rel="noopener noreferrer">Uphold 收购 DLT Finance，进军欧洲受监管代币化证券市场</a>
+  </h3>
+  <div class="paper-title-en">Uphold buys DLT Finance to expand into regulated tokenized securities in Europe</div>
+  <p class="paper-summary">加密平台 Uphold 宣布收购具有合规资质的 DLT Finance，以扩大其在欧洲的业务版图。本次收购旨在帮助银行、经纪商与金融科技公司在欧洲合规框架下向客户提供代币化证券及其他数字资产服务。</p>
+  <ul class="highlights"><li>Uphold 收购 DLT Finance 加强欧洲合规业务布局</li><li>推进针对银行与金融机构的代币化证券服务</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="行业与监管动态">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-industry">行业与监管动态</span>
+    <span class="tag tag-topic">稳定币动态</span>
+    <span class="tag tag-cat">DL News</span>
     <span class="paper-id">2026-11-30</span>
   </div>
   <h3 class="paper-title-zh">
-    <a href="https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc" target="_blank" rel="noopener noreferrer">Binance 用户安全基金清空 BTC 持仓并补充 5 亿美元 USDC</a>
+    <a href="https://www.dlnews.com/articles/markets/hsbc-redcoin-stablecoin-surpasses-100000-users-in-first-month/" target="_blank" rel="noopener noreferrer">汇丰银行港元稳定币RedCoin上线首月用户突破10万</a>
   </h3>
-  <div class="paper-title-en">Binance&#39;s emergency fund is out of bitcoin, months after buying 15,000 BTC</div>
-  <p class="paper-summary">Binance 近日从其 SAFU（用户安全基金）中转出最后 7,500 枚 BTC，因某项未具名的监管要求，基金转而注入 5 亿美元 USDC。这使得该基金规模低于此前自身设定的 8 亿美元下限。</p>
-  <ul class="highlights"><li>Binance 因监管要求清空 SAFU 基金中的 BTC</li><li>补充 5 亿美元 USDC 后基金总额低于 8 亿下限</li></ul>
+  <div class="paper-title-en">HSBC RedCoin stablecoin surpasses 100,000 users in first month</div>
+  <p class="paper-summary">汇丰银行（HSBC）宣布其推出的港元稳定币 RedCoin 在上线首月内用户量已突破 10 万名。该稳定币通过汇丰旗下的 PayMe 支付网络接入，允许用户开展日常消费支付与资金转账服务。</p>
+  <ul class="highlights"><li>汇丰港元稳定币RedCoin首月用户量突破10万</li></ul>
   <div class="paper-actions">
-    <a class="btn-link" href="https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+    <a class="btn-link" href="https://www.dlnews.com/articles/markets/hsbc-redcoin-stablecoin-surpasses-100000-users-in-first-month/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="行业与监管动态">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-industry">行业与监管动态</span>
+    <span class="tag tag-topic">监管动态</span>
+    <span class="tag tag-cat">DL News</span>
+    <span class="paper-id">2026-11-30</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://www.dlnews.com/articles/regulation/ukraines-parliament-approves-bill-to-regulate-and-tax-crypto-assets/" target="_blank" rel="noopener noreferrer">乌克兰议会通过加密资产监管与征税法案</a>
+  </h3>
+  <div class="paper-title-en">Ukraine’s parliament approves bill to regulate and tax crypto assets</div>
+  <p class="paper-summary">乌克兰议会已正式通过一项加密资产监管与税收法案。该法案目前正等待乌克兰总统签署，大部分核心条款预计将于 2027 年 7 月正式生效，旨在为乌克兰国内加密货币行业建立明确的监管制度与税收框架。</p>
+  <ul class="highlights"><li>乌克兰通过加密法案，预计2027年7月正式生效实施</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://www.dlnews.com/articles/regulation/ukraines-parliament-approves-bill-to-regulate-and-tax-crypto-assets/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
   </div>
 </article>
   </div>
   <details class="filtered-box">
-  <summary>已去噪过滤论文（10 篇）— 点击展开复查</summary>
+  <summary>已去噪过滤论文（8 篇）— 点击展开复查</summary>
   <ul class="filtered-list">
 <li class="filtered-item">
   <div class="filtered-head">
-    <span class="tag tag-cat" style="margin-right:0.4rem">Ethereum Magicians</span>
-    <a href="https://ethereum-magicians.org/t/all-core-devs-testing-acdt-106-december-7-2026/30560" target="_blank" rel="noopener noreferrer">All Core Devs - Testing (ACDT) #106, December 7, 2026</a>
+    <span class="tag tag-cat" style="margin-right:0.4rem">The Defiant</span>
+    <a href="https://thedefiant.io/frontier/markets/cerebras-shares-jump-27-5-after-nvidia-partnership" target="_blank" rel="noopener noreferrer">Cerebras Shares Jump 27.5% After NVIDIA Partnership</a>
   </div>
-  <div class="filtered-en">All Core Devs - Testing (ACDT) #106, December 7, 2026</div>
+  <div class="filtered-en">Cerebras Shares Jump 27.5% After NVIDIA Partnership</div>
   
-  <div class="filtered-reason">去噪原因：仅为核心开发者日常会议日程预告且内容待定，缺乏实质技术讨论。</div>
+  <div class="filtered-reason">去噪原因：属于传统芯片与 AI 股票行情分析，缺乏区块链与 Web3 实质信息。</div>
 </li>
 <li class="filtered-item">
   <div class="filtered-head">
     <span class="tag tag-cat" style="margin-right:0.4rem">CoinDesk</span>
-    <a href="https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect" target="_blank" rel="noopener noreferrer">DATs are attracting activist investors. Here’s what shareholders can expect</a>
+    <a href="https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting" target="_blank" rel="noopener noreferrer">Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting</a>
   </div>
-  <div class="filtered-en">DATs are attracting activist investors. Here’s what shareholders can expect</div>
+  <div class="filtered-en">Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting</div>
   
-  <div class="filtered-reason">去噪原因：偏向传统公司治理与观点讨论，缺乏技术及链上安全信息量。</div>
-</li>
-<li class="filtered-item">
-  <div class="filtered-head">
-    <span class="tag tag-cat" style="margin-right:0.4rem">The Block</span>
-    <a href="https://www.theblock.co/news/markets/2026-11-30-defi-development-sol-treasury-12-weeks-chad-448106" target="_blank" rel="noopener noreferrer">DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks</a>
-  </div>
-  <div class="filtered-en">DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks</div>
-  
-  <div class="filtered-reason">去噪原因：常规机构资产购买与市场增持播报，缺乏技术或安全信息量。</div>
+  <div class="filtered-reason">去噪原因：属于传统科技巨头与美国国会的监管质询，无区块链直接关联。</div>
 </li>
 <li class="filtered-item">
   <div class="filtered-head">
     <span class="tag tag-cat" style="margin-right:0.4rem">The Defiant</span>
-    <a href="https://thedefiant.io/converge/tradfi-and-fintech/cme-targets-dec-15-launch-for-nba-team-index-futures" target="_blank" rel="noopener noreferrer">CME Targets Dec. 15 Launch for NBA Team Index Futures</a>
+    <a href="https://thedefiant.io/frontier/infrastructure/bloom-energy-jumps-after-report-of-spacex-fuel-cell-plan" target="_blank" rel="noopener noreferrer">Bloom Energy Jumps After Report of SpaceX Fuel Cell Plan</a>
   </div>
-  <div class="filtered-en">CME Targets Dec. 15 Launch for NBA Team Index Futures</div>
+  <div class="filtered-en">Bloom Energy Jumps After Report of SpaceX Fuel Cell Plan</div>
   
-  <div class="filtered-reason">去噪原因：传统金融衍生品与体育指数相关公告，与 Web3 及区块链生态无关。</div>
+  <div class="filtered-reason">去噪原因：属于传统能源公司概念股分析，不包含任何 Web3 或底层技术信息。</div>
 </li>
 <li class="filtered-item">
   <div class="filtered-head">
     <span class="tag tag-cat" style="margin-right:0.4rem">The Defiant</span>
-    <a href="https://thedefiant.io/frontier/markets/anthropic-shares-jump-8-8-extending-post-ipo-rebound" target="_blank" rel="noopener noreferrer">Anthropic Shares Jump 8.8%, Extending Post-IPO Rebound</a>
+    <a href="https://thedefiant.io/frontier/technology/nvidia-ceo-was-due-to-see-alice-huang-after-inquiry-nyt" target="_blank" rel="noopener noreferrer">Nvidia CEO Was Due to See Alice Huang After Inquiry: NYT</a>
   </div>
-  <div class="filtered-en">Anthropic Shares Jump 8.8%, Extending Post-IPO Rebound</div>
+  <div class="filtered-en">Nvidia CEO Was Due to See Alice Huang After Inquiry: NYT</div>
   
-  <div class="filtered-reason">去噪原因：该内容属于常规公司股票价格波动与市场分析，缺乏加密或安全技术价值。</div>
+  <div class="filtered-reason">去噪原因：非 Web3 或区块链核心技术事件，涉及传统 AI 芯片企业与出口管制政策。</div>
 </li>
 <li class="filtered-item">
   <div class="filtered-head">
     <span class="tag tag-cat" style="margin-right:0.4rem">The Block</span>
-    <a href="https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662" target="_blank" rel="noopener noreferrer">Michael Saylor’s Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions</a>
+    <a href="https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243" target="_blank" rel="noopener noreferrer">Hut 8 signs 18-year, $7.2 billion data center lease with frontier AI lab; stock jumps 12%</a>
   </div>
-  <div class="filtered-en">Michael Saylor’s Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions</div>
+  <div class="filtered-en">Hut 8 signs 18-year, $7.2 billion data center lease with frontier AI lab; stock jumps 12%</div>
   
-  <div class="filtered-reason">去噪原因：纯机构增持与持仓浮亏的币价市场报导，缺乏实质技术或安全信息量。</div>
+  <div class="filtered-reason">去噪原因：比特币矿企转向 AI 数据中心租赁的商业合作新闻及股价涨幅播报。</div>
 </li>
 <li class="filtered-item">
   <div class="filtered-head">
     <span class="tag tag-cat" style="margin-right:0.4rem">The Block</span>
-    <a href="https://www.theblock.co/learn/defi/defi-basics-444901" target="_blank" rel="noopener noreferrer">DeFi Basics</a>
+    <a href="https://www.theblock.co/news/business/2026-12-01-eric-trump-backed-american-bitcoin-shares-rise-following-hut-8-deal-worth-up-to-460-million-448230" target="_blank" rel="noopener noreferrer">Eric Trump-backed American Bitcoin shares rise following Hut 8 deal worth up to $460 million</a>
   </div>
-  <div class="filtered-en">DeFi Basics</div>
+  <div class="filtered-en">Eric Trump-backed American Bitcoin shares rise following Hut 8 deal worth up to $460 million</div>
   
-  <div class="filtered-reason">去噪原因：DeFi 初级科普教学文章，无即时技术突破、安全事件或协议研究价值。</div>
-</li>
-<li class="filtered-item">
-  <div class="filtered-head">
-    <span class="tag tag-cat" style="margin-right:0.4rem">CoinDesk</span>
-    <a href="https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price" target="_blank" rel="noopener noreferrer">Strategy’s MSCI index exit may weigh on bitcoin’s price</a>
-  </div>
-  <div class="filtered-en">Strategy’s MSCI index exit may weigh on bitcoin’s price</div>
-  
-  <div class="filtered-reason">去噪原因：纯行情预测与价格走势分析，缺乏链上技术与安全信息量。</div>
+  <div class="filtered-reason">去噪原因：纯属矿企美股并购交易软文及盘前股价波动播报，无技术或安全价值。</div>
 </li>
 <li class="filtered-item">
   <div class="filtered-head">
     <span class="tag tag-cat" style="margin-right:0.4rem">Ethereum Magicians</span>
-    <a href="https://ethereum-magicians.org/t/eip-editing-office-hour-eip-erc-meeting-121-december-1-2026/30553" target="_blank" rel="noopener noreferrer">EIP Editing Office Hour (EIP + ERC ) Meeting #121, December 1, 2026</a>
+    <a href="https://ethereum-magicians.org/t/focil-breakout-49-december-8-2026/30571" target="_blank" rel="noopener noreferrer">FOCIL Breakout #49, December 8, 2026</a>
   </div>
-  <div class="filtered-en">EIP Editing Office Hour (EIP + ERC ) Meeting #121, December 1, 2026</div>
+  <div class="filtered-en">FOCIL Breakout #49, December 8, 2026</div>
   
-  <div class="filtered-reason">去噪原因：该内容为以太坊 EIP 编辑例行会议议程，缺乏实质性技术或安全突破信息。</div>
+  <div class="filtered-reason">去噪原因：该条目仅为会议时间与未定的议程公告，缺乏实质性技术或安全探讨内容。</div>
 </li>
 <li class="filtered-item">
   <div class="filtered-head">
-    <span class="tag tag-cat" style="margin-right:0.4rem">Ethereum Magicians</span>
-    <a href="https://ethereum-magicians.org/t/rpc-standards-39-november-30-2026/30552" target="_blank" rel="noopener noreferrer">RPC Standards #39, November 30, 2026</a>
+    <span class="tag tag-cat" style="margin-right:0.4rem">TRM Labs</span>
+    <a href="https://www.trmlabs.com/resources/blog/building-trust-in-the-ai-economy" target="_blank" rel="noopener noreferrer">Building Trust in the AI Economy | TRM Labs</a>
   </div>
-  <div class="filtered-en">RPC Standards #39, November 30, 2026</div>
+  <div class="filtered-en">Building Trust in the AI Economy | TRM Labs</div>
   
-  <div class="filtered-reason">去噪原因：该内容为 RPC 规范的例行文档清理与类型修正，缺乏实质性技术与安全信息。</div>
+  <div class="filtered-reason">去噪原因：该内容属于概念性行业讨论与软文，缺乏具体的链上安全或技术信息量。</div>
 </li>
   </ul>
 </details>

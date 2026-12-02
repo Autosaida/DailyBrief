@@ -1,0 +1,687 @@
+{
+  "date": "2026-12-02",
+  "model": "openai-gemini-3.6-flash",
+  "generated_at": "2026-12-02T01:15:54.198Z",
+  "arxiv": {
+    "date": "2026-12-02",
+    "query_date": "2026-12-01",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "total_fetched": 8,
+    "kept_count": 7,
+    "filtered_count": 1,
+    "papers": [
+      {
+        "url": "https://arxiv.org/abs/2611.31929",
+        "arxiv_id": "2611.31929",
+        "pdf_url": "https://arxiv.org/pdf/2611.31929",
+        "title_en": "Shuttle: Dependency-Attributed Workflow Evolution for Smart Contract Auditing",
+        "title_zh": "基于依赖归因工作流演化的智能合约审计框架",
+        "authors": [
+          "Yue Xue",
+          "Yi Rong",
+          "Ziqiao Kong",
+          "Ronghui Gu",
+          "Dan She",
+          "Yuannan Yang",
+          "Zhiju Yang",
+          "Yuqiang Sun"
+        ],
+        "categories": [
+          "cs.SE"
+        ],
+        "published_at": "2026-11-29T00:00:00.000Z",
+        "version": "v2",
+        "is_update": true,
+        "created_date": "2026-11-24",
+        "updated_date": "2026-11-29",
+        "comment": "15 pages, 9 figures, 11 tables",
+        "keep": true,
+        "topic": "智能合约漏洞审计",
+        "summary": "针对大语言模型在智能合约审计中面对跨函数漏洞容易遗失关键线索且粗粒度重写易引发性能倒退的痛点，提出基于溯源图归因的工作流演化系统 Shuttle 及审计框架 LucidScan。该系统将执行展开为实例级依赖图，定位线索遗失节点并保护有效编辑。验证集召回率从 28.6% 提升至 70.3%，在 896 名选手参加的公开审计比赛中高危漏洞召回率并列第一（75.0%）。",
+        "highlights": [
+          "提出基于溯源图归因的约束化 LLM 工作流演化机制",
+          "验证集平均召回率从 28.6% 提升至 70.3%",
+          "在实战公开审计大赛高危漏洞召回率并列第一"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.39610",
+        "arxiv_id": "2611.39610",
+        "pdf_url": "https://arxiv.org/pdf/2611.39610",
+        "title_en": "Sunk Slippage Is Not a General Cost: A Structural Census of 901 DeFi Exploit Proofs-of-Concept",
+        "title_zh": "901个DeFi攻击概念验证解构：沉没滑点非通用成本",
+        "authors": [
+          "Sihao Kou",
+          "Qingni Shen"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-11-29T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-11-29",
+        "updated_date": "2026-11-29",
+        "comment": "Work in progress; full version to follow",
+        "keep": true,
+        "topic": "DeFi安全与攻击成本",
+        "summary": "针对DeFi攻击模型将价格滑点盲目视作通用沉没成本的假设缺陷，对DeFiHackLabs中901个攻击概念验证（PoC）进行结构化解构与实证测量。研究发现在149起价格/预言机操纵事件中，仅6.7%的事件真实存在沉没滑点成本；超过半数攻击通过直接写入或账目膨胀触发，几乎无交易滑点。攻击者的核心成本在于Gas费、闪电贷手续费与抢跑竞争。",
+        "highlights": [
+          "首次对901个DeFi攻击PoC进行结构性分类与实证解构",
+          "证实仅6.7%的价格操纵攻击存在真实的沉没滑点成本",
+          "揭示Gas与闪电贷手续费才是绝大多数DeFi攻击的核心成本"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.41377",
+        "arxiv_id": "2611.41377",
+        "pdf_url": "https://arxiv.org/pdf/2611.41377",
+        "title_en": "When the Peg Breaks: Modeling and Measuring Stablecoin Depeg Losses across DeFi",
+        "title_zh": "当锚定打破：DeFi中稳定币脱锚损失的模型与实证度量",
+        "authors": [
+          "Weilin Li",
+          "Jiahua Xu"
+        ],
+        "categories": [
+          "cs.CR",
+          "q-fin.RM"
+        ],
+        "published_at": "2026-11-30T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-11-30",
+        "updated_date": "2026-11-30",
+        "keep": true,
+        "topic": "DeFi稳定币脱锚风险",
+        "summary": "针对稳定币脱锚损失沿DeFi借贷与AMM协议拓扑网络传导扩散的现象，首次提出DeFi集成脱锚损失传导模型。研究分析了过去三年34起市值超千万美元的脱锚事件，发现在15起借贷市场预言机按原价定价的事件中共造成6.868亿美元损失，其中66%由未持币的出借人承担（预言机套利）。评估显示若USDT价格减半，出借人潜在损失可达10.5亿美元。",
+        "highlights": [
+          "构建首个基于协议拓扑图的DeFi脱锚损失传导与计算模型",
+          "实证揭示15起预言机套利事件中66%损失由未持币出借人承担",
+          "评估顶级稳定币价格减半对DeFi借贷市场的最大清算风险"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.41303",
+        "arxiv_id": "2611.41303",
+        "pdf_url": "https://arxiv.org/pdf/2611.41303",
+        "title_en": "Keep Compliance in a Pseudonymous World: A Federated Mixture of Experts for Illicit-Address Screening",
+        "title_zh": "匿名世界中的合规：用于非法地址筛查的联合混合专家模型",
+        "authors": [
+          "Qian'ang Mao",
+          "Shujing Qiu",
+          "Yuxuan Zhang",
+          "Jiaqi Yan"
+        ],
+        "categories": [
+          "cs.LG"
+        ],
+        "published_at": "2026-11-30T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-11-30",
+        "updated_date": "2026-11-30",
+        "keep": true,
+        "topic": "区块链反洗钱与安全",
+        "summary": "针对虚拟资产服务商（VASP）因数据隐私隔离导致反洗钱风险视图碎片化的问题，提出具备可审计性的联合混合专家框架AEGIS。该方案将FedSage模型迁移至双路径GraphSAGE基座，结合七类洗钱模式特征与客户专属残差专家网络，通过双轨专家自适应机制筛选监督路径。在以太坊钓鱼与制裁图谱等8个场景下，平均F1值从基线的0.751提升至0.839。",
+        "highlights": [
+          "提出适用于VASP数据合规约束的联合混合专家图神经网络",
+          "引入结合洗钱特征与客户残差专家的双轨自适应评估机制",
+          "在8个跨链与以太坊真实反洗钱数据集上平均F1值达0.839"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.39871",
+        "arxiv_id": "2611.39871",
+        "pdf_url": "https://arxiv.org/pdf/2611.39871",
+        "title_en": "Does Delegation Deliver? Identifying Challenges in Proof of Stake with Delegation",
+        "title_zh": "委托机制是否履约？委托权益证明机制的实证挑战",
+        "authors": [
+          "Saidu Sokoto",
+          "Leonhard Balduf",
+          "Onur Ascigil",
+          "Wen Yang",
+          "Qiming Ye",
+          "Gareth Tyson",
+          "Micha{\\l} Kr\\'ol"
+        ],
+        "categories": [
+          "cs.GT"
+        ],
+        "published_at": "2026-11-29T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-11-29",
+        "updated_date": "2026-11-29",
+        "keep": true,
+        "topic": "链上共识治理实证",
+        "summary": "针对基于委托的权益证明（PoSD）机制在去中心化与经济可持续性方面的假设缺失问题，对最大的 PoSD 网络 Solana 进行为期 15 个月的实证测量。研究发现 Solana 的控制权高度集中，仅 0.003% 的委托人控制着具备阻断能力的质押份额；经济生态脆弱，高达 45% 的验证者处于亏损运营状态；且委托人做出质押决策时更关注佣金与生态关联度而非验证者的服务质量与可靠性。",
+        "highlights": [
+          "首次对Solana最大规模PoSD网络展开长达15个月的全面实证",
+          "揭示仅0.003%的委托人控制着足以阻断网络的关键质押份额",
+          "发现高达45%的验证者长期亏损且委托行为严重脱离质量指标"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.38890",
+        "arxiv_id": "2611.38890",
+        "pdf_url": "https://arxiv.org/pdf/2611.38890",
+        "title_en": "Structure-Aware Merkle Trees for Tamper-Localizable Dataset and Model Integrity on Blockchain and Distributed Storage",
+        "title_zh": "面向数据集与模型完整性篡改定位的结构感知默克尔树",
+        "authors": [
+          "Zeeshan Ali",
+          "Dajana Cassioli"
+        ],
+        "categories": [
+          "cs.CR",
+          "cs.DC"
+        ],
+        "published_at": "2026-11-28T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-11-28",
+        "updated_date": "2026-11-28",
+        "comment": "6 pages. Accepted for presentation at the 15th International Workshop on Cloud and Edge Computing, and Applications Management (CloudAM 2026), co-located with the 19th IEEE/ACM International Conference on Utility and Cloud Computing (UCC 2026), Florianopolis, Brazil. Publication in IEEE Xplore pending",
+        "keep": true,
+        "topic": "数据完整性验证",
+        "summary": "针对传统默克尔树仅能校验整文件哈希而无法准确定位局部篡改位置的缺陷，提出一种结构感知默克尔树框架。该框架按表格列或模型张量逐项构建树结构并将叶节点绑定至属性名，仅将根哈希与哈希方案标识锚定至链上智能合约。验证者通过重构树对比即可在无需信任第三方的情况下精确定位发生变化的行列或张量。原型测试显示在秒级开销内实现了 100% 的精准篡改定位。",
+        "highlights": [
+          "提出按列或张量建立层级关联的结构感知默克尔树设计",
+          "结合智能合约链上锚定，实现无须第三方的精细化篡改定位",
+          "实验证实哈希开销小于1秒且能精确定位到具体数据单元"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2509.20356",
+        "arxiv_id": "2509.20356",
+        "pdf_url": "https://arxiv.org/pdf/2509.20356",
+        "title_en": "Hierarchical Functionality-oriented Layer-2 Scaling for Decentralized Resource Markets",
+        "title_zh": "去中心化资源市场中面向功能的分层二层扩容架构",
+        "authors": [
+          "Mohamed E. Najd",
+          "Ghada Almashaqbeh"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-11-30T00:00:00.000Z",
+        "version": "v2",
+        "is_update": true,
+        "created_date": "2025-09-24",
+        "updated_date": "2026-11-30",
+        "keep": true,
+        "topic": "Layer-2扩容架构",
+        "summary": "针对去中心化资源市场在大规模实时交易场景下的吞吐量瓶颈，提出混合侧链与分片架构 Layer-2 方案 marketPrism。该方案通过依赖侧链与面向功能的业务拆分实现并行化处理，避免了高昂的跨链交易；并引入分层工作量共享机制与质押矿工权重分配以应对超载模块。分布式存储市场原型评估表明，相比单侧链方案吞吐量提升 4 倍，确认延迟降低 5 倍。",
+        "highlights": [
+          "提出面向功能的侧链与分层工作量拆分 Layer-2 扩容架构",
+          "消除了传统分片机制带来的跨侧链交易开销与延迟",
+          "原型测试显示吞吐量提升4倍且确认延迟降低5倍"
+        ]
+      }
+    ],
+    "filtered_papers": [
+      {
+        "url": "https://arxiv.org/abs/2611.38874",
+        "arxiv_id": "2611.38874",
+        "pdf_url": "https://arxiv.org/pdf/2611.38874",
+        "title_en": "Confidential Model Sharing Protocol for Distributed Transfer Learning and Blockchain-Governed Access",
+        "title_zh": "Confidential Model Sharing Protocol for Distributed Transfer Learning and Blockchain-Governed Access",
+        "authors": [
+          "Zeeshan Ali",
+          "Walter Tiberti",
+          "Andrea Marotta",
+          "Dajana Cassioli"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-11-28T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-11-28",
+        "updated_date": "2026-11-28",
+        "comment": "5 pages. Accepted and presented at IEEE RTSI 2026. Publication in IEEE Xplore pending",
+        "keep": false,
+        "topic": "其他",
+        "summary": "One of the main challenges of collaborative transfer learning (TL) is the secure model sharing across distributed edge nodes. In this paper, we propose a novel protocol for the secure publication of models and controlled access in distributed environments. Any",
+        "highlights": [],
+        "discard_reason": "仅将区块链用于迁移学习模型的存取控制，缺乏区块链核心技术贡献。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-02T01:14:07.744Z"
+  },
+  "venues": {
+    "date": "2026-12-02",
+    "query_date": "2026-12-01",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "venue_count": 68,
+    "total_fetched": 2,
+    "kept_count": 2,
+    "filtered_count": 0,
+    "papers": [
+      {
+        "url": "https://doi.org/10.1109/tsc.2026.3758671",
+        "doi": "https://doi.org/10.1109/tsc.2026.3758671",
+        "title_en": "DOMINO: Tracing Cross-Service Security Impact Propagation in Composable DeFi Ecosystems",
+        "authors": [
+          "Pengfei Li (Zhejiang University)",
+          "Lei Wu (Zhejiang University)",
+          "Yajin Zhou (Chinese University of Hong Kong)"
+        ],
+        "venue_abbr": "TSC",
+        "venue_name": "IEEE Transactions on Services Computing",
+        "venue_tier": "CCF-A",
+        "pub_date": "2026-01-01",
+        "created_date": "2026-12-01",
+        "title_zh": "DOMINO：可组合 DeFi 生态系统中的跨服务安全影响传播追踪",
+        "keep": true,
+        "topic": "DeFi可组合性安全分析",
+        "summary": "针对可组合 DeFi 生态系统中跨服务安全风险级联传播的问题，提出了 DOMINO 分析框架，用于追踪和评估服务间安全影响的动态传播链条。该技术解决了复杂协议交互下安全事件影响范围难以精确定位与界定的难题，为保护 DeFi 生态系统的整体安全防护与威胁溯源提供了重要技术支撑。",
+        "highlights": [
+          "提出 DOMINO 框架以追踪 DeFi 生态内的跨服务安全风险传播",
+          "揭示复杂可组合协议交互下的级联安全威胁机制"
+        ]
+      },
+      {
+        "url": "https://doi.org/10.1109/tdsc.2026.3758738",
+        "doi": "https://doi.org/10.1109/tdsc.2026.3758738",
+        "title_en": "Escrow-free Atomic Cross-Chain Asset Swap with Smart Multi-input Entanglement Mechanisms in Blockchains",
+        "authors": [
+          "Yongdong Wu (Jinan University)",
+          "Shishi Huang (Jinan University)",
+          "Jiao Lü (Jinan University)",
+          "Tong Li (Jinan University)",
+          "Ming Li (Guangzhou University)",
+          "Zhiquan Liu (Jinan University)",
+          "Jian Weng (Guangzhou University)"
+        ],
+        "venue_abbr": "TDSC",
+        "venue_name": "IEEE Transactions on Dependable and Secure Computing",
+        "venue_tier": "CCF-A",
+        "pub_date": "2026-01-01",
+        "created_date": "2026-12-01",
+        "title_zh": "基于智能多输入纠缠机制的无托管区块链跨链原子资产交换",
+        "keep": true,
+        "topic": "无托管跨链资产交换",
+        "summary": "针对传统跨链资产交换依赖第三方托管或存在资金锁死风险的问题，提出了基于智能多输入纠缠机制的无托管原子跨链资产交换协议。该方案在无需可信第三方中介的前提下保障了多链资产交换的原子性，有效提升了跨链交易的安全与结算效率。",
+        "highlights": [
+          "设计智能多输入纠缠机制实现无托管跨链原子资产交换",
+          "消除对第三方托管中介的信任依赖并保障跨链交易原子性"
+        ]
+      }
+    ],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-02T01:14:18.422Z"
+  },
+  "news": {
+    "date": "2026-12-02",
+    "query_date": "2026-12-01",
+    "source_count": 21,
+    "total_fetched": 23,
+    "kept_count": 15,
+    "filtered_count": 8,
+    "items": [
+      {
+        "url": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
+        "source_name": "CoinDesk",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-01T14:05:47.000Z",
+        "title_en": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
+        "title_zh": "拉斯维加斯诈骗犯因涉 2400 万美元虚假 AI 挖矿资金盘被判刑 12 年",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "执法与司法",
+        "summary": "拉斯维加斯居民 Brent Kovar 因运作涉案 2400 万美元的虚假 AI 加密挖矿项目被判处 12 年监禁。该计划以高达 30% 的年化收益率诱骗投资者，导致 400 多名受害者遭受资金损失。",
+        "highlights": [
+          "主犯被判处 12 年监禁，涉及金额达 2400 万美元",
+          "以 30% 年化收益率虚构 AI 挖矿，受害者超 400 人"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/defi/morpho-midnight-lets-borrowers-back-one-loan-with-a-basket",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-01T15:44:15.000Z",
+        "title_en": "Morpho Midnight Lets Borrowers Back One Loan With a Basket",
+        "title_zh": "Morpho 推出 Midnight 功能：支持借款人打包最多 16 种资产进行单笔固定利率贷款",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "协议架构",
+        "summary": "DeFi 借贷协议 Morpho 推出 Midnight 功能，允许借款人使用由最多 16 种不同资产组成的资产篮子作为抵押品，借入单笔固定利率贷款。该机制为借款人提供了组合抵押灵活性，但也需要贷款人承担该市场允许的所有抵押资产的系统风险。",
+        "highlights": [
+          "支持最多 16 种资产打包抵押",
+          "固定利率单笔贷款机制"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/web3/2026-12-01-fireblocks-quantum-safe-bitcoin-transactions-cheap-as-coffee-446110",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-01T14:00:00.000Z",
+        "title_en": "Fireblocks makes quantum-safe bitcoin transactions cheap as coffee in new open-source research",
+        "title_zh": "Fireblocks 发布开源研究，大幅降低比特币抗量子交易成本",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "抗量子密码",
+        "summary": "Fireblocks 基于 StarkWare 此前的交易格式发布最新开源研究，成功将比特币主网上的抗量子安全交易成本降低至如同购买咖啡般低廉，为应对未来量子计算对比特币网络和加密密码学的潜在威胁提供了高性价比的防护方案。",
+        "highlights": [
+          "基于 StarkWare 技术大幅降低比特币抗量子交易手续费",
+          "开源研究提升比特币网络对未来量子计算威胁的防御能力"
+        ]
+      },
+      {
+        "url": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
+        "source_name": "CoinDesk",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-01T12:55:42.000Z",
+        "title_en": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
+        "title_zh": "以太坊研究员 Justin Drake 与 Vitalik 讨论抗量子密码学与哈希函数优势",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "密码学研究",
+        "summary": "以太坊研究员 Justin Drake 表示，Anthropic 的最新发现证实了比特币与以太坊依赖哈希算法防范量子计算的先见之明，呼吁其他公链效仿；而 Vitalik Buterin 则指出，加密行业目前用于保障隐私的密码学工具基础正面临更具挑战的确定性检验。",
+        "highlights": [
+          "Justin Drake 强调哈希算法是公链应对抗量子攻击的关键保障",
+          "Vitalik 提醒现有隐私计算底层密码学工具面临的新考验"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/ai-agents-in-daos-what-should-be-the-boundary-of-agent-authority/30564",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-01T06:16:07.000Z",
+        "title_en": "AI Agents in DAOs: What Should Be the Boundary of Agent Authority..?",
+        "title_zh": "Ethereum Magicians 社区探讨 DAO 中 AI Agent 的权限边界与安全风险",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "治理与安全",
+        "summary": "Ethereum Magicians 论坛发起关于 AI Agent 在 DAO 中权限边界的讨论。随着自主 Agent 逐步接管国库管理、提案分析与链上交易，缺乏严格权限隔离可能引发治理攻击与国库资金风险，社区正探讨如何在提升效率的同时设计强确定性的权限限制体系。",
+        "highlights": [
+          "探讨 AI Agent 接管 DAO 治理与国库时的权限边界设计",
+          "分析自主 Agent 缺乏权限隔离可能带来的链上攻击面"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/some-non-consensus-optimistic-predictions-on-the-future-of-fhe-and-obfuscation-given-recent-lattice-news/26316",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-01T02:09:09.000Z",
+        "title_en": "Some non-consensus optimistic predictions on the future of FHE (and obfuscation) given recent lattice news",
+        "title_zh": "以太坊研究探讨格密码算法量子破解进展及 FHE 未来路线",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "密码学与 FHE",
+        "summary": "针对近期针对环上带错误学习（Ring-LWE）及模带错误学习（Module-LWE）等格密码假设的量子攻击研究，ethresear.ch 文章探讨了对 BFV、CKKS 等主流全同态加密算法的影响，并提出了转向纯 LWE 及探索备选可编程密码原型的非共识乐观预测。",
+        "highlights": [
+          "分析格密码理论新突破对主流 FHE 算法的安全冲击",
+          "提出应对抗量子威胁的新型可编程密码学替代方案与演化方向"
+        ]
+      },
+      {
+        "url": "https://a16zfrontier.com/posts/article/anthropic-quantum-lattice-jolt/",
+        "source_name": "a16z Crypto",
+        "source_group": "协议研究",
+        "published_at": "2026-12-01T01:22:37.000Z",
+        "title_en": "What Anthropic’s quantum algorithms mean for lattice-based proof systems and Jolt",
+        "title_zh": "Anthropic量子算法对格密码零知识证明系统与Jolt的影响分析",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "密码学研究",
+        "summary": "Anthropic近期提出了一种可在拟多项式时间内解决特定模格问题的量子算法，对NIST的ML-KEM与ML-DSA标准产生影响。a16z Crypto分析了该算法对基于格的零知识证明系统及Jolt zkVM架构的潜在安全性冲击与工程应对策略。",
+        "highlights": [
+          "分析量子算法对格密码学及SNARK/Jolt系统的影响"
+        ]
+      },
+      {
+        "url": "https://collective.flashbots.net/t/mev-boost-is-moving-to-the-pbs-foundation/6151",
+        "source_name": "Flashbots Collective",
+        "source_group": "协议研究",
+        "published_at": "2026-11-30T20:48:29.000Z",
+        "title_en": "MEV-Boost is moving to the PBS Foundation",
+        "title_zh": "Flashbots宣布将MEV-Boost移交至PBS Foundation",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "MEV与基础设施",
+        "summary": "Flashbots宣布将其核心公共基础设施MEV-Boost的维护与管理权移交至非营利组织PBS Foundation。过去一年PBSF已承接其主要开发工作，此次过渡旨在确保以太坊PBS生态核心组件的独立治理与长期可持续发展。",
+        "highlights": [
+          "MEV-Boost治理权正式移交至非营利组织PBS Foundation"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-01T15:44:02.000Z",
+        "title_en": "Uphold acquires Germany’s DLT Finance to expand tokenized securities in Europe",
+        "title_zh": "Uphold 收购德国 DLT Finance 以在欧洲拓展代币化证券业务",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管与合规",
+        "summary": "加密平台 Uphold 宣布已完成对德国加密基础设施公司 DLT Finance 的收购。通过此次收购，Uphold 获得了 9 项 MiFID 许可证以及欧洲 MiCA 框架下的合规授权，将正式在欧洲市场推出合规的代币化证券服务。",
+        "highlights": [
+          "获取 9 项 MiFID 许可证及 MiCA 授权",
+          "加速欧洲代币化证券市场布局"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/tokens/ripple-s-rlusd-pulls-ahead-as-usd1-supply-shrinks",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-01T15:26:26.000Z",
+        "title_en": "Ripple’s RLUSD Pulls Ahead as USD1 Supply Shrinks",
+        "title_zh": "Ripple RLUSD 竞争优势扩大，World Liberty 旗下 USD1 单日缩水 2.58 亿枚",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "稳定币动态",
+        "summary": "稳定币市场格局发生变动，World Liberty Financial 旗下的 USD1 稳定币供应量单日锐减 2.58 亿枚，流失主要集中在 Ethereum 和 Solana 链上。与此同时，Ripple 发行的稳定币 RLUSD 市场份额逐步扩大。",
+        "highlights": [
+          "USD1 单日供应量减少 2.58 亿枚",
+          "资金流失主要集中于 Ethereum 和 Solana"
+        ]
+      },
+      {
+        "url": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
+        "source_name": "CoinDesk",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-01T15:06:18.000Z",
+        "title_en": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
+        "title_zh": "Ripple 旗下稳定币 RLUSD 流通量突破，领先特朗普家族关联稳定币 USD1",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "稳定币动态",
+        "summary": "Ripple 发行的美元稳定币 RLUSD 流通量较 World Liberty Financial 的 USD1 高出约 12%，形成 2.8 亿美元的领先优势。此前 USD1 单日减少约 2.58 亿枚代币，促使 RLUSD 实现反超。",
+        "highlights": [
+          "RLUSD 流通量超越特朗普家族稳定币 USD1 2.8 亿美元",
+          "USD1 单日销毁/缩减超 2.58 亿枚代币"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/web3/2026-12-01-moonpays-dflow-api-tokenized-stock-trading-solana-448231",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-01T14:46:30.000Z",
+        "title_en": "MoonPay’s DFlow launches API to expand tokenized stock trading on Solana",
+        "title_zh": "DFlow 推出美股代币化 API，拟在 Solana 生态扩大股票交易流动性",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "RWA与代币化",
+        "summary": "MoonPay 旗下 DFlow 宣布即将向 6 款 Solana 应用开放其股票交易 API，旨在推动美股代币化资产在 Solana 链上的流动性与交易生态发展，为 Web3 用户提供更多 RWA 交易服务。",
+        "highlights": [
+          "DFlow 推出股票交易 API，覆盖 6 款 Solana 应用",
+          "旨在扩展 Solana 链上美股代币化交易流动性"
+        ]
+      },
+      {
+        "url": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
+        "source_name": "CoinDesk",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-01T13:00:00.000Z",
+        "title_en": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
+        "title_zh": "Uphold 收购 DLT Finance，进军欧洲受监管代币化证券市场",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管与并购",
+        "summary": "加密平台 Uphold 宣布收购具有合规资质的 DLT Finance，以扩大其在欧洲的业务版图。本次收购旨在帮助银行、经纪商与金融科技公司在欧洲合规框架下向客户提供代币化证券及其他数字资产服务。",
+        "highlights": [
+          "Uphold 收购 DLT Finance 加强欧洲合规业务布局",
+          "推进针对银行与金融机构的代币化证券服务"
+        ]
+      },
+      {
+        "url": "https://www.dlnews.com/articles/markets/hsbc-redcoin-stablecoin-surpasses-100000-users-in-first-month/",
+        "source_name": "DL News",
+        "source_group": "行业快讯",
+        "published_at": "2026-11-30T20:39:27.000Z",
+        "title_en": "HSBC RedCoin stablecoin surpasses 100,000 users in first month",
+        "title_zh": "汇丰银行港元稳定币RedCoin上线首月用户突破10万",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "稳定币动态",
+        "summary": "汇丰银行（HSBC）宣布其推出的港元稳定币 RedCoin 在上线首月内用户量已突破 10 万名。该稳定币通过汇丰旗下的 PayMe 支付网络接入，允许用户开展日常消费支付与资金转账服务。",
+        "highlights": [
+          "汇丰港元稳定币RedCoin首月用户量突破10万"
+        ]
+      },
+      {
+        "url": "https://www.dlnews.com/articles/regulation/ukraines-parliament-approves-bill-to-regulate-and-tax-crypto-assets/",
+        "source_name": "DL News",
+        "source_group": "行业快讯",
+        "published_at": "2026-11-30T20:34:14.000Z",
+        "title_en": "Ukraine’s parliament approves bill to regulate and tax crypto assets",
+        "title_zh": "乌克兰议会通过加密资产监管与征税法案",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管动态",
+        "summary": "乌克兰议会已正式通过一项加密资产监管与税收法案。该法案目前正等待乌克兰总统签署，大部分核心条款预计将于 2027 年 7 月正式生效，旨在为乌克兰国内加密货币行业建立明确的监管制度与税收框架。",
+        "highlights": [
+          "乌克兰通过加密法案，预计2027年7月正式生效实施"
+        ]
+      }
+    ],
+    "filtered_items": [
+      {
+        "url": "https://thedefiant.io/frontier/markets/cerebras-shares-jump-27-5-after-nvidia-partnership",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-01T15:48:42.000Z",
+        "title_en": "Cerebras Shares Jump 27.5% After NVIDIA Partnership",
+        "title_zh": "Cerebras Shares Jump 27.5% After NVIDIA Partnership",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "The stock far outpaced a semiconductor benchmark in morning trading but remained about 31% below its $185 IPO price.",
+        "highlights": [],
+        "discard_reason": "属于传统芯片与 AI 股票行情分析，缺乏区块链与 Web3 实质信息。"
+      },
+      {
+        "url": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
+        "source_name": "CoinDesk",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-01T15:38:03.000Z",
+        "title_en": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
+        "title_zh": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Nvidia CEO Jensen Huang defended his firm but acknowledged personal failings in prepared remarks ahead of Tuesday's closed-door briefing before members of Congress.",
+        "highlights": [],
+        "discard_reason": "属于传统科技巨头与美国国会的监管质询，无区块链直接关联。"
+      },
+      {
+        "url": "https://thedefiant.io/frontier/infrastructure/bloom-energy-jumps-after-report-of-spacex-fuel-cell-plan",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-01T15:25:51.000Z",
+        "title_en": "Bloom Energy Jumps After Report of SpaceX Fuel Cell Plan",
+        "title_zh": "Bloom Energy Jumps After Report of SpaceX Fuel Cell Plan",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "SpaceX’s Texas air permit filing lists about 4.3 gigawatts of Bloom fuel cells for its Starmind project, but does not confirm a purchase agreement.",
+        "highlights": [],
+        "discard_reason": "属于传统能源公司概念股分析，不包含任何 Web3 或底层技术信息。"
+      },
+      {
+        "url": "https://thedefiant.io/frontier/technology/nvidia-ceo-was-due-to-see-alice-huang-after-inquiry-nyt",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-01T15:16:16.000Z",
+        "title_en": "Nvidia CEO Was Due to See Alice Huang After Inquiry: NYT",
+        "title_zh": "Nvidia CEO Was Due to See Alice Huang After Inquiry: NYT",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "The Times did not establish whether the meeting took place. Jensen Huang is due to testify publicly Thursday at a Senate hearing on US export controls.",
+        "highlights": [],
+        "discard_reason": "非 Web3 或区块链核心技术事件，涉及传统 AI 芯片企业与出口管制政策。"
+      },
+      {
+        "url": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-01T14:46:57.000Z",
+        "title_en": "Hut 8 signs 18-year, $7.2 billion data center lease with frontier AI lab; stock jumps 12%",
+        "title_zh": "Hut 8 signs 18-year, $7.2 billion data center lease with frontier AI lab; stock jumps 12%",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Hut 8 signed a $7.2 billion AI data center lease agreement with an unnamed frontier lab tenant for 18 years.",
+        "highlights": [],
+        "discard_reason": "比特币矿企转向 AI 数据中心租赁的商业合作新闻及股价涨幅播报。"
+      },
+      {
+        "url": "https://www.theblock.co/news/business/2026-12-01-eric-trump-backed-american-bitcoin-shares-rise-following-hut-8-deal-worth-up-to-460-million-448230",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-01T14:19:30.000Z",
+        "title_en": "Eric Trump-backed American Bitcoin shares rise following Hut 8 deal worth up to $460 million",
+        "title_zh": "Eric Trump-backed American Bitcoin shares rise following Hut 8 deal worth up to $460 million",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "American Bitcoin shares rose in pre-market trading after the company agreed to monetize mining site interests with Hut 8 for up to $460M.",
+        "highlights": [],
+        "discard_reason": "纯属矿企美股并购交易软文及盘前股价波动播报，无技术或安全价值。"
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/focil-breakout-49-december-8-2026/30571",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-01T14:04:51.000Z",
+        "title_en": "FOCIL Breakout #49, December 8, 2026",
+        "title_zh": "FOCIL Breakout #49, December 8, 2026",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Agenda TBD Meeting Time: Tuesday, December 08, 2026 at 13:00 UTC (60 minutes) GitHub Issue 1 post - 1 participant Read full topic",
+        "highlights": [],
+        "discard_reason": "该条目仅为会议时间与未定的议程公告，缺乏实质性技术或安全探讨内容。"
+      },
+      {
+        "url": "https://www.trmlabs.com/resources/blog/building-trust-in-the-ai-economy",
+        "source_name": "TRM Labs",
+        "source_group": "安全机构",
+        "published_at": "2026-11-30T16:00:00.000Z",
+        "title_en": "Building Trust in the AI Economy | TRM Labs",
+        "title_zh": "Building Trust in the AI Economy | TRM Labs",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "行业讨论",
+        "summary": "AI agents can now pay for services and hire other agents. See the risk questions each party needs to answer and how Visa is testing these ideas.",
+        "highlights": [],
+        "discard_reason": "该内容属于概念性行业讨论与软文，缺乏具体的链上安全或技术信息量。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-02T01:15:54.197Z"
+  }
+}
