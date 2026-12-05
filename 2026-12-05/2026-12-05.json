@@ -1,0 +1,459 @@
+{
+  "date": "2026-12-05",
+  "model": "openai-gemini-3.6-flash",
+  "generated_at": "2026-12-05T00:32:26.426Z",
+  "arxiv": {
+    "date": "2026-12-05",
+    "query_date": "2026-12-04",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "total_fetched": 2,
+    "kept_count": 2,
+    "filtered_count": 0,
+    "papers": [
+      {
+        "url": "https://arxiv.org/abs/2612.02245",
+        "arxiv_id": "2612.02245",
+        "pdf_url": "https://arxiv.org/pdf/2612.02245",
+        "title_en": "Exposure of Virtual Asset Service Providers to Quantum Cryptanalysis: A Comparative Analysis with the Banking System and Public Blockchains in Brazil and the United",
+        "title_zh": "虚拟资产服务商面临量子密码分析的暴露度评估：与银行系统及公链的对比分析",
+        "authors": [
+          "Luciano Juvinski"
+        ],
+        "categories": [
+          "cs.CR",
+          "econ.GN",
+          "q-fin.EC"
+        ],
+        "published_at": "2026-12-02T00:00:00.000Z",
+        "version": "v2",
+        "is_update": true,
+        "created_date": "2026-12-01",
+        "updated_date": "2026-12-02",
+        "comment": "13 pages",
+        "keep": true,
+        "topic": "虚拟资产服务商量子风险评估",
+        "summary": "针对量子计算对公钥密码学的威胁，本文评估了巴西与美国虚拟资产服务商（VASP）的风险暴露度。研究发现 VASP 的风险特征更接近传统银行而非公链：其具备集中化迁移决策与内部私钥保护能力。对比 Bitcoin、Ethereum 和 Solana 数据的实证表明，风险主要集中于托管的原生加密资产，而带有链下所有权记录的通证化资产在遭攻击后仍可实现对账核对。",
+        "highlights": [
+          "对比 VASP、传统银行与公链在量子威胁下的暴露差异",
+          "实证量化 Bitcoin、Ethereum 和 Solana 的私钥暴露程度",
+          "揭示链下所有权记录对通证化资产后量子恢复的保障作用"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.05445",
+        "arxiv_id": "2612.05445",
+        "pdf_url": "https://arxiv.org/pdf/2612.05445",
+        "title_en": "CrossDID: Privacy-preserving and Accountable Cross-chain Decentralized Identity Management with Proactive Committees",
+        "title_zh": "CrossDID：基于前向安全委员会的隐私保护与可追责跨链去中心化身份管理",
+        "authors": [
+          "Jie Yin",
+          "Fuyi Wang",
+          "Yang Xiao",
+          "Qingqi Pei",
+          "Lichuan Ma",
+          "Bowen Zhao",
+          "Jianfeng Ma",
+          "Jianying Zhou"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-12-03T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-03",
+        "updated_date": "2026-12-03",
+        "comment": "14 pages, 10 figures",
+        "keep": true,
+        "topic": "跨链去中心化身份",
+        "summary": "针对异构区块链间去中心化身份（DID）状态难以跨链验证的痛点，本文提出跨链身份管理框架 CrossDID。该框架设计了前向谓词盲门限签名（PPBTS），允许动态委员会在保护见证隐私的同时对身份状态实施联合背书，并提供公开审计与抗份额累积能力。实验显示，CrossDID 在目标链验证仅需 167,375 gas，验证效率较现有最优方案提升至少 12.6 倍。",
+        "highlights": [
+          "提出前向谓词盲门限签名（PPBTS）实现隐私背书与公开审计",
+          "目标链验证开销低至 167,375 gas",
+          "跨链 DID 验证效率较现有 SOTA 方案提升至少 12.6 倍"
+        ]
+      }
+    ],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-05T00:30:46.266Z"
+  },
+  "venues": {
+    "date": "2026-12-05",
+    "query_date": "2026-12-04",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "venue_count": 68,
+    "total_fetched": 0,
+    "kept_count": 0,
+    "filtered_count": 0,
+    "papers": [],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-05T00:30:46.266Z"
+  },
+  "news": {
+    "date": "2026-12-05",
+    "query_date": "2026-12-04",
+    "source_count": 21,
+    "total_fetched": 23,
+    "kept_count": 19,
+    "filtered_count": 4,
+    "items": [
+      {
+        "url": "https://thedefiant.io/news/hacks/mercado-bitcoin-targets-dec-17-for-crypto-withdrawals",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-04T15:52:01.000Z",
+        "title_en": "Mercado Bitcoin Targets Dec. 17 for Crypto Withdrawals",
+        "title_zh": "巴西加密交易所 Mercado Bitcoin 计划于 12 月 17 日恢复提现",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "黑客后续",
+        "summary": "巴西加密货币交易所 Mercado Bitcoin 宣布，在经历 11 月黑客攻击暂停相关服务后，计划于 12 月 11 日重新开放加密货币充值，并处理暂停期间的转账，目标在 12 月 17 日全面恢复提现功能。",
+        "highlights": [
+          "计划于 12 月 11 日重开充值，17 日恢复提现"
+        ]
+      },
+      {
+        "url": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
+        "source_name": "CoinDesk",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-04T11:20:46.000Z",
+        "title_en": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
+        "title_zh": "早期 Bitcoin 矿工转账 1.83 亿美元 BTC 至新地址以防御密码学威胁",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "链上防范",
+        "summary": "链上数据显示，早期 Bitcoin 矿工将其持有的 1.83 亿美元 BTC 转移至新创建的安全地址。分析指出，此举并非即时市场抛售信号，而是矿工面对未来量子计算等潜在密码学安全威胁所采取的防御性资产迁移举措。",
+        "highlights": [
+          "早期矿工转移 1.83 亿美元 BTC",
+          "针对量子与密码学威胁的防御举措"
+        ]
+      },
+      {
+        "url": "https://defillama.com/hacks",
+        "source_name": "DeFiLlama Hacks",
+        "source_group": "安全事件",
+        "published_at": "2026-12-04T00:00:00.000Z",
+        "title_en": "[Hack] PEAKDEFI ($33.8K · Ethereum)",
+        "title_zh": "DeFi 协议 PEAKDEFI 遭遇逻辑漏洞攻击 损失约 3.38 万美元",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "链上攻击",
+        "summary": "以太坊链上 DeFi 协议 PEAKDEFI 遭遇协议逻辑漏洞攻击。攻击者利用该协议在奖励结算规则中存在的逻辑缺陷（Reward Logic Flaw），成功操纵结算逻辑并提取资金，造成约 3.38 万美元损失。",
+        "highlights": [
+          "奖励结算逻辑缺陷导致资金被盗取",
+          "损失金额约 3.38 万美元（Ethereum 链）"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/post-quantum-stealth-payments-after-glamsterdam-measured-erc-8441-costs-and-a-one-slot-registry-commitment/26337",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-04T15:17:55.000Z",
+        "title_en": "Post-quantum stealth payments after Glamsterdam: measured ERC-8441 costs and a one-slot registry commitment",
+        "title_zh": "研究员评估 Glamsterdam 升级后后量子隐形支付的 Gas 成本",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "密码学研究",
+        "summary": "在 ethresear.ch 最新研究中，作者评估了 Sepolia 上 ERC-8441 后量子隐形支付流程。在 EIP-8037 引入后，注册成本增加 4.7 倍至 456 万 Gas，新地址首次支付成本上升 9.7 倍。",
+        "highlights": [
+          "EIP-8037 使隐形支付注册 Gas 增加 4.7 倍"
+        ]
+      },
+      {
+        "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+        "source_name": "CoinDesk",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-04T15:10:31.000Z",
+        "title_en": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+        "title_zh": "以太坊核心开发者拟优先推进行动以应对抗量子安全威胁",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "抗量子安全",
+        "summary": "出于对 AI 辅助密码学攻击的担忧，以太坊开发者决定加快抗量子签名技术的研发现状，并同意搁置 Hegotá 升级中的抗审查核心功能，网络目前计划最早于明年 3 月推出较小规模升级。",
+        "highlights": [
+          "搁置 Hegotá 抗审查功能，最早明年 3 月升级"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/blockchains/ethereum-teams-back-dropping-hegot-s-anti-censorship-feature",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-04T15:24:10.000Z",
+        "title_en": "Ethereum Teams Back Dropping Hegotá’s Anti-Censorship Feature",
+        "title_zh": "以太坊客户端团队支持自 Hegotá 升级中移除抗审查功能 FOCIL",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "协议升级",
+        "summary": "六个以太坊执行层客户端团队已表态支持在即将推出的 Hegotá 升级中移除抗审查功能 FOCIL，具体需由共识层会议正式批准。核心开发者探讨了在 3 月或 4 月先进行较小规模升级方案。",
+        "highlights": [
+          "6 个执行层团队支持在升级中移除 FOCIL"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/pq-el-breakout-1-december-8-2026/30604",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-04T14:44:52.000Z",
+        "title_en": "PQ-EL Breakout #1, December 8, 2026",
+        "title_zh": "以太坊社区召开执行层后量子密码学专题讨论会",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "底层技术",
+        "summary": "Ethereum Magicians 论坛公布了以太坊执行层后量子密码学（PQ-EL）第 1 次专题会议议程。本次研讨重点关注以太坊底层执行层升级以应对量子计算威胁的技术路线图与工程实现方案。",
+        "highlights": [
+          "探讨以太坊执行层抗量子加密升级方案"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/frontier/technology/nist-backs-post-quantum-standards-urges-faster-shift",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-04T14:01:17.000Z",
+        "title_en": "NIST Backs Post-Quantum Standards, Urges Faster Shift",
+        "title_zh": "NIST 推动后量子加密标准制定 并敦促加快升级",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "后量子安全",
+        "summary": "美国国家标准与技术研究院（NIST）在评估 Anthropic 相关研究后，敦促各大机构优先升级关键系统以应对量子计算风险，并表示将发布更积极的时间表以淘汰易受量子攻击的密码体系。",
+        "highlights": [
+          "NIST 敦促关键系统加速淘汰易受量子攻击的密码体系"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-04T13:59:19.000Z",
+        "title_en": "Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security",
+        "title_zh": "Ripple 宣布加速 XRP 账本抗量子安全升级计划",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "后量子安全",
+        "summary": "Ripple 首席执行官表示，随着区块链及加密交易所加速替换旧有密码学体系，该公司正在提前推进 XRP 账本的抗量子安全升级计划，进一步提升加密基础设施抗击风险的能力。",
+        "highlights": [
+          "Ripple 提前推进 XRP 账本密码学升级以应对量子威胁"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/eip-8531-el-triggered-validator-voluntary-exits/30603",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-04T13:04:20.000Z",
+        "title_en": "EIP-8531: EL-Triggered Validator Voluntary Exits",
+        "title_zh": "EIP-8531 提案：提议由执行层系统合约触发以太坊验证者退出",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP 提案",
+        "summary": "EIP-8531 提议将共识层（CL）独立的自愿退出签名与 Gossip 主题替换为执行层（EL）系统合约。用户支付 Gas 及请求费后可提交 XMSS 退出授权，合约验证并排队公钥，而共识层保留权威与退出限制检查，旨在优化质押运营与退出流程。",
+        "highlights": [
+          "改由执行层系统合约触发自愿退出",
+          "支持 XMSS 授权与公钥队列验证"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/draft-erc-content-addressed-proof-verifier-registry/30598",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-04T08:15:47.000Z",
+        "title_en": "Draft ERC: Content-Addressed Proof Verifier Registry",
+        "title_zh": "ERC 提案：内容寻址的零知识证明验证器注册表草案",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP 提案",
+        "summary": "该草案提出建立无所有者的内容寻址零知识证明验证器注册表。条目标识符由适配器与验证器的代码哈希、验证密钥哈希及 Gas 限制生成且不可更改。提案排除了 EIP-7702 委托账户，并将结果划分为 Valid、Invalid 和 Unverifiable。",
+        "highlights": [
+          "无所有者设计与代码哈希绑定标识符",
+          "排除了 EIP-7702 委托账户确保确定性"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/separating-identity-from-algorithm-ace-gf-and-cryptographic-agility-for-the-post-quantum-era/26330",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-03T16:13:15.000Z",
+        "title_en": "Separating identity from algorithm: ACE-GF and cryptographic agility for the post-quantum era",
+        "title_zh": "ethresear.ch 提出 ACE-GF 框架：解耦加密身份与算法",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "密码学研究",
+        "summary": "研究提出了原子加密实体生成框架（ACE-GF），实现后量子时代的密码敏捷性。该框架将加密身份定义为独立于特定算法的隐秘根，各算法公私钥均由该根确定性生成。这允许协议直接淘汰或增加加密算法而无需变更底层用户身份。",
+        "highlights": [
+          "解耦加密身份与特定签名算法",
+          "支持后量子密码算法的平滑升级"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-04T15:41:36.000Z",
+        "title_en": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
+        "title_zh": "Hyperliquid 政策中心提交法庭简报支持 CFTC 监管永续合约",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管诉讼",
+        "summary": "Hyperliquid 政策中心在 CFTC 与芝商所（CME Group）的法律诉讼中提交第二份法庭简报，主张永续合约在性质上属于期货而非互换合约（Swaps），在监管诉讼中表达对 CFTC 界定的支持。",
+        "highlights": [
+          "主张永续合约属于期货而非互换合约"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/blockchains/cosmos-hub-opens-onchain-vote-to-slow-atom-issuance",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-04T15:25:12.000Z",
+        "title_en": "Cosmos Hub Opens Onchain Vote to Slow ATOM Issuance",
+        "title_zh": "Cosmos Hub 开启链上投票拟将 ATOM 年化通胀率降至 10%",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "治理提案",
+        "summary": "Cosmos Hub 就 1063 号提案开启链上投票。该提案拟将 ATOM 的年化增发率从当前的约 12.8% 减少至约 10%，从而减少增发的 ATOM 数量，间接降低质押奖励发放。",
+        "highlights": [
+          "拟将 ATOM 年化增发率降至约 10%"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/defi/aave-s-savings-app-is-open-on-ios-and-android",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-04T14:43:13.000Z",
+        "title_en": "Aave’s Savings App Is Open on iOS and Android",
+        "title_zh": "Aave 移动端储蓄应用在 iOS 与 Android 全面开放",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "生态动态",
+        "summary": "DeFi 借贷协议 Aave 宣布取消移动应用候补名单，其储蓄应用已在 iOS 和 Android 平台上线。符合条件的用户无需单独创建加密钱包，即可直接接入 Aave 借贷市场获取收益。",
+        "highlights": [
+          "用户无需独立加密钱包即可直接通过 Aave 移动端获取收益"
+        ]
+      },
+      {
+        "url": "https://a16zfrontier.com/posts/papers-journals-whitepapers/comment-letter-sec-response-to-transfer-agent-rules/",
+        "source_name": "a16z Crypto",
+        "source_group": "协议研究",
+        "published_at": "2026-12-04T13:12:02.000Z",
+        "title_en": "Comment Letter: SEC response to transfer agent rules",
+        "title_zh": "a16z Crypto 就美国 SEC 转让代理规则提交意见信",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管动态",
+        "summary": "a16z Crypto 针对美国证券交易委员会（SEC）提出的转让代理相关规则正式提交回应意见信，就加密资产基础设施合规及链上代币转让代理监管框架发表了专业建议。",
+        "highlights": [
+          "a16z Crypto 提交意见信回应 SEC 转让代理合规框架"
+        ]
+      },
+      {
+        "url": "https://www.chainalysis.com/blog/2026-geography-of-crypto-report-part-1-ep-177/",
+        "source_name": "Chainalysis",
+        "source_group": "安全机构",
+        "published_at": "2026-12-03T18:10:44.000Z",
+        "title_en": "The Chainalysis 2026 Geography of Crypto Report (Part 1 of 2): Podcast Ep. 177",
+        "title_zh": "Chainalysis 报告：加密市值下跌 50% 但链上活动仅降 1.6%",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "链上数据",
+        "summary": "Chainalysis 发布 2026 年加密地理学报告第一部分。数据显示，尽管加密市场总市值缩水约 50%，但全球链上经济活动仅微幅下降 1.6%，表明区块链基础设施的使用韧性与实际经济需求依然强劲。",
+        "highlights": [
+          "全球链上经济活动仅微降 1.6%",
+          "链上基础设施呈现强劲使用韧性"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-04T12:39:57.000Z",
+        "title_en": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI",
+        "title_zh": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "行业快讯",
+        "summary": "Elon Musk praised bitcoin's \"excellent design\" at Tesla's annual meeting, saying his guess was that its long-term future was \"good.\"",
+        "highlights": []
+      },
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-04T11:31:59.000Z",
+        "title_en": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
+        "title_zh": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "行业快讯",
+        "summary": "The bitcoin ETFs witnessed one of the highest trading days in their history, generating over $10 billion in volume.",
+        "highlights": []
+      }
+    ],
+    "filtered_items": [
+      {
+        "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
+        "source_name": "CoinDesk",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-04T13:32:32.000Z",
+        "title_en": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
+        "title_zh": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "The data isn't likely to sway the Fed from a 25-basis-point rate hike next week and from signaling continued monetary tightening in early 2027.",
+        "highlights": [],
+        "discard_reason": "属于纯宏观经济数据播报，缺乏区块链底层技术、安全及加密行业特有信息。"
+      },
+      {
+        "url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
+        "source_name": "CoinDesk",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-04T12:17:26.000Z",
+        "title_en": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
+        "title_zh": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Your day-ahead look for Dec. 4, 2026",
+        "highlights": [],
+        "discard_reason": "属于常规宏观经济数据与市场行情走势前瞻预告，无实质安全与技术信息。"
+      },
+      {
+        "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+        "source_name": "CoinDesk",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-04T11:55:07.000Z",
+        "title_en": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+        "title_zh": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Bitcoin (BTC) has dropped 4.3% since midnight UTC to around $50,400, heading for a ninth straight weekly loss as an AI stock selloff adds to the pressure.",
+        "highlights": [],
+        "discard_reason": "属于纯币价下跌与 K 线行情分析播报，缺乏区块链底层安全或技术突破。"
+      },
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-04T10:52:21.000Z",
+        "title_en": "Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle",
+        "title_zh": "Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Ark added Coinbase and Circle shares while trimming Cloudflare after post-quantum warnings rattled crypto and tech markets.",
+        "highlights": [],
+        "discard_reason": "属于机构例行股票买卖与投资组合调整，无实质链上安全或技术研发信息量。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-05T00:32:26.425Z"
+  }
+}
