@@ -1,0 +1,813 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>区块链每日论文追踪 · 2026-12-09</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f7f8fa;
+    --card: #ffffff;
+    --border: #e5e7eb;
+    --text: #111827;
+    --title-en: #374151;
+    --authors: #0f766e;
+    --muted: #6b7280;
+    --accent: #2563eb;
+    --accent-soft: #eff6ff;
+    --tag-bg: #f3f4f6;
+    --notice-bg: #f0f9ff;
+    --notice-border: #bae6fd;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1117;
+      --card: #171b24;
+      --border: #262c3a;
+      --text: #f3f4f6;
+      --title-en: #d1d5db;
+      --authors: #5eead4;
+      --muted: #9ca3af;
+      --accent: #60a5fa;
+      --accent-soft: #1e293b;
+      --tag-bg: #232938;
+      --notice-bg: #112236;
+      --notice-border: #1e3a5f;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+  }
+  .wrap {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 4rem;
+  }
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 1rem;
+    padding-bottom: 1.15rem;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 1.25rem;
+  }
+  h1 {
+    margin: 0;
+    font-size: 1.65rem;
+    letter-spacing: -0.02em;
+  }
+  .subtitle {
+    margin: 0.25rem 0 0;
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+  .model-subtle {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.78rem;
+    color: var(--muted);
+    opacity: 0.78;
+    margin-left: 0.45rem;
+  }
+  .archive-link {
+    color: var(--accent);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+  }
+  .archive-link:hover { text-decoration: underline; }
+
+  /* Primary Tabs */
+  .primary-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-bottom: 1.4rem;
+  }
+  .primary-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--text);
+    border-radius: 10px;
+    padding: 0.6rem 1.1rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .primary-tab:hover { border-color: var(--accent); color: var(--accent); }
+  .primary-tab.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+  .tab-badge {
+    display: inline-block;
+    min-width: 1.4rem;
+    text-align: center;
+    padding: 0.05rem 0.45rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    background: var(--tag-bg);
+    color: var(--text);
+  }
+  .primary-tab.active .tab-badge {
+    background: rgba(255, 255, 255, 0.22);
+    color: #ffffff;
+  }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+
+  /* Secondary Venue Sub-tabs */
+  .subtab-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  .subtab-btn {
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--text);
+    border-radius: 999px;
+    padding: 0.35rem 0.85rem;
+    font-size: 0.84rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .subtab-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .subtab-btn.active {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  .stats-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-bottom: 1rem;
+  }
+  .stat-pill {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 0.3rem 0.85rem;
+    font-size: 0.84rem;
+    color: var(--muted);
+  }
+  .stat-pill strong { color: var(--text); }
+  .date-notice {
+    background: var(--notice-bg);
+    border: 1px solid var(--notice-border);
+    border-radius: 10px;
+    padding: 0.65rem 1rem;
+    font-size: 0.88rem;
+    margin-bottom: 1.35rem;
+  }
+  .date-notice code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.85em;
+  }
+  .paper-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+  }
+  .paper-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.25rem 1.35rem;
+  }
+  .paper-meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+    margin-bottom: 0.65rem;
+  }
+  .tag {
+    display: inline-block;
+    font-size: 0.78rem;
+    padding: 0.15rem 0.55rem;
+    border-radius: 6px;
+    font-weight: 500;
+  }
+  .tag-topic {
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+  .tag-new {
+    background: #dcfce7;
+    color: #166534;
+  }
+  .tag-update {
+    background: #fef3c7;
+    color: #92400e;
+  }
+  .tag-venue-ccfa {
+    background: #ede9fe;
+    color: #5b21b6;
+    font-weight: 600;
+  }
+  .tag-venue-custom {
+    background: #fce7f3;
+    color: #9d174d;
+    font-weight: 600;
+  }
+  .tag-sec-alert {
+    background: #fee2e2;
+    color: #991b1b;
+    font-weight: 600;
+  }
+  .tag-sec-research {
+    background: #e0f2fe;
+    color: #075985;
+    font-weight: 600;
+  }
+  .tag-sec-industry {
+    background: #f3f4f6;
+    color: #374151;
+    font-weight: 600;
+  }
+  @media (prefers-color-scheme: dark) {
+    .tag-new { background: #14532d; color: #86efac; }
+    .tag-update { background: #451a03; color: #fcd34d; }
+    .tag-venue-ccfa { background: #3b0764; color: #ddd6fe; }
+    .tag-venue-custom { background: #500724; color: #fbcfe8; }
+    .tag-sec-alert { background: #7f1d1d; color: #fecaca; }
+    .tag-sec-research { background: #0c4a6e; color: #bae6fd; }
+    .tag-sec-industry { background: #374151; color: #e5e7eb; }
+  }
+  .tag-cat {
+    background: var(--tag-bg);
+    color: var(--muted);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .paper-id {
+    margin-left: auto;
+    font-size: 0.78rem;
+    color: var(--muted);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .paper-title-zh {
+    margin: 0 0 0.3rem;
+    font-size: 1.12rem;
+    line-height: 1.45;
+  }
+  .paper-title-zh a {
+    color: var(--text);
+    text-decoration: none;
+  }
+  .paper-title-zh a:hover { color: var(--accent); text-decoration: underline; }
+  .paper-title-en {
+    font-size: 0.9rem;
+    color: var(--title-en);
+    font-weight: 500;
+    margin-bottom: 0.4rem;
+    line-height: 1.5;
+  }
+  .paper-authors {
+    font-size: 0.84rem;
+    color: var(--authors);
+    margin-bottom: 0.5rem;
+    line-height: 1.55;
+  }
+  .authors-label, .comment-label { font-weight: 600; }
+  .paper-comment {
+    font-size: 0.82rem;
+    color: var(--muted);
+    margin-bottom: 0.75rem;
+    line-height: 1.5;
+  }
+  .paper-summary {
+    margin: 0 0 0.75rem;
+    font-size: 0.95rem;
+  }
+  .highlights {
+    margin: 0 0 0.85rem;
+    padding-left: 1.2rem;
+    font-size: 0.88rem;
+    color: var(--muted);
+  }
+  .highlights li { margin-bottom: 0.25rem; }
+  .paper-actions {
+    display: flex;
+    gap: 0.75rem;
+    padding-top: 0.65rem;
+    border-top: 1px dashed var(--border);
+  }
+  .btn-link {
+    font-size: 0.84rem;
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .btn-link:hover { text-decoration: underline; }
+  .empty-state {
+    background: var(--card);
+    border: 1px dashed var(--border);
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  .filtered-box {
+    margin-top: 2rem;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 0.9rem 1.2rem;
+  }
+  .filtered-box summary {
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: var(--muted);
+    font-weight: 500;
+  }
+  .filtered-list {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+  .filtered-item {
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--border);
+  }
+  .filtered-head {
+    font-size: 0.92rem;
+    font-weight: 500;
+  }
+  .filtered-head a { color: var(--text); text-decoration: none; }
+  .filtered-head a:hover { color: var(--accent); text-decoration: underline; }
+  .filtered-en { font-size: 0.84rem; color: var(--title-en); margin-top: 0.15rem; }
+  .filtered-authors { font-size: 0.8rem; color: var(--authors); margin-top: 0.15rem; }
+  .filtered-reason { font-size: 0.84rem; color: var(--muted); margin-top: 0.3rem; }
+  footer {
+    margin-top: 2.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.82rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>区块链每日论文追踪</h1>
+      <p class="subtitle">2026年12月9日周三 <span class="model-subtle" title="当日生成所用大模型">· openai-gemini-3.6-flash</span></p>
+    </div>
+    <a class="archive-link" href="../archive.html">← 历史归档</a>
+  </header>
+
+  <nav class="primary-tabs" id="primaryTabs" role="tablist">
+    <button class="primary-tab active" data-tab="arxiv" role="tab" aria-selected="true">
+      arXiv 今日论文（区块链）
+      <span class="tab-badge">3</span>
+    </button>
+    <button class="primary-tab" data-tab="venues" role="tab" aria-selected="false">
+      会议 / 期刊正式发表论文
+      <span class="tab-badge">0</span>
+    </button>
+    <button class="primary-tab" data-tab="news" role="tab" aria-selected="false">
+      安全与行业快讯
+      <span class="tab-badge">12</span>
+    </button>
+  </nav>
+
+  <section class="tab-panel active" id="panel-arxiv" role="tabpanel">
+    <div class="stats-row">
+    <span class="stat-pill">检索候选 <strong>3</strong> 篇</span>
+    <span class="stat-pill">保留 <strong>3</strong> 篇</span>
+    <span class="stat-pill">去噪过滤 <strong>0</strong> 篇</span>
+    <span class="stat-pill">关键词 <strong>blockchain / smart contract / defi</strong></span>
+  </div>
+  <div class="date-notice">查询日期：<code>2026-12-08</code>（arXiv OAI-PMH <code>set=cs</code> 全量增量检索，含新投稿与版本更新）</div>
+  <div class="paper-list">
+    <article class="paper-card">
+  <div class="paper-meta-row">
+    <span class="tag tag-new">v1 新投稿</span>
+    <span class="tag tag-topic">EVM漏洞根因分析</span>
+    <span class="tag tag-cat">cs.CR</span><span class="tag tag-cat">cs.LG</span>
+    <span class="paper-id">arXiv:2612.10624</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://arxiv.org/abs/2612.10624" target="_blank" rel="noopener noreferrer">TxRCA-Bench：基于链上证据评估智能体对EVM攻击事件的根因分析能力</a>
+  </h3>
+  <div class="paper-title-en">TxRCA-Bench: Evaluating Agentic Root-Cause Analysis of EVM Exploits from On-Chain Evidence</div>
+  <div class="paper-authors"><span class="authors-label">作者：</span>Xiaohai Xu</div>
+  <div class="paper-comment"><span class="comment-label">备注：</span>Accepted at SynSec 2026 (Track 1)</div>
+  <p class="paper-summary">该研究针对DeFi攻击事件缺乏标准化智能体评估基准的问题，提出了TxRCA-Bench数据集，包含以太坊与BSC链上8类共70个真实EVM攻击交易。在仅提供交易哈希和区块链API调用的无外网搜索设定下，评估了7种前沿AI智能体配置。实验表明Claude Opus 4.6 Max表现最佳，在Opus裁判下达到72.9%的成功率；67%的分析错误归因于漏洞类别边界混淆，且高知名度事件得分未见异常升高，证明其不易受记忆效应影响。</p>
+  <ul class="highlights"><li>推出涵盖70个真实EVM攻击交易的AI根因分析基准TxRCA-Bench</li><li>Claude Opus 4.6 Max以最高72.9%成功率显著领先其他模型</li><li>揭示67%错误源于漏洞类别边界混淆且无显著记忆效应</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://arxiv.org/abs/2612.10624" target="_blank" rel="noopener noreferrer">arXiv 摘要页 ↗</a>
+    <a class="btn-link btn-pdf" href="https://arxiv.org/pdf/2612.10624" target="_blank" rel="noopener noreferrer">PDF 原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card">
+  <div class="paper-meta-row">
+    <span class="tag tag-new">v1 新投稿</span>
+    <span class="tag tag-topic">PoS网络抗量子安全实证</span>
+    <span class="tag tag-cat">quant-ph</span><span class="tag tag-cat">cs.CR</span><span class="tag tag-cat">cs.DC</span><span class="tag tag-cat">physics.soc-ph</span>
+    <span class="paper-id">arXiv:2611.33413</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://arxiv.org/abs/2611.33413" target="_blank" rel="noopener noreferrer">掌控区块链需要破解多少密钥？十五个权益证明网络的量子中本聪系数实证</a>
+  </h3>
+  <div class="paper-title-en">How Many Keys Must a Quantum Computer Break to Take Over a Blockchain? A Quantum Nakamoto Coefficient for Fifteen Proof-of-Stake Networks</div>
+  <div class="paper-authors"><span class="authors-label">作者：</span>Seyyed Mohammad Hassan Halataei</div>
+  <div class="paper-comment"><span class="comment-label">备注：</span>6 pages, 2 figures, 1 table. A short version was submitted to the Iranian Conference on Optics and Photonics (ICOP 2026)</div>
+  <p class="paper-summary">该研究探究量子计算机破坏PoS网络共识安全所需的密钥破解数量，提出量子中本聪系数这一度量指标，并基于15个主流PoS网络的实时数据进行实证分析。结果显示，对于其中14个网络，破解2至18个密钥即可破坏安全保证，破解7至77个密钥即可实现全面控制。若按量子计算机每12分钟破解1个密钥的速度计算，可在不到4小时内突破安全防线。以太坊因25年质押合并机制使首个阈值密钥数降至7,682个，研究强调PoS验证者签名需尽快迁移至后量子密码方案。</p>
+  <ul class="highlights"><li>提出量子中本聪系数以定量评估PoS网络抵御量子攻击的能力</li><li>实测14个PoS网络仅需破解2-18个密钥即可破坏共识安全</li><li>证实以太坊质押合并机制导致安全阈值密钥数缩减60倍</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://arxiv.org/abs/2611.33413" target="_blank" rel="noopener noreferrer">arXiv 摘要页 ↗</a>
+    <a class="btn-link btn-pdf" href="https://arxiv.org/pdf/2611.33413" target="_blank" rel="noopener noreferrer">PDF 原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card">
+  <div class="paper-meta-row">
+    <span class="tag tag-new">v1 新投稿</span>
+    <span class="tag tag-topic">分布式共识博弈模型</span>
+    <span class="tag tag-cat">cs.GT</span><span class="tag tag-cat">econ.TH</span>
+    <span class="paper-id">arXiv:2612.11166</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://arxiv.org/abs/2612.11166" target="_blank" rel="noopener noreferrer">分布式账本共识的经济学建模：基于骑士不确定性与模糊厌恶的BFT分析</a>
+  </h3>
+  <div class="paper-title-en">An Economic Model of Consensus on Distributed Ledgers</div>
+  <div class="paper-authors"><span class="authors-label">作者：</span>Hanna Halaburda, Zhiguo He, Jiasun Li</div>
+  
+  <p class="paper-summary">该研究针对传统BFT协议假设非拜占庭节点缺乏策略性行为的局限，构建了一个引入显式激励机制的分布式账本共识经济学框架。研究采用骑士不确定性刻画拜占庭节点的任意行为，并利用模糊厌恶建模非拜占庭节点的响应决策，在具预先沟通的动态博弈中形式化共识形成过程。刻画了所有对称均衡，推导出成功达成共识的条件，并证明由于提交决策的互补性及对最坏情况的关注，共识失败在任何条件下均可能作为一种均衡结果存在。</p>
+  <ul class="highlights"><li>首次结合骑士不确定性与模糊厌恶构建BFT共识经济学博弈框架</li><li>形式化分析不完全信息下理性节点的提交决策与高级信念更新</li><li>证明提交决策互补性导致共识失败始终可能作为一种均衡存在</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://arxiv.org/abs/2612.11166" target="_blank" rel="noopener noreferrer">arXiv 摘要页 ↗</a>
+    <a class="btn-link btn-pdf" href="https://arxiv.org/pdf/2612.11166" target="_blank" rel="noopener noreferrer">PDF 原文 ↗</a>
+  </div>
+</article>
+  </div>
+  
+  </section>
+
+  <section class="tab-panel" id="panel-venues" role="tabpanel">
+    <div class="stats-row">
+    <span class="stat-pill">追踪会议 / 期刊 <strong>68</strong> 个</span>
+    <span class="stat-pill">新入库候选 <strong>0</strong> 篇</span>
+    <span class="stat-pill">保留 <strong>0</strong> 篇</span>
+    <span class="stat-pill">去噪过滤 <strong>0</strong> 篇</span>
+  </div>
+  <div class="date-notice">查询 OpenAlex 入库日期：<code>2026-12-08</code></div>
+  
+  <div class="paper-list" id="venuePaperList">
+    <div class="empty-state">前一天（2026-12-08）在追踪的 68 个会议与期刊中无新入库论文（数量：0）。</div>
+  </div>
+  
+  </section>
+
+  <section class="tab-panel" id="panel-news" role="tabpanel">
+    <div class="stats-row">
+    <span class="stat-pill">监控信源 <strong>21</strong> 个</span>
+    <span class="stat-pill">前日候选 <strong>16</strong> 条</span>
+    <span class="stat-pill">保留 <strong>12</strong> 条</span>
+    <span class="stat-pill">去噪过滤 <strong>4</strong> 条</span>
+  </div>
+  <div class="date-notice">查询发布日期：<code>2026-12-08</code>（覆盖链上攻击事件、安全情报机构、核心协议研究论坛与主流行业媒体）</div>
+  <div class="subtab-bar" id="newsSubtabBar">
+  <button class="subtab-btn active" data-news-filter="ALL">全部 (12)</button>
+  <button class="subtab-btn" data-news-filter="安全事件与情报">安全事件与情报 (3)</button>
+  <button class="subtab-btn" data-news-filter="安全与协议研究">安全与协议研究 (4)</button>
+  <button class="subtab-btn" data-news-filter="行业与监管动态">行业与监管动态 (5)</button>
+</div>
+  <div class="paper-list" id="newsItemList">
+    <article class="paper-card news-card" data-news-section="安全事件与情报">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-alert">安全事件与情报</span>
+    <span class="tag tag-topic">安全威胁情报</span>
+    <span class="tag tag-cat">The Defiant</span>
+    <span class="paper-id">2026-12-08</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://thedefiant.io/news/security/solana-validator-host-latitude-sh-urges-root-password-resets" target="_blank" rel="noopener noreferrer">Solana 节点托管商 Latitude.sh 呼吁用户重置 Root 密码</a>
+  </h3>
+  <div class="paper-title-en">Solana Validator Host Latitude.sh Urges Root Password Resets</div>
+  <p class="paper-summary">Solana 节点主流托管服务商 Latitude.sh 因系统异常提示用户立即重置 Root 密码。虽裸金属服务器维持运行，但其虚拟机与管理工具已暂停服务，暴露了节点托管层面的运维安全风险。</p>
+  <ul class="highlights"><li>Latitude.sh 呼吁重置 Root 密码</li><li>虚拟机与管理工具暂停服务</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://thedefiant.io/news/security/solana-validator-host-latitude-sh-urges-root-password-resets" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="安全事件与情报">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-alert">安全事件与情报</span>
+    <span class="tag tag-topic">供应链攻击</span>
+    <span class="tag tag-cat">The Block</span>
+    <span class="paper-id">2026-12-08</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252" target="_blank" rel="noopener noreferrer">Block 旗下 Bitkey 钱包因第三方 API 泄露 8708 个邮箱</a>
+  </h3>
+  <div class="paper-title-en">Block’s Bitkey says attacker accessed 8,708 customer email addresses through AfterShip APIs</div>
+  <p class="paper-summary">Block 旗下的自托管钱包部门 Bitkey 表示，攻击者利用第三方物流服务商 AfterShip 的 API 漏洞，非法获取了 8708 个 Bitkey 客户的电子邮件地址。</p>
+  <ul class="highlights"><li>攻击者利用第三方物流 API 窃取客户邮箱</li><li>涉及 Block 旗下 Bitkey 钱包 8708 名用户</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="安全事件与情报">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-alert">安全事件与情报</span>
+    <span class="tag tag-topic">安全威胁情报</span>
+    <span class="tag tag-cat">TRM Labs</span>
+    <span class="paper-id">2026-12-08</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://www.trmlabs.com/resources/blog/uk-beacon-sprint-2026-results-impact" target="_blank" rel="noopener noreferrer">TRM Labs 总结英国 Beacon Sprint 行动：跨机构联合冻结 180 万英镑涉案资金</a>
+  </h3>
+  <div class="paper-title-en">UK Beacon Sprint 2026: Results, Impact, and What’s Next | TRM Labs</div>
+  <p class="paper-summary">英国银行、加密货币公司与警方在 Beacon Sprint 联合行动中共享了 296 条预警信息，成功拦截并限制了 180 万英镑的非法资金流动，避免了 265 名受害人的财产损失。该行动验证了跨部门协同打击加密货币金融犯罪与追讨非法资产的有效模式。</p>
+  <ul class="highlights"><li>跨部门共享 296 条警报，拦截 180 万英镑并保护 265 名受害者</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://www.trmlabs.com/resources/blog/uk-beacon-sprint-2026-results-impact" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="安全与协议研究">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-research">安全与协议研究</span>
+    <span class="tag tag-topic">EIP 提案</span>
+    <span class="tag tag-cat">Ethereum Magicians</span>
+    <span class="paper-id">2026-12-08</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://ethereum-magicians.org/t/eip-8550-common-signature-representations/30689" target="_blank" rel="noopener noreferrer">以太坊社区提出 EIP-8550 规范通用签名表示形式</a>
+  </h3>
+  <div class="paper-title-en">EIP-8550: Common Signature Representations</div>
+  <p class="paper-summary">EIP-8550 提案旨在从 EIP-7932 衍生出一套标准的通用签名格式规范与建议，无需引入新的签名算法，仅专注于统一链上签名的格式化规则，以提升密码学组件在协议层的兼容性与安全性。</p>
+  <ul class="highlights"><li>规范通用签名格式与表示形式</li><li>不引入新签名算法仅统一规则</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://ethereum-magicians.org/t/eip-8550-common-signature-representations/30689" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="安全与协议研究">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-research">安全与协议研究</span>
+    <span class="tag tag-topic">协议风险管理</span>
+    <span class="tag tag-cat">The Defiant</span>
+    <span class="paper-id">2026-12-08</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://thedefiant.io/news/defi/tokenlogic-proposes-higher-rates-on-volatile-aave-loans" target="_blank" rel="noopener noreferrer">TokenLogic 提交 Aave 借贷利率优化提案以降低高波动资产风险</a>
+  </h3>
+  <div class="paper-title-en">TokenLogic Proposes Higher Rates on Volatile Aave Loans</div>
+  <p class="paper-summary">DeFi 风险服务商 TokenLogic 向 Aave 社区提交提案，拟为活跃的 BTC 储备设立独立的利率曲线，并调高 36 个已暂停借入的储备池基础利率，以激励借户尽快还款或迁移资产，优化协议整体风险结构。</p>
+  <ul class="highlights"><li>为 BTC 储备定制独立利率曲线</li><li>调高 36 个已停借池基础利率促还款</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://thedefiant.io/news/defi/tokenlogic-proposes-higher-rates-on-volatile-aave-loans" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="安全与协议研究">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-research">安全与协议研究</span>
+    <span class="tag tag-topic">EIP 提案</span>
+    <span class="tag tag-cat">Ethereum Magicians</span>
+    <span class="paper-id">2026-12-08</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://ethereum-magicians.org/t/erc-tbd-verifiable-inference-and-action-gating/30687" target="_blank" rel="noopener noreferrer">Ethereum Magicians 提出可验证推理与行动门控 ERC 草案</a>
+  </h3>
+  <div class="paper-title-en">ERC-TBD: Verifiable Inference and Action Gating</div>
+  <p class="paper-summary">针对智能合约缺乏统一接口验证链下机器学习（ML）推理结果的问题，开发者提交新 ERC 草案（viag-erc）。该标准旨在建立轻量级验证边界，无需将合约绑定至特定模型或证明系统，以支持跨链桥提现筛选及智能账户执行。</p>
+  <ul class="highlights"><li>定义链下 ML 推理与智能合约验证统一接口</li><li>不锁定特定证明系统，提升链上安全与兼容性</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://ethereum-magicians.org/t/erc-tbd-verifiable-inference-and-action-gating/30687" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="安全与协议研究">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-research">安全与协议研究</span>
+    <span class="tag tag-topic">漏洞修复研究</span>
+    <span class="tag tag-cat">Trail of Bits</span>
+    <span class="paper-id">2026-12-08</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/" target="_blank" rel="noopener noreferrer">Trail of Bits 结合 500 多项修复经验发布开源安全补丁指南</a>
+  </h3>
+  <div class="paper-title-en">A patching playbook built from 500+ merged fixes</div>
+  <p class="paper-summary">Trail of Bits 发布开源补丁实操指南（Patching Playbook），基于在 Patch the Planet 项目中对 Node.js、SQLite 和 OpenSSL 等关键基础软件提交 500 多项合并修复的经验。该指南针对 AI Agent 时代加速的漏洞利用窗口，提供简化漏洞重现、修复证明、回归测试与代码审核全流程的自动化插件系统。</p>
+  <ul class="highlights"><li>基于 500 多项关键开源补丁总结，提供漏洞自动化修复与测试流程</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="行业与监管动态">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-industry">行业与监管动态</span>
+    <span class="tag tag-topic">监管动态</span>
+    <span class="tag tag-cat">The Defiant</span>
+    <span class="paper-id">2026-12-08</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://thedefiant.io/converge/regulation/sec-proposes-crypto-custody-rules-for-broker-dealers" target="_blank" rel="noopener noreferrer">美国 SEC 拟针对经纪交易商制定加密资产托管新规</a>
+  </h3>
+  <div class="paper-title-en">SEC Proposes Crypto Custody Rules for Broker-Dealers</div>
+  <p class="paper-summary">美国 SEC 提出新规计划，旨在为非证券类客户加密资产增加安全保障机制，并明确经纪交易商在其净资本计算与账目记录中应如何核算数字资产，提升合规机构托管加密资产的安全性与透明度。</p>
+  <ul class="highlights"><li>新增非证券加密资产保护机制</li><li>明确经纪交易商净资本核算规则</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://thedefiant.io/converge/regulation/sec-proposes-crypto-custody-rules-for-broker-dealers" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="行业与监管动态">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-industry">行业与监管动态</span>
+    <span class="tag tag-topic">基础设施</span>
+    <span class="tag tag-cat">The Defiant</span>
+    <span class="paper-id">2026-12-08</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://thedefiant.io/news/tradfi-and-fintech/metamask-adds-paycheck-deposits-in-the-us-and-brazil" target="_blank" rel="noopener noreferrer">MetaMask 于美国及巴西上线薪资直接存入功能</a>
+  </h3>
+  <div class="paper-title-en">MetaMask Adds Paycheck Deposits in the US and Brazil</div>
+  <p class="paper-summary">自托管钱包 MetaMask 推出薪资直存功能，允许美国雇主通过 ACH 或电汇、巴西雇主通过 Pix 系统将工资直接注入用户的加密钱包，雇主无需直接触碰加密货币即可实现法币出入金整合。</p>
+  <ul class="highlights"><li>支持美国 ACH 及巴西 Pix 发薪</li><li>雇主无须直接持有或操作加密货币</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://thedefiant.io/news/tradfi-and-fintech/metamask-adds-paycheck-deposits-in-the-us-and-brazil" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="行业与监管动态">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-industry">行业与监管动态</span>
+    <span class="tag tag-topic">协议动态</span>
+    <span class="tag tag-cat">The Block</span>
+    <span class="paper-id">2026-12-08</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491" target="_blank" rel="noopener noreferrer">Tether 拟投资 Ethena，助其推出面向机构的 USDT 借贷业务</a>
+  </h3>
+  <div class="paper-title-en">Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment</div>
+  <p class="paper-summary">Tether 计划投资 DeFi 协议 Ethena。同时，Ethena 正在筹备面向机构借款人的 USDT 借贷业务，支持借款人以 Bitcoin、Ether 及黄金作为抵押品。</p>
+  <ul class="highlights"><li>Tether 计划投资 DeFi 协议 Ethena</li><li>Ethena 筹备支持 BTC/ETH/黄金抵押的 USDT 机构借贷</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="行业与监管动态">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-industry">行业与监管动态</span>
+    <span class="tag tag-topic">机构动态</span>
+    <span class="tag tag-cat">The Block</span>
+    <span class="paper-id">2026-12-08</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266" target="_blank" rel="noopener noreferrer">瑞银合作 Galaxy，协助美国财富客户将加密资产转换为现货 ETP</a>
+  </h3>
+  <div class="paper-title-en">UBS taps Galaxy to help US wealth clients move crypto into spot ETPs</div>
+  <p class="paper-summary">瑞银集团（UBS）与 Galaxy 达成合作，符合条件的瑞银美国财富管理客户可将加密资产出借给 Galaxy 关联公司，并以加密现货 ETP 份额的形式获得偿还。</p>
+  <ul class="highlights"><li>瑞银与 Galaxy 合作推出加密资产转换服务</li><li>客户借出加密资产可换取加密现货 ETP 份额</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="行业与监管动态">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-industry">行业与监管动态</span>
+    <span class="tag tag-topic">基础设施</span>
+    <span class="tag tag-cat">The Block</span>
+    <span class="paper-id">2026-12-08</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://www.theblock.co/news/regulation/2026-12-08-bluprynt-opens-explorer-registry-to-show-what-sits-behind-tokenized-products-451169" target="_blank" rel="noopener noreferrer">Bluprynt 推出 Explorer 注册表，披露 RWA 与稳定币底层资产</a>
+  </h3>
+  <div class="paper-title-en">Bluprynt opens Explorer registry to show what sits behind tokenized products</div>
+  <p class="paper-summary">Bluprynt 上线 Explorer 注册表，旨在披露代币化产品背后的真实资产。该数据库已覆盖全球 75 个司法管辖区、100 多个区块链网络中的 9700 多种稳定币与代币化真实世界资产（RWA）。</p>
+  <ul class="highlights"><li>覆盖 100+ 链上 9700 多种稳定币与 RWA 资产</li><li>穿透披露代币化产品底层资产与合规合约信息</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://www.theblock.co/news/regulation/2026-12-08-bluprynt-opens-explorer-registry-to-show-what-sits-behind-tokenized-products-451169" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+  </div>
+  <details class="filtered-box">
+  <summary>已去噪过滤论文（4 篇）— 点击展开复查</summary>
+  <ul class="filtered-list">
+<li class="filtered-item">
+  <div class="filtered-head">
+    <span class="tag tag-cat" style="margin-right:0.4rem">The Defiant</span>
+    <a href="https://thedefiant.io/frontier/ai/visa-s-ai-shopping-test-finds-errors-before-checkout" target="_blank" rel="noopener noreferrer">Visa’s AI Shopping Test Finds Errors Before Checkout</a>
+  </div>
+  <div class="filtered-en">Visa’s AI Shopping Test Finds Errors Before Checkout</div>
+  
+  <div class="filtered-reason">去噪原因：属于传统支付巨头的 AI 购物测试，与区块链安全及生态无直接关联。</div>
+</li>
+<li class="filtered-item">
+  <div class="filtered-head">
+    <span class="tag tag-cat" style="margin-right:0.4rem">The Block</span>
+    <a href="https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245" target="_blank" rel="noopener noreferrer">Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses</a>
+  </div>
+  <div class="filtered-en">Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses</div>
+  
+  <div class="filtered-reason">去噪原因：本条内容属于纯粹的加密货币行情走势与预测分析，缺乏技术或安全信息量。</div>
+</li>
+<li class="filtered-item">
+  <div class="filtered-head">
+    <span class="tag tag-cat" style="margin-right:0.4rem">SlowMist 慢雾</span>
+    <a href="https://slowmist.medium.com/slowmist-officially-joins-the-zhongguancun-autonomous-large-model-industry-alliance-1685aafda570?source=rss-4ceeedda40e8------2" target="_blank" rel="noopener noreferrer">SlowMist Officially Joins the Zhongguancun Independent Large Model Industry Alliance</a>
+  </div>
+  <div class="filtered-en">SlowMist Officially Joins the Zhongguancun Independent Large Model Industry Alliance</div>
+  
+  <div class="filtered-reason">去噪原因：属于安全机构常规公关与联盟合作动态，无实质链上安全或技术信息。</div>
+</li>
+<li class="filtered-item">
+  <div class="filtered-head">
+    <span class="tag tag-cat" style="margin-right:0.4rem">Flashbots Collective</span>
+    <a href="https://collective.flashbots.net/t/devcon-8-india/6169" target="_blank" rel="noopener noreferrer">Devcon 8 India</a>
+  </div>
+  <div class="filtered-en">Devcon 8 India</div>
+  
+  <div class="filtered-reason">去噪原因：属于社区论坛对 Devcon 会议的日常讨论与链接分享，缺乏实质研究价值。</div>
+</li>
+  </ul>
+</details>
+  </section>
+
+  <footer>
+    <span>数据来源：arXiv OAI-PMH · OpenAlex · 安全机构与行业 RSS · 仅作研究摘要与去噪参考</span>
+    <span>模型：openai-gemini-3.6-flash</span>
+  </footer>
+</div>
+
+<script>
+(function() {
+  const primaryBar = document.getElementById("primaryTabs");
+  if (primaryBar) {
+    const tabs = primaryBar.querySelectorAll(".primary-tab");
+    const panels = document.querySelectorAll(".tab-panel");
+    primaryBar.addEventListener("click", (e) => {
+      const btn = e.target.closest(".primary-tab");
+      if (!btn) return;
+      const target = btn.getAttribute("data-tab");
+      tabs.forEach((t) => {
+        const active = t === btn;
+        t.classList.toggle("active", active);
+        t.setAttribute("aria-selected", String(active));
+      });
+      panels.forEach((p) => {
+        p.classList.toggle("active", p.id === "panel-" + target);
+      });
+    });
+  }
+
+  const subBar = document.getElementById("venueSubtabBar");
+  if (subBar) {
+    const btns = subBar.querySelectorAll(".subtab-btn");
+    const cards = document.querySelectorAll(".venue-card");
+    subBar.addEventListener("click", (e) => {
+      const btn = e.target.closest(".subtab-btn");
+      if (!btn) return;
+      const filter = btn.getAttribute("data-venue-filter");
+      btns.forEach((b) => b.classList.toggle("active", b === btn));
+      cards.forEach((c) => {
+        const show = filter === "ALL" || c.getAttribute("data-venue") === filter;
+        c.style.display = show ? "" : "none";
+      });
+    });
+  }
+  const newsSubBar = document.getElementById("newsSubtabBar");
+  if (newsSubBar) {
+    const btns = newsSubBar.querySelectorAll(".subtab-btn");
+    const cards = document.querySelectorAll(".news-card");
+    newsSubBar.addEventListener("click", (e) => {
+      const btn = e.target.closest(".subtab-btn");
+      if (!btn) return;
+      const filter = btn.getAttribute("data-news-filter");
+      btns.forEach((b) => b.classList.toggle("active", b === btn));
+      cards.forEach((c) => {
+        const show = filter === "ALL" || c.getAttribute("data-news-section") === filter;
+        c.style.display = show ? "" : "none";
+      });
+    });
+  }
+})();
+</script>
+</body>
+</html>

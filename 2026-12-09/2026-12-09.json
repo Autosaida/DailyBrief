@@ -1,0 +1,386 @@
+{
+  "date": "2026-12-09",
+  "model": "openai-gemini-3.6-flash",
+  "generated_at": "2026-12-09T00:02:35.088Z",
+  "arxiv": {
+    "date": "2026-12-09",
+    "query_date": "2026-12-08",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "total_fetched": 3,
+    "kept_count": 3,
+    "filtered_count": 0,
+    "papers": [
+      {
+        "url": "https://arxiv.org/abs/2612.10624",
+        "arxiv_id": "2612.10624",
+        "pdf_url": "https://arxiv.org/pdf/2612.10624",
+        "title_en": "TxRCA-Bench: Evaluating Agentic Root-Cause Analysis of EVM Exploits from On-Chain Evidence",
+        "title_zh": "TxRCA-Bench：基于链上证据评估智能体对EVM攻击事件的根因分析能力",
+        "authors": [
+          "Xiaohai Xu"
+        ],
+        "categories": [
+          "cs.CR",
+          "cs.LG"
+        ],
+        "published_at": "2026-12-07T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-07",
+        "updated_date": "2026-12-07",
+        "comment": "Accepted at SynSec 2026 (Track 1)",
+        "keep": true,
+        "topic": "EVM漏洞根因分析",
+        "summary": "该研究针对DeFi攻击事件缺乏标准化智能体评估基准的问题，提出了TxRCA-Bench数据集，包含以太坊与BSC链上8类共70个真实EVM攻击交易。在仅提供交易哈希和区块链API调用的无外网搜索设定下，评估了7种前沿AI智能体配置。实验表明Claude Opus 4.6 Max表现最佳，在Opus裁判下达到72.9%的成功率；67%的分析错误归因于漏洞类别边界混淆，且高知名度事件得分未见异常升高，证明其不易受记忆效应影响。",
+        "highlights": [
+          "推出涵盖70个真实EVM攻击交易的AI根因分析基准TxRCA-Bench",
+          "Claude Opus 4.6 Max以最高72.9%成功率显著领先其他模型",
+          "揭示67%错误源于漏洞类别边界混淆且无显著记忆效应"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.33413",
+        "arxiv_id": "2611.33413",
+        "pdf_url": "https://arxiv.org/pdf/2611.33413",
+        "title_en": "How Many Keys Must a Quantum Computer Break to Take Over a Blockchain? A Quantum Nakamoto Coefficient for Fifteen Proof-of-Stake Networks",
+        "title_zh": "掌控区块链需要破解多少密钥？十五个权益证明网络的量子中本聪系数实证",
+        "authors": [
+          "Seyyed Mohammad Hassan Halataei"
+        ],
+        "categories": [
+          "quant-ph",
+          "cs.CR",
+          "cs.DC",
+          "physics.soc-ph"
+        ],
+        "published_at": "2026-11-24T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-11-24",
+        "updated_date": "2026-11-24",
+        "comment": "6 pages, 2 figures, 1 table. A short version was submitted to the Iranian Conference on Optics and Photonics (ICOP 2026)",
+        "keep": true,
+        "topic": "PoS网络抗量子安全实证",
+        "summary": "该研究探究量子计算机破坏PoS网络共识安全所需的密钥破解数量，提出量子中本聪系数这一度量指标，并基于15个主流PoS网络的实时数据进行实证分析。结果显示，对于其中14个网络，破解2至18个密钥即可破坏安全保证，破解7至77个密钥即可实现全面控制。若按量子计算机每12分钟破解1个密钥的速度计算，可在不到4小时内突破安全防线。以太坊因25年质押合并机制使首个阈值密钥数降至7,682个，研究强调PoS验证者签名需尽快迁移至后量子密码方案。",
+        "highlights": [
+          "提出量子中本聪系数以定量评估PoS网络抵御量子攻击的能力",
+          "实测14个PoS网络仅需破解2-18个密钥即可破坏共识安全",
+          "证实以太坊质押合并机制导致安全阈值密钥数缩减60倍"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.11166",
+        "arxiv_id": "2612.11166",
+        "pdf_url": "https://arxiv.org/pdf/2612.11166",
+        "title_en": "An Economic Model of Consensus on Distributed Ledgers",
+        "title_zh": "分布式账本共识的经济学建模：基于骑士不确定性与模糊厌恶的BFT分析",
+        "authors": [
+          "Hanna Halaburda",
+          "Zhiguo He",
+          "Jiasun Li"
+        ],
+        "categories": [
+          "cs.GT",
+          "econ.TH"
+        ],
+        "published_at": "2026-12-07T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-07",
+        "updated_date": "2026-12-07",
+        "keep": true,
+        "topic": "分布式共识博弈模型",
+        "summary": "该研究针对传统BFT协议假设非拜占庭节点缺乏策略性行为的局限，构建了一个引入显式激励机制的分布式账本共识经济学框架。研究采用骑士不确定性刻画拜占庭节点的任意行为，并利用模糊厌恶建模非拜占庭节点的响应决策，在具预先沟通的动态博弈中形式化共识形成过程。刻画了所有对称均衡，推导出成功达成共识的条件，并证明由于提交决策的互补性及对最坏情况的关注，共识失败在任何条件下均可能作为一种均衡结果存在。",
+        "highlights": [
+          "首次结合骑士不确定性与模糊厌恶构建BFT共识经济学博弈框架",
+          "形式化分析不完全信息下理性节点的提交决策与高级信念更新",
+          "证明提交决策互补性导致共识失败始终可能作为一种均衡存在"
+        ]
+      }
+    ],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-09T00:01:30.265Z"
+  },
+  "venues": {
+    "date": "2026-12-09",
+    "query_date": "2026-12-08",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "venue_count": 68,
+    "total_fetched": 0,
+    "kept_count": 0,
+    "filtered_count": 0,
+    "papers": [],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-09T00:01:30.266Z"
+  },
+  "news": {
+    "date": "2026-12-09",
+    "query_date": "2026-12-08",
+    "source_count": 21,
+    "total_fetched": 16,
+    "kept_count": 12,
+    "filtered_count": 4,
+    "items": [
+      {
+        "url": "https://thedefiant.io/news/security/solana-validator-host-latitude-sh-urges-root-password-resets",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-08T15:08:27.000Z",
+        "title_en": "Solana Validator Host Latitude.sh Urges Root Password Resets",
+        "title_zh": "Solana 节点托管商 Latitude.sh 呼吁用户重置 Root 密码",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "安全威胁情报",
+        "summary": "Solana 节点主流托管服务商 Latitude.sh 因系统异常提示用户立即重置 Root 密码。虽裸金属服务器维持运行，但其虚拟机与管理工具已暂停服务，暴露了节点托管层面的运维安全风险。",
+        "highlights": [
+          "Latitude.sh 呼吁重置 Root 密码",
+          "虚拟机与管理工具暂停服务"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-08T13:12:08.000Z",
+        "title_en": "Block’s Bitkey says attacker accessed 8,708 customer email addresses through AfterShip APIs",
+        "title_zh": "Block 旗下 Bitkey 钱包因第三方 API 泄露 8708 个邮箱",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "供应链攻击",
+        "summary": "Block 旗下的自托管钱包部门 Bitkey 表示，攻击者利用第三方物流服务商 AfterShip 的 API 漏洞，非法获取了 8708 个 Bitkey 客户的电子邮件地址。",
+        "highlights": [
+          "攻击者利用第三方物流 API 窃取客户邮箱",
+          "涉及 Block 旗下 Bitkey 钱包 8708 名用户"
+        ]
+      },
+      {
+        "url": "https://www.trmlabs.com/resources/blog/uk-beacon-sprint-2026-results-impact",
+        "source_name": "TRM Labs",
+        "source_group": "安全机构",
+        "published_at": "2026-12-08T12:00:00.000Z",
+        "title_en": "UK Beacon Sprint 2026: Results, Impact, and What’s Next | TRM Labs",
+        "title_zh": "TRM Labs 总结英国 Beacon Sprint 行动：跨机构联合冻结 180 万英镑涉案资金",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "安全威胁情报",
+        "summary": "英国银行、加密货币公司与警方在 Beacon Sprint 联合行动中共享了 296 条预警信息，成功拦截并限制了 180 万英镑的非法资金流动，避免了 265 名受害人的财产损失。该行动验证了跨部门协同打击加密货币金融犯罪与追讨非法资产的有效模式。",
+        "highlights": [
+          "跨部门共享 296 条警报，拦截 180 万英镑并保护 265 名受害者"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/eip-8550-common-signature-representations/30689",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-08T14:56:42.000Z",
+        "title_en": "EIP-8550: Common Signature Representations",
+        "title_zh": "以太坊社区提出 EIP-8550 规范通用签名表示形式",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP 提案",
+        "summary": "EIP-8550 提案旨在从 EIP-7932 衍生出一套标准的通用签名格式规范与建议，无需引入新的签名算法，仅专注于统一链上签名的格式化规则，以提升密码学组件在协议层的兼容性与安全性。",
+        "highlights": [
+          "规范通用签名格式与表示形式",
+          "不引入新签名算法仅统一规则"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/defi/tokenlogic-proposes-higher-rates-on-volatile-aave-loans",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-08T15:47:57.000Z",
+        "title_en": "TokenLogic Proposes Higher Rates on Volatile Aave Loans",
+        "title_zh": "TokenLogic 提交 Aave 借贷利率优化提案以降低高波动资产风险",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "协议风险管理",
+        "summary": "DeFi 风险服务商 TokenLogic 向 Aave 社区提交提案，拟为活跃的 BTC 储备设立独立的利率曲线，并调高 36 个已暂停借入的储备池基础利率，以激励借户尽快还款或迁移资产，优化协议整体风险结构。",
+        "highlights": [
+          "为 BTC 储备定制独立利率曲线",
+          "调高 36 个已停借池基础利率促还款"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/erc-tbd-verifiable-inference-and-action-gating/30687",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-08T13:43:35.000Z",
+        "title_en": "ERC-TBD: Verifiable Inference and Action Gating",
+        "title_zh": "Ethereum Magicians 提出可验证推理与行动门控 ERC 草案",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP 提案",
+        "summary": "针对智能合约缺乏统一接口验证链下机器学习（ML）推理结果的问题，开发者提交新 ERC 草案（viag-erc）。该标准旨在建立轻量级验证边界，无需将合约绑定至特定模型或证明系统，以支持跨链桥提现筛选及智能账户执行。",
+        "highlights": [
+          "定义链下 ML 推理与智能合约验证统一接口",
+          "不锁定特定证明系统，提升链上安全与兼容性"
+        ]
+      },
+      {
+        "url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
+        "source_name": "Trail of Bits",
+        "source_group": "安全机构",
+        "published_at": "2026-12-08T12:00:00.000Z",
+        "title_en": "A patching playbook built from 500+ merged fixes",
+        "title_zh": "Trail of Bits 结合 500 多项修复经验发布开源安全补丁指南",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "漏洞修复研究",
+        "summary": "Trail of Bits 发布开源补丁实操指南（Patching Playbook），基于在 Patch the Planet 项目中对 Node.js、SQLite 和 OpenSSL 等关键基础软件提交 500 多项合并修复的经验。该指南针对 AI Agent 时代加速的漏洞利用窗口，提供简化漏洞重现、修复证明、回归测试与代码审核全流程的自动化插件系统。",
+        "highlights": [
+          "基于 500 多项关键开源补丁总结，提供漏洞自动化修复与测试流程"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/converge/regulation/sec-proposes-crypto-custody-rules-for-broker-dealers",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-08T15:49:33.000Z",
+        "title_en": "SEC Proposes Crypto Custody Rules for Broker-Dealers",
+        "title_zh": "美国 SEC 拟针对经纪交易商制定加密资产托管新规",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管动态",
+        "summary": "美国 SEC 提出新规计划，旨在为非证券类客户加密资产增加安全保障机制，并明确经纪交易商在其净资本计算与账目记录中应如何核算数字资产，提升合规机构托管加密资产的安全性与透明度。",
+        "highlights": [
+          "新增非证券加密资产保护机制",
+          "明确经纪交易商净资本核算规则"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/tradfi-and-fintech/metamask-adds-paycheck-deposits-in-the-us-and-brazil",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-08T15:18:27.000Z",
+        "title_en": "MetaMask Adds Paycheck Deposits in the US and Brazil",
+        "title_zh": "MetaMask 于美国及巴西上线薪资直接存入功能",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "基础设施",
+        "summary": "自托管钱包 MetaMask 推出薪资直存功能，允许美国雇主通过 ACH 或电汇、巴西雇主通过 Pix 系统将工资直接注入用户的加密钱包，雇主无需直接触碰加密货币即可实现法币出入金整合。",
+        "highlights": [
+          "支持美国 ACH 及巴西 Pix 发薪",
+          "雇主无须直接持有或操作加密货币"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-08T14:43:16.000Z",
+        "title_en": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
+        "title_zh": "Tether 拟投资 Ethena，助其推出面向机构的 USDT 借贷业务",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "协议动态",
+        "summary": "Tether 计划投资 DeFi 协议 Ethena。同时，Ethena 正在筹备面向机构借款人的 USDT 借贷业务，支持借款人以 Bitcoin、Ether 及黄金作为抵押品。",
+        "highlights": [
+          "Tether 计划投资 DeFi 协议 Ethena",
+          "Ethena 筹备支持 BTC/ETH/黄金抵押的 USDT 机构借贷"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-08T14:31:14.000Z",
+        "title_en": "UBS taps Galaxy to help US wealth clients move crypto into spot ETPs",
+        "title_zh": "瑞银合作 Galaxy，协助美国财富客户将加密资产转换为现货 ETP",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "机构动态",
+        "summary": "瑞银集团（UBS）与 Galaxy 达成合作，符合条件的瑞银美国财富管理客户可将加密资产出借给 Galaxy 关联公司，并以加密现货 ETP 份额的形式获得偿还。",
+        "highlights": [
+          "瑞银与 Galaxy 合作推出加密资产转换服务",
+          "客户借出加密资产可换取加密现货 ETP 份额"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/regulation/2026-12-08-bluprynt-opens-explorer-registry-to-show-what-sits-behind-tokenized-products-451169",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-08T13:31:02.000Z",
+        "title_en": "Bluprynt opens Explorer registry to show what sits behind tokenized products",
+        "title_zh": "Bluprynt 推出 Explorer 注册表，披露 RWA 与稳定币底层资产",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "基础设施",
+        "summary": "Bluprynt 上线 Explorer 注册表，旨在披露代币化产品背后的真实资产。该数据库已覆盖全球 75 个司法管辖区、100 多个区块链网络中的 9700 多种稳定币与代币化真实世界资产（RWA）。",
+        "highlights": [
+          "覆盖 100+ 链上 9700 多种稳定币与 RWA 资产",
+          "穿透披露代币化产品底层资产与合规合约信息"
+        ]
+      }
+    ],
+    "filtered_items": [
+      {
+        "url": "https://thedefiant.io/frontier/ai/visa-s-ai-shopping-test-finds-errors-before-checkout",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-08T15:21:17.000Z",
+        "title_en": "Visa’s AI Shopping Test Finds Errors Before Checkout",
+        "title_zh": "Visa’s AI Shopping Test Finds Errors Before Checkout",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "In the payment network’s simulation, about 54% of failed runs still ended with a shopper selecting an offer. No money changed hands.",
+        "highlights": [],
+        "discard_reason": "属于传统支付巨头的 AI 购物测试，与区块链安全及生态无直接关联。"
+      },
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-08T13:10:21.000Z",
+        "title_en": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
+        "title_zh": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Bitcoin holders' net paper losses hit a record $177 billion, according to Glassnode, ahead of the Fed rate decision and U.S. inflation data.",
+        "highlights": [],
+        "discard_reason": "本条内容属于纯粹的加密货币行情走势与预测分析，缺乏技术或安全信息量。"
+      },
+      {
+        "url": "https://slowmist.medium.com/slowmist-officially-joins-the-zhongguancun-autonomous-large-model-industry-alliance-1685aafda570?source=rss-4ceeedda40e8------2",
+        "source_name": "SlowMist 慢雾",
+        "source_group": "安全机构",
+        "published_at": "2026-12-08T03:13:48.000Z",
+        "title_en": "SlowMist Officially Joins the Zhongguancun Independent Large Model Industry Alliance",
+        "title_zh": "SlowMist Officially Joins the Zhongguancun Independent Large Model Industry Alliance",
+        "keep": false,
+        "section": "安全事件与情报",
+        "topic": "快讯",
+        "summary": "",
+        "highlights": [],
+        "discard_reason": "属于安全机构常规公关与联盟合作动态，无实质链上安全或技术信息。"
+      },
+      {
+        "url": "https://collective.flashbots.net/t/devcon-8-india/6169",
+        "source_name": "Flashbots Collective",
+        "source_group": "协议研究",
+        "published_at": "2026-12-08T01:38:17.000Z",
+        "title_en": "Devcon 8 India",
+        "title_zh": "Devcon 8 India",
+        "keep": false,
+        "section": "安全与协议研究",
+        "topic": "快讯",
+        "summary": "Share your links here 7 posts - 2 participants Read full topic",
+        "highlights": [],
+        "discard_reason": "属于社区论坛对 Devcon 会议的日常讨论与链接分享，缺乏实质研究价值。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-09T00:02:35.088Z"
+  }
+}
