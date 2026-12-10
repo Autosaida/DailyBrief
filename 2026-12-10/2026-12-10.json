@@ -1,0 +1,495 @@
+{
+  "date": "2026-12-10",
+  "model": "openai-gemini-3.6-flash",
+  "generated_at": "2026-12-10T00:08:30.880Z",
+  "arxiv": {
+    "date": "2026-12-10",
+    "query_date": "2026-12-09",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "total_fetched": 5,
+    "kept_count": 5,
+    "filtered_count": 0,
+    "papers": [
+      {
+        "url": "https://arxiv.org/abs/2612.12784",
+        "arxiv_id": "2612.12784",
+        "pdf_url": "https://arxiv.org/pdf/2612.12784",
+        "title_en": "STAV: Validating Access-Control Vulnerabilities via Latent Policy Recovery and Witness-Guided State Exploration",
+        "title_zh": "STAV：结合隐性策略恢复与见证向导状态探索的智能合约访问控制漏洞验证",
+        "authors": [
+          "Wenyang Zhang",
+          "Huijuan Zhu",
+          "Changyu Dong"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-12-08T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-08",
+        "updated_date": "2026-12-08",
+        "comment": "Extended version of the paper accepted to the AAAI-27 Main Technical Track",
+        "keep": true,
+        "topic": "智能合约访问控制检测",
+        "summary": "DeFi智能合约中的访问控制漏洞常隐藏于跨合约交互与多交易状态变化中，导致现有工具难以准确捕捉。提出双Agent框架STAV，由策略Agent从程序证据中推断隐性授权语义，见证Agent结合符号执行反馈进行状态探索。在真实CVE案例与DeFi协议上的评估表明，STAV能生成高可解释性的授权规则，并给出经SMT求解器确认的漏洞可达性见证迹线。",
+        "highlights": [
+          "提出策略Agent与见证Agent双回路协作框架STAV",
+          "实现了对DeFi隐性授权策略的推断与SMT确认验证",
+          "准确捕捉多交易身份一致的复杂访问控制违规"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.11956",
+        "arxiv_id": "2612.11956",
+        "pdf_url": "https://arxiv.org/pdf/2612.11956",
+        "title_en": "Briber's Paradise: Bribing Digital Identities With Digital Currencies",
+        "title_zh": "贿赂者的天堂：利用数字货币贿赂可验证数字身份",
+        "authors": [
+          "Bence So\\'oki-T\\'oth",
+          "\\'Abel Nagy",
+          "Aljosha Judmayer",
+          "Istv\\'an Andr\\'as Seres",
+          "Nicholas Stifter",
+          "Stephen Newman",
+          "Gergely Bicz\\'ok"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-12-07T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-07",
+        "updated_date": "2026-12-07",
+        "comment": "Pre-print",
+        "keep": true,
+        "topic": "数字身份信誉与贿赂攻击",
+        "summary": "在欧盟EUDIW等数字身份系统快速普及的背景下，可验证凭证暴露了用户属性与行为细节，面临去中心化信任机制下的贿赂风险。揭示了行贿者如何将可验证凭证与智能合约或机密计算等可编程支付机制结合，在无需信任的前提下自动验证凭证并执行资金支付。提出了通用数字贿赂模型，在包含EUDIW在内的四个场景下构建PoC验证，并给出了密码学和协议层面的防范对策。",
+        "highlights": [
+          "揭示可验证凭证与可编程支付结合所引发的无信任贿赂机制",
+          "提出数字身份贿赂的通用形式化模型并完成4个PoC验证",
+          "针对EUDIW生态系统给出了密码学与协议层面的抗贿赂对策"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2512.13333",
+        "arxiv_id": "2512.13333",
+        "pdf_url": "https://arxiv.org/pdf/2512.13333",
+        "title_en": "Quantum Disruption: An SOK of How Post-Quantum Attackers Reshape Blockchain Security and Performance",
+        "title_zh": "量子冲击：后量子攻击者重塑区块链安全与性能的知识体系化研究",
+        "authors": [
+          "Tushin Mallick",
+          "Maya Zeldin",
+          "Murat Cenk",
+          "Cristina Nita-Rotaru"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-12-08T00:00:00.000Z",
+        "version": "v3",
+        "is_update": true,
+        "created_date": "2025-12-15",
+        "updated_date": "2026-12-08",
+        "keep": true,
+        "topic": "后量子区块链安全度量",
+        "summary": "针对后量子密码（PQ）给区块链安全与性能带来的挑战，系统化评估了七大主流区块链的迁移风险。研究表明现行PQ签名开销巨大且缺乏原生签名聚合等特性。在现有区块限制下，替换PQ签名使Bitcoin、Ethereum、Avalanche和Algorand的普通转账吞吐量降至基准的2.5%–66%；而提高区块限制以维持吞吐量会剧增通信开销并损害共识安全性。",
+        "highlights": [
+          "评估七大主流区块链在量子威胁下的暴露度与现有防御瓶颈",
+          "量化显示PQ签名使主流公链转账吞吐量降至基准的2.5%-66%",
+          "指出标准NIST PQ方案缺乏原生签名聚合对共识架构带来的瓶颈"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2511.15361",
+        "arxiv_id": "2511.15361",
+        "pdf_url": "https://arxiv.org/pdf/2511.15361",
+        "title_en": "BlueBottle: Fast and Robust Blockchains through Subsystem Specialization",
+        "title_zh": "BlueBottle：基于子系统分工的高速鲁棒区块链共识架构",
+        "authors": [
+          "Preston Vander Vos",
+          "Alberto Sonnino",
+          "Giorgos Tsimos",
+          "Philipp Jovanovic",
+          "Lefteris Kokoris-Kogias"
+        ],
+        "categories": [
+          "cs.DC",
+          "cs.CR"
+        ],
+        "published_at": "2026-12-08T00:00:00.000Z",
+        "version": "v3",
+        "is_update": true,
+        "created_date": "2025-11-19",
+        "updated_date": "2026-12-08",
+        "keep": true,
+        "topic": "高性能双层共识架构",
+        "summary": "针对区块链共识在延迟、吞吐量与去中心化之间的权衡难题，提出双层共识架构BlueBottle。核心层BB-Core采用n=5f+1容错协议，牺牲部分容错率以换取极低交易终性延迟，相比Mysticeti延迟降低20-25%；守护层BB-Guard容忍最多f<3n/5故障节点，提供去中心化时间戳、作恶检测与同步恢复路径。两者结合在强安全与活性保障下实现了乐观亚秒级终性。",
+        "highlights": [
+          "提出BB-Core与BB-Guard结合的双层共识架构",
+          "实验表明BB-Core较Mysticeti降低20-25%交易终性延迟",
+          "实现了高吞吐量下具备弱同步假设的乐观亚秒级终性"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.13109",
+        "arxiv_id": "2612.13109",
+        "pdf_url": "https://arxiv.org/pdf/2612.13109",
+        "title_en": "Towards Post-Quantum Blockchain Migration: Benchmarking ML-DSA, FN-DSA, and SLH-DSA in Polkadot Substrate",
+        "title_zh": "迈向后量子区块链迁移：Polkadot Substrate中ML-DSA、FN-DSA与SLH-DSA的基准测试",
+        "authors": [
+          "Raman Singh",
+          "Hitesh Tewari"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-12-08T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-08",
+        "updated_date": "2026-12-08",
+        "keep": true,
+        "topic": "后量子签名算法基准测试",
+        "summary": "为评估NIST后量子数字签名算法（PQ-DSA）在区块链中的实用性，将ML-DSA、FN-DSA及SLH-DSA集成至Polkadot Substrate框架、Solochain模版及Subxt客户端。在即时出块与标准共识模式下并发发送1000笔交易并记录性能指标。结果表明：在NIST安全等级1、3、5中，表现最佳的算法分别为FN-DSA-512、ML-DSA-65和FN-DSA-1024。",
+        "highlights": [
+          "首次将NIST三大类后量子签名全面集成至Polkadot Substrate",
+          "通过Subxt客户端测试评估即时与标准共识模式下的性能表现",
+          "确定了各NIST安全等级下的最优后量子签名变体"
+        ]
+      }
+    ],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-10T00:07:15.556Z"
+  },
+  "venues": {
+    "date": "2026-12-10",
+    "query_date": "2026-12-09",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "venue_count": 68,
+    "total_fetched": 1,
+    "kept_count": 1,
+    "filtered_count": 0,
+    "papers": [
+      {
+        "url": "https://doi.org/10.14778/3860016.3860041",
+        "doi": "https://doi.org/10.14778/3860016.3860041",
+        "title_en": "On the Performance and Storage Implications of Key Schemes for Ethereum's Merkle Patricia Trie",
+        "authors": [
+          "Junmo Lee (Seoul National University)",
+          "Soo‐Mook Moon (Seoul National University)"
+        ],
+        "venue_abbr": "VLDB",
+        "venue_name": "Proceedings of the VLDB Endowment",
+        "venue_tier": "CCF-A",
+        "pub_date": "2026-11-01",
+        "created_date": "2026-12-09",
+        "title_zh": "以太坊默克尔-帕特里夏树键值方案的性能与存储影响研究",
+        "keep": true,
+        "topic": "以太坊存储度量与优化",
+        "summary": "针对以太坊默克尔-帕特里夏树（MPT）因哈希键导致随机读写开销巨大的性能瓶颈，在以太坊客户端中实现并评估了多种键值方案，通过重放 1000 万个以太坊区块开展大规模实证研究。实验表明，版本前缀方案能显著提升系统性能，在 900 万至 1000 万区块阶段性能提升达 4.3 倍；而路径前缀方案虽性能提升有限，但相较于传统哈希键方案大幅降低了磁盘空间占用。",
+        "highlights": [
+          "在 1000 万以太坊区块上度量多种 MPT 键值前缀方案",
+          "版本前缀方案在后期区块中实现最高 4.3 倍性能提升",
+          "路径前缀方案大幅降低了底层 KV 数据库的磁盘占用"
+        ]
+      }
+    ],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-10T00:07:23.174Z"
+  },
+  "news": {
+    "date": "2026-12-10",
+    "query_date": "2026-12-09",
+    "source_count": 21,
+    "total_fetched": 18,
+    "kept_count": 11,
+    "filtered_count": 7,
+    "items": [
+      {
+        "url": "https://www.chainalysis.com/blog/spain-public-sector-crypto-crime-investigation-training/",
+        "source_name": "Chainalysis",
+        "source_group": "安全机构",
+        "published_at": "2026-12-09T13:20:28.000Z",
+        "title_en": "Spain Builds Public-Sector Capacity to Investigate Crypto Crime",
+        "title_zh": "Chainalysis 协助西班牙警方开展加密犯罪调查培训",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "链上追踪",
+        "summary": "Chainalysis 与西班牙反恐及组织犯罪情报中心（CITCO）联合举办加密犯罪调查培训，旨在提升当地公共部门在链上资金追踪、反洗钱与加密犯罪调查方面的执法能力。",
+        "highlights": [
+          "西班牙执法部门与 Chainalysis 合作提升链上犯罪调查能力"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/blockchains/ethereum-developers-weigh-faster-post-quantum-upgrade",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-09T15:53:37.000Z",
+        "title_en": "Ethereum Developers Weigh Faster Post-Quantum Upgrade",
+        "title_zh": "以太坊开发者评估加速后量子升级方案",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "抗量子密码",
+        "summary": "以太坊开发者工作组于 12 月 8 日支持对一种更快替换验证者签名的方式进行原型设计，旨在提升以太坊对量子计算威胁的防御能力。目前该方案仍处于早期实验与原型设计阶段，尚未确定在以太坊主网上激活的具体时间表。",
+        "highlights": [
+          "开发者支持原型化更快的验证者签名替换方案",
+          "目前尚无在以太坊主网激活的具体时间表"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/all-core-devs-testing-acdt-107-december-14-2026/30711",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-09T14:25:45.000Z",
+        "title_en": "All Core Devs - Testing (ACDT) #107, December 14, 2026",
+        "title_zh": "以太坊核心开发者测试会议 ACDT #107 聚焦 Devnet 与升级进展",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "协议测试",
+        "summary": "以太坊核心开发者测试会议（ACDT #107）围绕执行层与共识层联合讨论展开，重点评估了 Hegota devnet-0 的测试运行状态，并就 Glamsterdam 升级的最新进展及后续测试计划进行了深入研讨。",
+        "highlights": [
+          "会议重点评估 Hegota devnet-0 的最新测试状态",
+          "讨论了执行层与共识层的升级协调及测试计划"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-09T14:00:00.000Z",
+        "title_en": "Ethereum Foundation and Bitmine back DC policy group as quantum fears put Ethereum in ‘war mode’",
+        "title_zh": "以太坊基金会与 Bitmine 联合资助 DRC 推进抗量子安全研究",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "抗量子研究",
+        "summary": "随着以太坊生态对抗量子安全关注度增加，以太坊基金会（EF）与 Bitmine 为去中心化研究中心（DRC）提供资金支持，用于推进抗量子密码学研发与相关政策研究。",
+        "highlights": [
+          "以太坊基金会联合资金方资助 DRC 推进以太坊抗量子研究"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/post-quantum-soundness-of-leanvm-a-58-bit-bound-in-a-two-oracle-qrom-and-what-is-still-open/26382",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-09T11:26:41.000Z",
+        "title_en": "Post-quantum soundness of leanVM: a 58-bit bound in a two-oracle QROM, and what is still open",
+        "title_zh": "最新研究提出 leanVM 在 QROM 模型下的抗量子健全性界限",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "密码学研究",
+        "summary": "研究人员针对 leanVM 的 Fiat-Shamir 归约进行了抗量子健全性分析，指出其宣称的 62 位 QROM 健全性缺乏完整证明，并在双预言机 QROM 下推导出具体的 58 位界限。",
+        "highlights": [
+          "leanVM 的 QROM 抗量子健全性被证明存在 58 位具体界限"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/eip-8291-post-quantum-privacy-pool-for-ethereum/30705",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-09T06:29:27.000Z",
+        "title_en": "EIP-8291: Post-Quantum Privacy Pool for Ethereum",
+        "title_zh": "EIP-8291：以太坊后量子隐私池草案",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP提案",
+        "summary": "EIP-8291 提出了一种针对以太坊隐蔽池（Shielded Pools）的后量子升级方案。该提案依赖 EIP-8288（leanPCS STARK 验证与 leanSPHINCS 签名认证），结合基于哈希的密钥、STARK 证明以及基于格的共享密钥生成技术，构建抗量子攻击的链上隐私池。",
+        "highlights": [
+          "依赖 EIP-8288 接口实现 STARK 验证与签名认证",
+          "采用基于哈希与格的密码学技术构建抗量子隐私池"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/empirical-tests-of-width-based-reversible-circuit-obfuscation-part-2-from-ancilla-only-cayley-expanders-to-structural-share-collapse/26380",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-09T00:30:10.000Z",
+        "title_en": "Empirical Tests of Width-Based Reversible-Circuit Obfuscation (Part 2): From Ancilla-Only Cayley Expanders to Structural Share-Collapse",
+        "title_zh": "基于宽度的可逆电路混淆实证测试（第二部分）",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "密码学研究",
+        "summary": "研究人员针对基于宽度的可逆电路混淆方案进行了后续实证测试（实验 5-8）。该研究探讨了在解决黑盒后向依赖锥攻击与小锥尾部漏洞时，确定性扩展器混合与活性载体扩散能否防止混淆电路中的结构性份额崩溃问题。",
+        "highlights": [
+          "分析可逆电路混淆在面对依赖锥攻击时的安全性",
+          "评估扩展器混合与载体扩散对结构崩溃的影响"
+        ]
+      },
+      {
+        "url": "https://collective.flashbots.net/t/the-mev-letter-165/6170",
+        "source_name": "Flashbots Collective",
+        "source_group": "协议研究",
+        "published_at": "2026-12-08T22:49:45.000Z",
+        "title_en": "The MEV Letter #165",
+        "title_zh": "Flashbots MEV 周报 #165：轻量级 TEE 构建器与套利研究",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "MEV研究",
+        "summary": "本期 Flashbots MEV 周报收录了多项前沿研究：Alex Newman 介绍了采用 Lean 语言编写的轻量级 TEE 区块构建器，其可验证外部节点状态证明并在以太坊主网出块；文章还探讨了 Base、Private Vaults 及 Sui 上的 CEX-DEX 链上套利竞争。",
+        "highlights": [
+          "展示用 Lean 编写的 3.2MB 轻量级 TEE 区块构建器",
+          "分析 Base 与 Sui 等链上的最新 CEX-DEX 套利策略"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/erc-8553-chained-winternitz-one-time-keys/30693",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-08T18:30:15.000Z",
+        "title_en": "ERC-8553: Chained Winternitz One-Time Keys",
+        "title_zh": "ERC-8553：链式 Winternitz 一次性密钥提案",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "ERC提案",
+        "summary": "ERC-8553 提出了一种基于哈希的一次性签名格式与密钥链规则，旨在为以太坊链上账户提供后量子身份授权。在 ML-DSA 和 Falcon 预编译尚未上线的背景下，该方案为 ERC-4337 钱包与 ERC-7579 模块提供了一种在合约层面低成本高效验证抗量子签名的过渡方案。",
+        "highlights": [
+          "提供合约层可验证的低成本基于哈希抗量子签名",
+          "适用于 ERC-4337 钱包与 ERC-7579 模块的账户授权"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-09T10:45:27.000Z",
+        "title_en": "Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets",
+        "title_zh": "美国参议院国防法案拟禁止军方及情报人员参与预测市场内幕交易",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管动态",
+        "summary": "美国参议院公布的国防授权法案草案拟禁止军事与情报人员利用内部消息在预测市场上针对体育、军事行动和选举等事件进行下注与内幕交易，以防止泄密与利益冲突。",
+        "highlights": [
+          "参议院国防法案拟禁止军方及情报人员利用内幕消息参与预测市场"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/business/2026-12-09-broadridge-tokenizes-its-own-shares-claiming-sp-500-first-452597",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-09T11:01:37.000Z",
+        "title_en": "Broadridge tokenizes its own shares, claiming S&P 500 first",
+        "title_zh": "标普 500 成分股公司 Broadridge 完成普通股代币化试点",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "基础设施",
+        "summary": "金融科技巨头 Broadridge 在员工试点项目中对其普通股进行了代币化，开创标普 500 成分股公司先河。该试点在保留股东权益的同时实现了链上投票功能。",
+        "highlights": [
+          "Broadridge 成为首个完成普通股代币化试点的标普 500 企业"
+        ]
+      }
+    ],
+    "filtered_items": [
+      {
+        "url": "https://thedefiant.io/converge/tradfi-and-fintech/fednow-to-support-us-leg-of-some-cross-border-payments",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-09T15:56:50.000Z",
+        "title_en": "FedNow to Support US Leg of Some Cross-Border Payments",
+        "title_zh": "FedNow to Support US Leg of Some Cross-Border Payments",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Starting Jan. 4, 2027, banks and credit unions that opt in can use FedNow for the domestic portion of certain transfers. Correspondent banks still handle the overseas leg.",
+        "highlights": [],
+        "discard_reason": "该新闻属于传统金融支付更新，与区块链或加密货币监管无直接关联。"
+      },
+      {
+        "url": "https://thedefiant.io/frontier/technology/brain-implant-startup-kaon-launches-with-265-million",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-09T15:55:47.000Z",
+        "title_en": "Brain Implant Startup Kaon Launches With $265 Million",
+        "title_zh": "Brain Implant Startup Kaon Launches With $265 Million",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Backed by a16z and UC Investments, the startup wants to turn UCSF’s speech-decoding research into an implant people can use in daily life.",
+        "highlights": [],
+        "discard_reason": "该内容属于脑机接口与生物科技融资新闻，无区块链或加密安全信息。"
+      },
+      {
+        "url": "https://thedefiant.io/frontier/ai/jpmorgan-builds-in-house-ai-to-forecast-market-moves",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-09T15:42:12.000Z",
+        "title_en": "JPMorgan Builds In-House AI to Forecast Market Moves",
+        "title_zh": "JPMorgan Builds In-House AI to Forecast Market Moves",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "The bank was already recruiting for its AI Market Lab in September, seeking researchers to train models from scratch on trading data.",
+        "highlights": [],
+        "discard_reason": "该新闻属于传统投行内部 AI 模型研发，不涉及区块链或加密技术。"
+      },
+      {
+        "url": "https://thedefiant.io/frontier/ai/amazon-s-bee-eclipse-brings-ai-notes-to-phone-calls",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-09T15:40:43.000Z",
+        "title_en": "Amazon’s Bee Eclipse Brings AI Notes to Phone Calls",
+        "title_zh": "Amazon’s Bee Eclipse Brings AI Notes to Phone Calls",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "The $99.99 recorder is on sale in the US. It also transcribes nearby conversations, but leaves no audio to replay.",
+        "highlights": [],
+        "discard_reason": "该内容属于消费电子与通用 AI 产品发布，缺乏 Web3 相关信息。"
+      },
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-09T13:45:02.000Z",
+        "title_en": "Bitcoin likely hit cycle low in last week’s selloff, K33 says, as price rebounds toward $50,000 ahead of Fed decision",
+        "title_zh": "Bitcoin likely hit cycle low in last week’s selloff, K33 says, as price rebounds toward $50,000 ahead of Fed decision",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "K33 says bitcoin likely reached its cycle low, with choppy trading the most likely next phase after last week's selloff.",
+        "highlights": [],
+        "discard_reason": "属于纯币价行情与周期分析，无实质性技术或安全研判信息。"
+      },
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-09T09:16:31.000Z",
+        "title_en": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
+        "title_zh": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "US spot bitcoin ETFs attracted $418 million as Fidelity's and BlackRock's ETFs led the inflows amid bitcoin price volatility.",
+        "highlights": [],
+        "discard_reason": "属于常规比特币现货 ETF 资金流入与市场行情播报，缺乏技术或安全价值。"
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/pq-cl-breakout-9-december-11-2026/30694",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-08T19:25:15.000Z",
+        "title_en": "PQ-CL Breakout #9, December 11, 2026",
+        "title_zh": "PQ-CL Breakout #9, December 11, 2026",
+        "keep": false,
+        "section": "安全与协议研究",
+        "topic": "快讯",
+        "summary": "Agenda PQ Consensus Layer working session Meeting Time: Friday, December 11, 2026 at 14:00 UTC (120 minutes) GitHub Issue 1 post - 1 participant Read full topic",
+        "highlights": [],
+        "discard_reason": "属于常规以太坊后量子共识层工作组会议通知，缺乏实质性技术内容或研究成果。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-10T00:08:30.880Z"
+  }
+}
