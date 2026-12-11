@@ -1,0 +1,435 @@
+{
+  "date": "2026-12-11",
+  "model": "openai-gemini-3.6-flash",
+  "generated_at": "2026-12-11T01:38:27.699Z",
+  "arxiv": {
+    "date": "2026-12-11",
+    "query_date": "2026-12-10",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "total_fetched": 3,
+    "kept_count": 1,
+    "filtered_count": 2,
+    "papers": [
+      {
+        "url": "https://arxiv.org/abs/2612.13805",
+        "arxiv_id": "2612.13805",
+        "pdf_url": "https://arxiv.org/pdf/2612.13805",
+        "title_en": "Into a Darker Forest: Unveiling and Quantifying Sandwich Attacks on Solana",
+        "title_zh": "步入更暗的森林：Solana 公链夹心攻击的揭示与定量分析",
+        "authors": [
+          "Xuanming Liu",
+          "Yujing Chen",
+          "Zhiyuan Wan",
+          "Guangyu Peng",
+          "Chao Hui",
+          "Difan Xie",
+          "Xiaohu Yang"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-12-08T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-08",
+        "updated_date": "2026-12-08",
+        "comment": "Extended full version",
+        "keep": true,
+        "topic": "Solana MEV 与夹心攻击",
+        "summary": "针对 Solana 无公共交易内存池及确定性出块调度机制下 MEV 攻击缺乏系统研究的问题，本文开展了首次 Solana 夹心攻击实证度量。研究提出了能捕获多种变体并精准区分攻击者与高频交易者的识别方法，通过对 236 亿条交易的分析构建了高置信度数据集。定量研究表明观察期内攻击者获利达 280 万美元，并首次揭示了攻击者利用验证者特权优势执行夹心攻击的两类核心机制。",
+        "highlights": [
+          "首个 Solana 夹心攻击实证研究，分析 236 亿条交易",
+          "发现观察期内 Solana 夹心攻击累计获利 280 万美元",
+          "首次揭示攻击者利用验证者特权执行夹心攻击的两类机制"
+        ]
+      }
+    ],
+    "filtered_papers": [
+      {
+        "url": "https://arxiv.org/abs/2605.04747",
+        "arxiv_id": "2605.04747",
+        "pdf_url": "https://arxiv.org/pdf/2605.04747",
+        "title_en": "Knowledge-Free Correlated Agreement for Incentivizing Federated Learning",
+        "title_zh": "Knowledge-Free Correlated Agreement for Incentivizing Federated Learning",
+        "authors": [
+          "Leon Witt",
+          "Togrul Abbasli",
+          "Kentaroh Toyoda",
+          "Wojciech Samek",
+          "Lucy Klinger"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.GT"
+        ],
+        "published_at": "2026-12-09T00:00:00.000Z",
+        "version": "v2",
+        "is_update": true,
+        "created_date": "2026-05-06",
+        "updated_date": "2026-12-09",
+        "comment": "Corrected author affiliations and email addresses to match the official SIMIS/Fudan format",
+        "keep": false,
+        "topic": "其他",
+        "summary": "We introduce Knowledge-Free Correlated Agreement (KFCA) to reward client contributions in federated learning (FL) without relying on ground truth, a public test set, or distribution knowledge. Under categorical reports and an honest majority, KFCA is strictly ",
+        "highlights": [],
+        "discard_reason": "论文专注于联邦学习客户端激励机制，仅将区块链作为背景挂名，缺乏对区块链系统的实质技术贡献。"
+      },
+      {
+        "url": "https://arxiv.org/abs/2610.30596",
+        "arxiv_id": "2610.30596",
+        "pdf_url": "https://arxiv.org/pdf/2610.30596",
+        "title_en": "DLT Terms 100: a learner's glossary based on ISO 22739:2024",
+        "title_zh": "DLT Terms 100: a learner's glossary based on ISO 22739:2024",
+        "authors": [
+          "Yusuke Kaneko",
+          "Takumi Aita",
+          "Kohei Ichihara",
+          "Hiroki Watanabe"
+        ],
+        "categories": [
+          "cs.CY",
+          "cs.CR"
+        ],
+        "published_at": "2026-10-23T00:00:00.000Z",
+        "version": "v2",
+        "is_update": true,
+        "created_date": "2026-10-22",
+        "updated_date": "2026-10-23",
+        "journal_ref": "Proc. of The 1st Engineering Sciences Society Symposium 2026 (ESSS 2026), IEICE proceedings series, pp. 157-159, Okinawa, Japan, Oct. 2026",
+        "keep": false,
+        "topic": "其他",
+        "summary": "We propose ``DLT Terms 100'' aimed at improving literacy regarding blockchain (distributed ledger technology: DLT). The pace of DLT's social implementation has been slower than initially expected, partly due to a shortage of engineers and literate individuals.",
+        "highlights": [],
+        "discard_reason": "论文仅为基于 ISO 标准整理的区块链术语普及词汇表，缺乏区块链技术或实证研究方面的创新贡献。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-11T01:37:10.390Z"
+  },
+  "venues": {
+    "date": "2026-12-11",
+    "query_date": "2026-12-10",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "venue_count": 68,
+    "total_fetched": 0,
+    "kept_count": 0,
+    "filtered_count": 0,
+    "papers": [],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-11T01:37:10.390Z"
+  },
+  "news": {
+    "date": "2026-12-11",
+    "query_date": "2026-12-10",
+    "source_count": 21,
+    "total_fetched": 19,
+    "kept_count": 12,
+    "filtered_count": 7,
+    "items": [
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-10T12:31:57.000Z",
+        "title_en": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
+        "title_zh": "休眠超 15 年的早期比特币巨鲸转移 2800 万美元 BTC 至富达托管",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "链上追踪",
+        "summary": "链上分析显示，一个休眠超过 15 年的早期比特币矿工巨鲸地址首次激活，并将价值约 2,800 万美元的 BTC 转移至富达（Fidelity）托管账户。这是近期记录的最古老比特币链上资金变动之一。",
+        "highlights": [
+          "创世早期巨鲸休眠超 15 年后首次转移资金",
+          "2800 万美元 BTC 疑似转入富达机构托管账户"
+        ]
+      },
+      {
+        "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+        "source_name": "Trail of Bits",
+        "source_group": "安全机构",
+        "published_at": "2026-12-10T12:00:00.000Z",
+        "title_en": "Unpatched critical vulnerabilities in orjson",
+        "title_zh": "Python orjson 库爆出未修复高危漏洞 可导致远程代码执行",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "漏洞披露",
+        "summary": "Trail of Bits 与 OpenAI 联合披露 Python 高性能 JSON 解析库 orjson 存在未修复的高危漏洞。攻击者可利用反序列化不受信任的数据实现远程代码执行或篡改解析内容。由于该库每日下载量超 800 万次，涉及数万个依赖包，安全风险极高。",
+        "highlights": [
+          "Trail of Bits 警告 orjson 存在远程代码执行高危漏洞",
+          "该库每日下载量达 800 万次且目前暂无上游补丁"
+        ]
+      },
+      {
+        "url": "https://www.chainalysis.com/blog/operation-disruption-week-myanmar-scam-centers/",
+        "source_name": "Chainalysis",
+        "source_group": "安全机构",
+        "published_at": "2026-12-09T19:44:11.000Z",
+        "title_en": "Chainalysis Targets Scam Centers in Thai Police’s ‘Operation Disruption Week’",
+        "title_zh": "Chainalysis 协助 FBI 与泰国警方打击东南亚网络诈骗园区",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "反洗钱打击",
+        "summary": "Chainalysis 宣布参与泰国皇家警察与美国 FBI 联合发起的“中断周行动”（Operation Disruption Week）。该行动旨在利用链上追踪与情报技术，打击设在缅甸等地的加密货币诈骗园区及洗钱网络。",
+        "highlights": [
+          "Chainalysis 联合 FBI 与泰国警方开展中断周行动",
+          "利用链上分析协助打击东南亚加密诈骗与洗钱犯罪"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/distributed-validator-middlewares-and-post-quantum-signatures/26391",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-10T15:27:04.000Z",
+        "title_en": "Distributed validator middlewares and post-quantum signatures",
+        "title_zh": "以太坊分布式验证者中间件与后量子签名研究",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "后量子签名",
+        "summary": "ethresear.ch 发布的最新研究探讨了分布式验证者（DV）中间件与基于哈希的后量子签名（如 leanXMSS）的结合方案。在 4 个节点运营商中，每个验证者客户端（VC）持有部分私钥分片，已在 3-of-4 测试中成功联合生成标准证明签名。",
+        "highlights": [
+          "成功在 3-of-4 测试中联合生成后量子证明签名",
+          "为以太坊验证者架构应对量子威胁提供中间件设计"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/the-fastest-path-to-pqai-consensus-pq-orbit/30718",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-10T13:54:06.000Z",
+        "title_en": "The fastest path to pqai consensus: pq-orbit",
+        "title_zh": "以太坊研究员提出 pq-orbit：加速验证者向抗量子签名 leanXMSS 过渡",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "抗量子密码学",
+        "summary": "为实现以太坊抗量子过渡，验证者需将 BLS 签名替换为 leanXMSS 方案。鉴于 leanXMSS 签名体积约为 BLS 签名的 23 倍，带来极大网络开销，研究人员提出 pq-orbit 方案，旨在降低开销并提升共识效率。",
+        "highlights": [
+          "leanXMSS 签名体积比传统 BLS 签名大 23 倍",
+          "pq-orbit 旨在减轻开销并加快抗量子共识过渡"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-10T13:01:19.000Z",
+        "title_en": "BitGo launches AI-assisted security service for businesses in and beyond crypto",
+        "title_zh": "BitGo 推出 AI 辅助托管安全服务，审查代码与基础设施漏洞",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "安全审计技术",
+        "summary": "加密托管公司 BitGo 宣布推出托管安全服务（Managed Security），该服务结合 AI 辅助分析工具与内部安全工程师团队，为加密领域及传统企业提供代码库和 IT 基础设施的漏洞审查与安全防护。",
+        "highlights": [
+          "结合 AI 辅助分析与安全工程师人工审计",
+          "覆盖加密及传统领域的代码与基础设施防护"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/sequential-unwrapped-permutation-combiners-vs-salted-xor-for-post-quantum-hash-signatures-lean-4-proofs-and-armv8-hardware-benchmarks/26389",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-10T01:05:22.000Z",
+        "title_en": "Sequential Unwrapped Permutation Combiners vs. Salted XOR for Post-Quantum Hash Signatures: Lean 4 Proofs and ARMv8 Hardware Benchmarks",
+        "title_zh": "ethresear.ch 讨论后量子哈希签名组合器设计与 Lean 4 验证",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "后量子密码学",
+        "summary": "针对后量子哈希签名（如 SLH-DSA 与 leanSPHINCS）的防后门机制，Vitalik 与 Arthur Breitman 就加盐 XOR 与顺序解包置换组合器展开讨论。提案利用 ARMv8 硬件加速指令，并在至少一个置换安全的前提下完成 Lean 4 形式化证明。",
+        "highlights": [
+          "Vitalik 等探讨后量子签名防后门组合器方案",
+          "结合 Lean 4 形式化验证与 ARMv8 硬件加速"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/addressing-the-self-fulfilling-manipulation-attack-against-futarchy/26388",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-09T19:01:32.000Z",
+        "title_en": "Addressing the self-fulfilling manipulation attack against futarchy",
+        "title_zh": "ethresear.ch 探讨 Futarchy 治理中的自实现操纵攻击及应对策略",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "预测市场治理",
+        "summary": "本文深入研究了 Futarchy（治理即预测市场）面临的自实现操纵攻击。提案创建者可能通过人为拉高“通过市场”的价格，使提案显得比实际更有利，从而促成提案选择。文章分析了此类操纵的发生条件并提出了相应的机制优化建议。",
+        "highlights": [
+          "剖析 Futarchy 治理中针对通过市场的自实现操纵攻击",
+          "提出了提高预测市场治理抗操纵能力的机制优化方案"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/identifying-nodes-with-post-quantum-keys/26386",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-09T17:20:06.000Z",
+        "title_en": "Identifying nodes with post-quantum keys",
+        "title_zh": "ethresear.ch 提出基于 ML-DSA 的以太坊节点后量子密钥识别方案",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "后量子密码学",
+        "summary": "Nyx Foundation 研究员提议修改以太坊节点发现（ENR）机制，移除 ENR 签名，改用携带 32 字节 ML-DSA 承诺的无签名记录。节点在拨号前从该承诺派生 Peer ID，并在 libp2p TLS 握手过程中通过 CertificateVerify 验证密钥所有权，以推进共识层后量子迁移。",
+        "highlights": [
+          "移除 ENR 签名并采用 ML-DSA 宿主密钥承诺",
+          "在 libp2p TLS 握手中完成后量子身份验证"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/hacks/binance-asks-optimism-to-return-44-23-million-op",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-10T15:56:57.000Z",
+        "title_en": "Binance Asks Optimism to Return 44.23 Million OP",
+        "title_zh": "币安向 Optimism 提交提案申请归还 4423 万枚 OP 代币",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "生态治理",
+        "summary": "币安已向 Optimism 社区发起资产追回提案，申请退还暂存于 Optimism 暂存地址中的 4423 万枚 OP 代币。该提案需获得四位顶级代表（Delegates）的联合签署，方可正式进入社区投票表决阶段。",
+        "highlights": [
+          "涉及 4423 万枚 OP 代币的链上划转与归还提案",
+          "需 4 位顶级代表签署后方可进入社区投票"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/blockchains/the-graph-raises-service-bar-for-indexing-rewards",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-10T15:04:26.000Z",
+        "title_en": "The Graph Raises Service Bar for Indexing Rewards",
+        "title_zh": "The Graph 提高索引奖励门槛，影响 7020 万枚 GRT 委托",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "基础设施",
+        "summary": "Web3 索引协议 The Graph 提高了索引器获得奖励的服务门槛。官方数据显示，目前仍有 7020 万枚 GRT（占全部委托总量的 6.6%）托管于未能通过 Step 5 首次审查的索引节点上，运营商需尽快升级服务质量。",
+        "highlights": [
+          "7020 万枚 GRT 委托受未达标索引节点影响",
+          "提高索引节点服务质量门槛以确保检索效能"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-10T14:00:00.000Z",
+        "title_en": "NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche",
+        "title_zh": "纽交所拟基于 Avalanche 构建代币化股票清算平台并选用 Clear Street",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "RWA基础设施",
+        "summary": "纽约证券交易所选择 Clear Street 担任其计划推出的代币化股票平台清算经纪商。Clear Street 将利用基于 Avalanche 链的结算账本，为该另类交易系统（ATS）上的买卖双方提供即时交易结算服务。",
+        "highlights": [
+          "Clear Street 将采用 Avalanche 账本实现即时结算",
+          "纽交所持续推动股票代币化基础设施落地"
+        ]
+      }
+    ],
+    "filtered_items": [
+      {
+        "url": "https://thedefiant.io/frontier/ai/ai2-previews-its-next-olmo-trained-on-3-072-google-tpus",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-10T15:51:39.000Z",
+        "title_en": "Ai2 Previews Its Next Olmo, Trained on 3,072 Google TPUs",
+        "title_zh": "Ai2 Previews Its Next Olmo, Trained on 3,072 Google TPUs",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "通用科技",
+        "summary": "Researchers can request checkpoints for noncommercial research, but Ai2 is targeting early 2027 for the public release.",
+        "highlights": [],
+        "discard_reason": "非区块链及加密领域软硬件与 AI 新闻，无实质链上安全或协议信息。"
+      },
+      {
+        "url": "https://thedefiant.io/news/tokens/robinhood-lists-pons-a-token-launched-on-its-own-chain",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-10T15:39:24.000Z",
+        "title_en": "Robinhood Lists PONS, a Token Launched on Its Own Chain",
+        "title_zh": "Robinhood Lists PONS, a Token Launched on Its Own Chain",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "交易所动态",
+        "summary": "Eligible customers can buy and sell the Pons launchpad token in the Robinhood app without using a separate crypto wallet.",
+        "highlights": [],
+        "discard_reason": "交易所常规上币与代币列牌公告，缺乏实质技术或安全信息量。"
+      },
+      {
+        "url": "https://thedefiant.io/frontier/markets/time-names-dario-amodei-its-2026-person-of-the-year",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-10T15:25:00.000Z",
+        "title_en": "TIME Names Dario Amodei Its 2026 Person of the Year",
+        "title_zh": "TIME Names Dario Amodei Its 2026 Person of the Year",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "传统科技",
+        "summary": "Anthropic shares were up 3.7% in early Nasdaq trading. In TIME’s cover profile, Amodei said delaying the training of Anthropic’s next model meant giving up a competitive advantage.",
+        "highlights": [],
+        "discard_reason": "传统科技与 AI 行业新闻，缺乏区块链安全及底层协议相关信息。"
+      },
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-10T15:01:13.000Z",
+        "title_en": "Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall",
+        "title_zh": "Bitwise 预计比特币看跌押注减少并看好后市走势",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "价格预测",
+        "summary": "Matt Hougan sees new crypto highs after successful security upgrades, while Derive traders have cut their bets on Christmas losses.",
+        "highlights": [],
+        "discard_reason": "该内容属于比特币价格预测与市场行情分析，缺乏实质技术与安全信息量。"
+      },
+      {
+        "url": "https://www.theblock.co/learn/campus/crypto-regulation-explained-450172",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-10T13:26:20.000Z",
+        "title_en": "Crypto Regulation Explained",
+        "title_zh": "加密货币监管概览与基础知识普及",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "监管科普",
+        "summary": "Crypto Regulation 101 explains how rules apply to digital assets. It covers why regulation matters, how assets are classified, the Howey Test, exchanges and stablecoins, CBDCs, DeFi and NFTs, taxes and compliance, mining policy, and interna",
+        "highlights": [],
+        "discard_reason": "该内容属于加密监管的基础科普通识文章，缺乏时效性与实质新增信息。"
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/the-third-generation-an-open-letter-to-builders-skeptics-and-banks/30716",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-10T11:10:03.000Z",
+        "title_en": "The Third Generation: An Open Letter to Builders, Skeptics, and Banks",
+        "title_zh": "The Third Generation: An Open Letter to Builders, Skeptics, and Banks",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "The Third Generation is live — an open letter to builders, skeptics, and banks, in plain words, without exaggeration. Bitcoin was generation one: a payment mechanism. Ethereum was generation two: the building layer. The formulas used to cre",
+        "highlights": [],
+        "discard_reason": "该公开信属于概念宣导与宏观讨论，缺乏实质性的智能合约安全或底层协议技术细节。"
+      },
+      {
+        "url": "https://a16zfrontier.com/posts/article/ai-is-telling-us-the-truth-about-cryptography/",
+        "source_name": "a16z Crypto",
+        "source_group": "协议研究",
+        "published_at": "2026-12-09T19:57:23.000Z",
+        "title_en": "AI is telling us the truth about cryptography",
+        "title_zh": "AI is telling us the truth about cryptography",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "In the short term, AI is going to require cryptography to become more agile. In the medium term, it will get us to a quantum computer faster. And in the long term, AI will help us figure out what is true.",
+        "highlights": [],
+        "discard_reason": "该内容为泛谈 AI 与密码学关系的宏观点评，缺乏具体的密码学技术或工程实施细节。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-11T01:38:27.699Z"
+  }
+}
