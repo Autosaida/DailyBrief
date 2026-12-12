@@ -1,0 +1,422 @@
+{
+  "date": "2026-12-12",
+  "model": "openai-gemini-3.6-flash",
+  "generated_at": "2026-12-12T00:36:26.517Z",
+  "arxiv": {
+    "date": "2026-12-12",
+    "query_date": "2026-12-11",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "total_fetched": 4,
+    "kept_count": 2,
+    "filtered_count": 2,
+    "papers": [
+      {
+        "url": "https://arxiv.org/abs/2612.15892",
+        "arxiv_id": "2612.15892",
+        "pdf_url": "https://arxiv.org/pdf/2612.15892",
+        "title_en": "Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains",
+        "title_zh": "无许可市场中AI Agent的筛选与监控：基于ERC-8004的实证研究",
+        "authors": [
+          "Rischan Mafrur",
+          "Muhammad Syafrudin",
+          "Ganjar Alfian"
+        ],
+        "categories": [
+          "cs.CE",
+          "cs.AI",
+          "q-fin.CP"
+        ],
+        "published_at": "2026-12-09T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-09",
+        "updated_date": "2026-12-09",
+        "keep": true,
+        "topic": "链上AI Agent实证分析",
+        "summary": "针对链上AI Agent无许可注册市场缺乏服务可用性验证的痛点，对13条区块链上的ERC-8004注册表进行两次全量快照测量。在32,602个服务声明中，仅20.4%响应终端且18.4%表现符合Agent行为。研究将条目聚类为819个卖家组，揭示服务交付主要取决于卖家身份而非单条声明。机器学习筛选模型在跨卖家评估时准确率（PR-AUC）大幅下降至0.518，表明基于链上链接的静态监控存在脆弱性。",
+        "highlights": [
+          "对13条链上超3.2万个ERC-8004 Agent进行实证评估",
+          "揭示前十大卖家组占据94%声明但多数未提供真实服务",
+          "指出未见卖家场景下现有机器学习筛选算法极易失效"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2505.12144",
+        "arxiv_id": "2505.12144",
+        "pdf_url": "https://arxiv.org/pdf/2505.12144",
+        "title_en": "From Stake to Social Influence: Quantifying the Decentralization and Security of Proof-of-Social-Capital Consensus for Blockchains",
+        "title_zh": "从权益到社交影响力：区块链社交资本证明共识机制的去中心化与安全性量化",
+        "authors": [
+          "Juraj Mariani",
+          "Ivan Homoliak",
+          "Martin Pere\\v{s}\\'ini"
+        ],
+        "categories": [
+          "cs.CR",
+          "cs.DC"
+        ],
+        "published_at": "2026-12-10T00:00:00.000Z",
+        "version": "v7",
+        "is_update": true,
+        "created_date": "2025-05-17",
+        "updated_date": "2026-12-10",
+        "keep": true,
+        "topic": "社交资本共识机制",
+        "summary": "针对PoS共识中财富集中导致共识权力寡头化的问题，提出以社交资本替代权益的PoSC共识机制，并基于以太坊Gasper进行实例化改造。该机制结合可验证凭证与zkSNARK确保参与者身份唯一性，并利用平方根等凹函数对支持度进行缩放。在110万YouTube频道数据实验中，平方根缩放使节点级中本聪系数提升8.6倍；但在拆分攻击下，凹函数缩放优势将完全丧失，表明其安全性受限于攻击者招募能力与凭证颁发者。",
+        "highlights": [
+          "基于zkSNARK与可验证凭证构建防女巫攻击的PoSC共识框架",
+          "实验证实凹函数缩放可使中本聪系数提升8.6倍",
+          "证明了分布式拆分攻击会抵消凹函数缩放的去中心化收益"
+        ]
+      }
+    ],
+    "filtered_papers": [
+      {
+        "url": "https://arxiv.org/abs/2612.15500",
+        "arxiv_id": "2612.15500",
+        "pdf_url": "https://arxiv.org/pdf/2612.15500",
+        "title_en": "SSTO: Secure and Stable Task Offloading Scheme for Blockchain-Enabled Vehicular Edge Computing",
+        "title_zh": "SSTO: Secure and Stable Task Offloading Scheme for Blockchain-Enabled Vehicular Edge Computing",
+        "authors": [
+          "Jiahao Zeng",
+          "Zhenkui Shi",
+          "Enhao Ning",
+          "Songping Wang",
+          "Bineng Zhong",
+          "Xiantao Hu"
+        ],
+        "categories": [
+          "cs.DC",
+          "cs.CR"
+        ],
+        "published_at": "2026-08-17T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-08-17",
+        "updated_date": "2026-08-17",
+        "keep": false,
+        "topic": "其他",
+        "summary": "Vehicular Edge Computing (VEC) has the ability to enhance computation offloading and resource sharing and has received extensive attention in smart city and intelligent transportation applications. However, due to vehicle mobility and edge node heterogeneity, ",
+        "highlights": [],
+        "discard_reason": "该论文偏向车联网边缘计算应用，区块链仅作辅助锚点，缺乏核心协议或系统创新。"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.16180",
+        "arxiv_id": "2612.16180",
+        "pdf_url": "https://arxiv.org/pdf/2612.16180",
+        "title_en": "Digital Transformation of Blockchain Technology Through Design Science Research in Information Systems",
+        "title_zh": "Digital Transformation of Blockchain Technology Through Design Science Research in Information Systems",
+        "authors": [
+          "Rafsun Sheikh",
+          "Shah J Miah"
+        ],
+        "categories": [
+          "cs.CY"
+        ],
+        "published_at": "2026-12-10T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-10",
+        "updated_date": "2026-12-10",
+        "comment": "99 pages (26-page paper plus 73-page supplementary appendix), 12 figures, 4 tables. This is the version submitted to the Journal of Innovative Digital Transformation (Emerald Publishing) on 13 December 2025, before peer review. It contains no changes made in response to peer review. The paper was accepted for publication on 30 January 2026; the published version will differ",
+        "keep": false,
+        "topic": "其他",
+        "summary": "Purpose: Blockchain Technology (BT) is rapidly disrupting Information Systems (IS), yet the full scope of this digital transformation remains fragmented across the literature. Traditional manual reviews struggle to capture the breadth of this spread. This stud",
+        "highlights": [],
+        "discard_reason": "该论文为基于NLP与主题模型的区块链文献综述，缺乏核心技术研发与系统实证。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-12T00:35:03.389Z"
+  },
+  "venues": {
+    "date": "2026-12-12",
+    "query_date": "2026-12-11",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "venue_count": 68,
+    "total_fetched": 0,
+    "kept_count": 0,
+    "filtered_count": 0,
+    "papers": [],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-12T00:35:03.390Z"
+  },
+  "news": {
+    "date": "2026-12-12",
+    "query_date": "2026-12-11",
+    "source_count": 21,
+    "total_fetched": 17,
+    "kept_count": 10,
+    "filtered_count": 7,
+    "items": [
+      {
+        "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-11T13:14:57.000Z",
+        "title_en": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+        "title_zh": "Ledger 确认旧版 Bitcoin 应用安全漏洞，提醒 Taproot 受影响用户立即转移资金",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "漏洞预警",
+        "summary": "硬件钱包厂商 Ledger 证实 2.6.0 以下版本的 Bitcoin 签名应用存在漏洞。官方紧急提醒所有曾使用旧版应用从 Taproot 地址发起过交易的用户，应于今日立即将链上资产转移至全新生成的安全地址。",
+        "highlights": [
+          "影响 2.6.0 以下旧版 Ledger Bitcoin 签名应用",
+          "使用 Taproot 地址交易过的用户需立即转移资金"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/security/ledger-urges-at-risk-taproot-users-to-move-bitcoin",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-11T12:01:10.000Z",
+        "title_en": "Ledger Urges At-Risk Taproot Users to Move Bitcoin",
+        "title_zh": "Ledger Taproot 漏洞疑似遭链上利用，已监测到约 1 BTC 异常交易",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "链上威胁",
+        "summary": "针对旧版 Bitcoin 应用的漏洞风险，Ledger 表示已侦测到涉及约 1 BTC 的链上交易符合潜在漏洞利用的特征。目前相关安全调查仍在持续进行中，潜在受影响的涉案金额可能会随调查深入进一步变化。",
+        "highlights": [
+          "链上已监测到约 1 BTC 符合漏洞利用特征的交易",
+          "安全调查持续深入中，损失规模或进一步增加"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/which-transaction-first-ordering-parallel-execution-under-eip-7928-measured-on-mainnet/26399",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-11T07:21:27.000Z",
+        "title_en": "Which transaction first? Ordering parallel execution under EIP-7928, measured on mainnet",
+        "title_zh": "ethresear.ch 评估 EIP-7928 下以太坊并行执行交易排序效率",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "并行执行研究",
+        "summary": "研究者对以太坊主网 1,199 个区块实测，评估 EIP-7928 下交易并行执行的调度问题。对比 Reth、Geth、Besu 及 Nethermind 的交易排序策略，并量化测试了根据发送方余额变动预估 Gas 使用量及最坏情况执行表现。",
+        "highlights": [
+          "实测 Reth、Geth 等客户端在 EIP-7928 下的并行调度效率"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/sha3-384-vs-shake256-384-and-40b-vs-48b-for-100-year-ethereum-state-trees-sponge-cliffs-evm-spill-and-benchmarks/26397",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-10T22:24:46.000Z",
+        "title_en": "SHA3-384 vs. SHAKE256-384 and 40B vs. 48B for 100-Year Ethereum State Trees: Sponge Cliffs, EVM Spill, and Benchmarks",
+        "title_zh": "以太坊百年状态树哈希算法选型与 EVM 开销基准测试",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "密码学研究",
+        "summary": "围绕 Vitalik 提出的将执行层与共识层状态树迁移至 SHA3-384 以实现百年硬化目标，研究者发布了结合 Lean 4 形式化证明与 EVM Gas 消耗的测试框架，评估 SHA3-384 与 SHAKE256-384 的性能及开销。",
+        "highlights": [
+          "评估 SHA3-384 与 SHAKE256-384 在状态树中的开销",
+          "结合 Lean 4 形式证明与 EVM Gas 进行测试"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/g3b-the-geth-gigagas-builder/26395",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-10T17:51:31.000Z",
+        "title_en": "G3B: The Geth GigaGas Builder",
+        "title_zh": "G3B 提案：通过预先并行执行构建 GigaGas 级以太坊区块",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "扩容研究",
+        "summary": "研究人员提出 Geth GigaGas Builder (G3B) 机制，验证了在当前硬件条件的 12 秒 Slot 内构建十亿 Gas（GigaGas）区块的可行性。其核心在于利用交易在交易池中的等待时间，基于父块导入前的状态进行预测性预执行，大幅提升以太坊区块吞吐量。",
+        "highlights": [
+          "验证在普通硬件上构建 1B Gas 区块的可行性",
+          "采用预测性预执行与多核并行处理技术"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/dormant-slh-dsa-reserve-migra-live-3-sepolia-candidate-and-erc-4337-erc-7562-limits-in-glaux-v0-4-0/30722",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-10T17:58:12.000Z",
+        "title_en": "Dormant SLH-DSA reserve, MIGRA, live 3-Sepolia candidate, and ERC-4337/ERC-7562 limits in glaux v0.4.0",
+        "title_zh": "Glaux v0.4.0 发布：实现 SLH-DSA 验签与 ERC-4337 限制探索",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "抗量子签名",
+        "summary": "开发者发布 Glaux v0.4.0 及 SDK 工具包，包含抗量子签名算法 SLH-DSA 的独立 EVM 验证器。该版本在 Sepolia 测试网展开测试，重点探究了抗量子迁移过程中对 ERC-4337 和 ERC-7562 账户抽象打包器限制的影响。",
+        "highlights": [
+          "提供 SLH-DSA 算法的 EVM 验签与测试工具",
+          "探讨后量子签名对 ERC-4337 打包器限制的影响"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/pq-deposit/30728",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-11T00:00:08.000Z",
+        "title_en": "PQ Deposit",
+        "title_zh": "提议引入抗量子准备的质押存款合约 EIP",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "抗量子密码",
+        "summary": "该讨论针对新增的「抗量子准备存款合约」EIP 提案展开，旨在为以太坊质押系统的存款合约引入抗量子签名与密码学架构升级准备，提前应对量子计算对共识层质押资产安全的潜在威胁。",
+        "highlights": [
+          "讨论以太坊抗量子质押存款合约提案",
+          "提前布局共识层资产的抗量子安全防护"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/blockchains/cosmos-hub-cuts-atom-minting-by-22-per-block",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-11T15:57:39.000Z",
+        "title_en": "Cosmos Hub Cuts ATOM Minting by 22% per Block",
+        "title_zh": "Cosmos Hub 通过 1063 号提案，将每区块 ATOM 铸造量削减 22%",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "协议治理",
+        "summary": "Cosmos Hub 社区通过 1063 号提案，修正了链上长期偏离实际的区块时间参数设置。此次参数修正将每区块 ATOM 的铸造量降低 22%，旨在减缓代币通胀稀释速率，并同步减少发放给质押者的增发奖励。",
+        "highlights": [
+          "修正错误区块时间设置，单区块增发量降低 22%",
+          "放缓 ATOM 稀释速度，减少新增质押奖励"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-11T09:10:43.000Z",
+        "title_en": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
+        "title_zh": "美国 FDIC 批准支付稳定币 GENIUS 法案最终实施细则",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管政策",
+        "summary": "美国 FDIC 董事会批准了实施支付稳定币 GENIUS 法案的最终规则。该规则要求稳定币发行方必须提供 1:1 的储备金支持、建立 2 天提现兑付窗口，并明确了稳定币储备金的企业存款保险处理机制。",
+        "highlights": [
+          "FDIC 规定稳定币需 1:1 储备并设立 2 天兑付窗口"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/cefi/kraken-custody-withdrawals-unavailable-company-says",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-11T11:55:28.000Z",
+        "title_en": "Kraken Custody Withdrawals Unavailable, Company Says",
+        "title_zh": "Kraken Custody 暂停客户提现且账户余额显示出现异常",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "托管异常",
+        "summary": "加密货币交易所 Kraken 宣布其托管服务 Kraken Custody 暂停客户提现功能。虽然客户仍可进行托管充值，但系统账户余额可能无法准确反映最近的充值数据，目前官方正在排查修复中。",
+        "highlights": [
+          "Kraken Custody 暂停提现并存在余额显示偏差"
+        ]
+      }
+    ],
+    "filtered_items": [
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-11T15:39:24.000Z",
+        "title_en": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
+        "title_zh": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "TD Cowen cut five crypto treasury stock targets and lowered its end of 2027 bitcoin forecast to about $104,000.",
+        "highlights": [],
+        "discard_reason": "该条目属于机构对比特币价格及概念股的目标价预测，缺乏链上技术与安全信息量。"
+      },
+      {
+        "url": "https://thedefiant.io/frontier/markets/nvidia-gives-back-nearly-all-of-its-rally-on-huang-s-return",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-11T14:00:23.000Z",
+        "title_en": "Nvidia Gives Back Nearly All of Its Rally on Huang’s Return",
+        "title_zh": "Nvidia Gives Back Nearly All of Its Rally on Huang’s Return",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Nvidia closed Thursday nearly 24% below its Nov. 23 level. It edged higher before Friday’s opening bell as Intel gained and TSMC’s US shares slipped.",
+        "highlights": [],
+        "discard_reason": "该条目为传统美股英伟达的行情走势分析，与 Web3 及区块链技术无关。"
+      },
+      {
+        "url": "https://thedefiant.io/news/defi/jupiter-lend-plans-loans-against-tokenized-bullish-shares",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-11T13:10:49.000Z",
+        "title_en": "Jupiter Lend Plans Loans Against Tokenized Bullish Shares",
+        "title_zh": "Jupiter Lend Plans Loans Against Tokenized Bullish Shares",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "The Solana lending platform announced the restricted-access market in November. It would let eligible holders borrow without first selling their BLSH shares.",
+        "highlights": [],
+        "discard_reason": "该条目属于单一 DeFi 协议特定借贷功能宣传，缺乏底层技术创新与研究价值。"
+      },
+      {
+        "url": "https://www.trmlabs.com/resources/blog/former-doj-cybercrime-prosecutor-jessica-peck-joins-trm-labs-as-mission-director",
+        "source_name": "TRM Labs",
+        "source_group": "安全机构",
+        "published_at": "2026-12-11T12:00:00.000Z",
+        "title_en": "Former DOJ Cybercrime Prosecutor Jessica Peck Joins TRM Labs as Mission Director | TRM Labs",
+        "title_zh": "Former DOJ Cybercrime Prosecutor Jessica Peck Joins TRM Labs as Mission Director | TRM Labs",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Former DOJ Cybercrime Prosecutor Jessica Peck joins TRM Labs as Mission Director to lead cybercrime disruption and help governments fight illicit finance.",
+        "highlights": [],
+        "discard_reason": "本条属于安全机构的高管人事公关新闻，缺乏实质性链上安全与技术信息量。"
+      },
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-11T11:45:59.000Z",
+        "title_en": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
+        "title_zh": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Three Ethereum addresses moved over 90,000 ETH worth around $133 million after more than 10 years of dormancy.",
+        "highlights": [],
+        "discard_reason": "属于常规巨鲸地址与沉睡资金转账播报，无链上攻击或安全调查背景。"
+      },
+      {
+        "url": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-11T09:01:13.000Z",
+        "title_en": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value",
+        "title_zh": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "SBI Holdings is facing a paper loss of about $110.8 million on its investment in Evernorth, a Nasdaq-listed XRP treasury firm.",
+        "highlights": [],
+        "discard_reason": "属于传统机构加密投资账面亏损与财务新闻，缺乏技术与安全价值。"
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/pqai-community-call-app-and-wallet-impact-december-15-2026/30723",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-10T18:16:47.000Z",
+        "title_en": "PQAI Community Call: App and Wallet Impact, December 15, 2026",
+        "title_zh": "PQAI 社区线上会议：讨论应用与钱包影响",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "会议通知",
+        "summary": "Agenda Overview of PQAI migration EIPs and general plan EIP-8151 breaking changes Frame transactions: ecosystem impact Q&A Meeting Time: Tuesday, December 15, 2026 at 14:00 UTC (90 minutes) GitHub Issue 2 posts - 2 participants Read full to",
+        "highlights": [],
+        "discard_reason": "该帖仅为社区线上会议的时间安排与议程预告，缺乏实质性技术细节与研究成果。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-12T00:36:26.517Z"
+  }
+}
