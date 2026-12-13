@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-13",
+  "model": "openai-gemini-3.6-flash",
+  "generated_at": "2026-12-13T00:07:04.640Z",
+  "arxiv": {
+    "date": "2026-12-13",
+    "query_date": "2026-12-12",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "total_fetched": 0,
+    "kept_count": 0,
+    "filtered_count": 0,
+    "papers": [],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-13T00:05:56.253Z"
+  },
+  "venues": {
+    "date": "2026-12-13",
+    "query_date": "2026-12-12",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "venue_count": 68,
+    "total_fetched": 1,
+    "kept_count": 1,
+    "filtered_count": 0,
+    "papers": [
+      {
+        "url": "https://doi.org/10.1145/3874203",
+        "doi": "https://doi.org/10.1145/3874203",
+        "title_en": "FuncGuard: Function-level Smart Contract Generation through Context-aware and Self-verifying LLM Agents",
+        "authors": [
+          "Ben Wang (Hohai University)",
+          "Yanxiang Tong (Hohai University)",
+          "Hai Dong (RMIT University)",
+          "Xiao Wang (Hohai University)",
+          "Yan Xiao (Sun Yat-sen University)",
+          "Lingxiao Jiang (Singapore Management University)",
+          "Pengcheng Zhang (Hohai University)"
+        ],
+        "venue_abbr": "TOSEM",
+        "venue_name": "ACM Transactions on Software Engineering and Methodology",
+        "venue_tier": "CCF-A",
+        "pub_date": "2026-12-11",
+        "created_date": "2026-12-12",
+        "title_zh": "FuncGuard：基于上下文感知与自验证大模型 Agent 的函数级智能合约生成",
+        "keep": true,
+        "topic": "智能合约代码生成",
+        "summary": "针对真实智能合约项目中代码生成成本高昂及集成后难以通过编译、测试与安全检查的问题，提出 FuncGuard 框架。该方法将生成任务建模为基于真实 Foundry 项目的范围锁定合成任务，仅修改目标函数；通过状态对齐验证环路，将 Forge 编译与测试日志压缩为修复反馈以指导 LLM 迭代修正，并在功能验证后利用 Slither 进行增量安全门控检查。实验显示其将 Compile@1 提升至 94.22%，Pass@1 提升至 64.35%，SecurityAware@1 提升至 62.22%。",
+        "highlights": [
+          "基于 Foundry 建模范围锁定合成任务，降低复杂项目生成成本",
+          "构建状态对齐验证环路，整合 Forge 日志与增量安全检查",
+          "在 SolEval 基准上将 Pass@1 显著提升至 64.35%"
+        ]
+      }
+    ],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-13T00:06:02.714Z"
+  },
+  "news": {
+    "date": "2026-12-13",
+    "query_date": "2026-12-12",
+    "source_count": 21,
+    "total_fetched": 16,
+    "kept_count": 8,
+    "filtered_count": 8,
+    "items": [
+      {
+        "url": "https://thedefiant.io/news/hacks/hylo-offers-10-bounty-to-recover-funds-from-exploit",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-12T06:32:20.000Z",
+        "title_en": "Hylo Offers 10% Bounty to Recover Funds From Exploit",
+        "title_zh": "Solana 生态协议 Hylo 遭攻击损失约 519 万美元，公开提供 10% 赏金追讨资金",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "链上攻击",
+        "summary": "Solana 生态协议 Hylo 的 Earn Pool 遭到黑客攻击，损失 986 万 hyUSD，估计黑客获利约 519 万美元。Hylo 官方目前已向攻击者提出 10% 的白帽赏金追讨计划，希望协商回收被盗资产并恢复协议正常运行。",
+        "highlights": [
+          "Hylo Earn Pool 资金池遭攻击，黑客净获利约 519 万美元",
+          "协议方公开提供 10% 白帽赏金希望与黑客协商退款"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-12T05:40:00.000Z",
+        "title_en": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
+        "title_zh": "Ledger 确认其 Bitcoin 应用程序安全漏洞；BitGo CEO 谈中本聪持币抛售影响",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "安全漏洞",
+        "summary": "硬件钱包厂商 Ledger 确认其 Bitcoin 应用程序中存在安全漏洞并展开修复。此外，BitGo 首席执行官在受访时表示，即使未来发生创世地址（中本聪）比特币抛售事件，加密市场也能够实现快速恢复。",
+        "highlights": [
+          "Ledger 确认 Bitcoin 硬件钱包应用程序存在安全缺陷",
+          "BitGo CEO 认为市场具备承接中本聪持币抛售的修复能力"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/e-shrincs-ephemeral-key-post-quantum-accounts-for-ethereum/30740",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-12T13:19:59.000Z",
+        "title_en": "E-SHRINCS: Ephemeral-Key Post-Quantum Accounts for Ethereum",
+        "title_zh": "E-SHRINCS：以太坊临时密钥抗量子账户签名架构提案",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "抗量子密码学",
+        "summary": "Ethereum Magicians 社区提出 E-SHRINCS 方案，旨在为以太坊执行层引入后量子 EOA 签名架构。该方案结合不可变无状态 leanSPHINCS 根密钥与单链滚动临时 WOTS+C 密钥，全过程采用 Keccak-256 哈希，极小化共识改动的同时显著缩减签名体积。",
+        "highlights": [
+          "提出抗量子 EOA 签名架构以缩减签名体积",
+          "适配以太坊状态账户模型且仅需极小共识改动"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/all-core-devs-consensus-acdc-194-december-24-2026/30736",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-12T09:13:29.000Z",
+        "title_en": "All Core Devs - Consensus (ACDC) #194, December 24, 2026",
+        "title_zh": "以太坊共识层核心开发者会议 ACDC #194 议程发布",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "核心协议升级",
+        "summary": "以太坊共识层核心开发者会议（ACDC #194）公布最新议程，本次会议重点针对 Glamsterdam 和 Hegotá 等后续以太坊升级阶段的相关共识层技术提案与路线图展开讨论。",
+        "highlights": [
+          "重点讨论 Glamsterdam 与 Hegotá 阶段升级议程"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/order-matters-formal-verification-of-regulatory-actions-on-security-tokens/26406",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-12T08:45:55.000Z",
+        "title_en": "Order Matters: Formal Verification of Regulatory Actions on Security Tokens",
+        "title_zh": "证券代币监管行为的形式化验证：链上冻结与罚没顺序问题研究",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "形式化验证",
+        "summary": "研究探讨了证券代币在面对司法扣押与罚没时的形式化验证问题。链上记录通常表现为代币销毁和重新发行，未直接记录扣押令细节。当多项司法命令叠加（如涉及 2.25 亿美元诈骗冻结款与 6300 万美元跨链桥黑客资金）时，操作顺序将直接影响链上账本状态。",
+        "highlights": [
+          "探讨证券代币在司法冻结与销毁重发中的链上状态逻辑",
+          "强调多重监管指令在智能合约执行中的顺序与形式化验证必要性"
+        ]
+      },
+      {
+        "url": "https://www.chainalysis.com/blog/quantum-vulnerable-bitcoin-addresses-december-2026/",
+        "source_name": "Chainalysis",
+        "source_group": "安全机构",
+        "published_at": "2026-12-11T16:29:34.000Z",
+        "title_en": "$30 Billion in Quantum-Vulnerable Bitcoin Moved to Safer Addresses Since AI Warning",
+        "title_zh": "Chainalysis：超 300 亿美元存在量子隐患的 Bitcoin 已迁移至安全地址",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "抗量子安全",
+        "summary": "Chainalysis 报告显示，在过去约一周内，超过 300 亿美元的 Bitcoin 通过 61 万余笔交易从存在量子破解风险的地址迁移至更安全的地址。此次大规模链上异动反映了市场对 AI 与量子计算突破可能威胁传统密码学安全的高度关注。",
+        "highlights": [
+          "一周内超 300 亿美元 Bitcoin 完成迁移",
+          "涉及 61 万余笔链上交易以规避量子破解风险"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/defi/metamask-to-end-validator-and-pooled-staking-jan-31",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-12T06:44:22.000Z",
+        "title_en": "MetaMask to End Validator and Pooled Staking Jan. 31",
+        "title_zh": "MetaMask 将于 1 月 31 日终止验证者及池化质押服务",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "基础设施",
+        "summary": "加密钱包 MetaMask 宣布将于 1 月 31 日正式停止支持验证者质押和池化质押服务，敦促用户尽早启动赎回操作。虽然 Lido 和 Rocket Pool 的质押头寸不会关闭，但用户后续需转至相关协议提供商的官方平台上进行管理。",
+        "highlights": [
+          "MetaMask 计划于 1 月 31 日正式关停官方质押服务",
+          "Lido 及 Rocket Pool 用户需转至第三方协议官网管理头寸"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-11T20:16:59.000Z",
+        "title_en": "Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust",
+        "title_zh": "美联储理事 Waller 称 DeFi 无法摆脱对信任与法律规管的依赖",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管动态",
+        "summary": "美联储理事 Christopher Waller 发表讲话指出，现实世界资产的代币化依然严重依赖信任、法律体系与治理机制，DeFi 参与者无法逃避这些基本要素。同时，他再次抨击央行数字货币（CBDC），称其为“寻找问题的解决方案”。",
+        "highlights": [
+          "美联储理事强调资产代币化仍无法脱离法律与信任基础",
+          "称 CBDC 是“寻找问题的解决方案”，对其必要性提出质疑"
+        ]
+      }
+    ],
+    "filtered_items": [
+      {
+        "url": "https://thedefiant.io/news/defi/phoenix-overtakes-jupiter-in-solana-perps-open-interest",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-12T15:34:56.000Z",
+        "title_en": "Phoenix Overtakes Jupiter in Solana Perps Open Interest",
+        "title_zh": "Phoenix Overtakes Jupiter in Solana Perps Open Interest",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Phoenix’s open interest grew more than sixfold in 26 days, according to DefiLlama. The tracker separately shows about $52 million in open positions across three currency pairs.",
+        "highlights": [],
+        "discard_reason": "该内容属于常规 DEX 衍生品持仓量与市场指标统计，缺乏技术或安全信息量。"
+      },
+      {
+        "url": "https://thedefiant.io/frontier/regulation/reuters-alice-huang-directed-megaspeed-work-after-exit",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-12T14:41:56.000Z",
+        "title_en": "Reuters: Alice Huang Directed Megaspeed Work After Exit",
+        "title_zh": "Reuters: Alice Huang Directed Megaspeed Work After Exit",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Reuters says staff at a Shanghai firm Huang ran until May 2026 handled orders for Megaspeed’s servers and cloud computing services.",
+        "highlights": [],
+        "discard_reason": "该内容属于传统云计算与科技企业内部变动报道，与区块链安全及核心协议无关。"
+      },
+      {
+        "url": "https://ethresear.ch/t/e-shrincs-ephemeral-key-post-quantum-accounts-for-ethereum/26409",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-12T12:43:21.000Z",
+        "title_en": "E-SHRINCS: Ephemeral-Key Post-Quantum Accounts for Ethereum",
+        "title_zh": "E-SHRINCS: Ephemeral-Key Post-Quantum Accounts for Ethereum",
+        "keep": false,
+        "section": "安全与协议研究",
+        "topic": "快讯",
+        "summary": "(topic deleted by author) 1 post - 1 participant Read full topic",
+        "highlights": [],
+        "discard_reason": "该帖子已被原作者删除，无任何有效技术或行业信息。"
+      },
+      {
+        "url": "https://thedefiant.io/frontier/ai/minimax-keeps-m4-public-opens-limited-tests-of-stronger-ai",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-12T11:31:41.000Z",
+        "title_en": "MiniMax Keeps M4 Public, Opens Limited Tests of Stronger AI",
+        "title_zh": "MiniMax Keeps M4 Public, Opens Limited Tests of Stronger AI",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "The Chinese AI lab cut back some M4 capabilities after unexpected cryptography results. Its Dec. 11 notice for testing the stronger model listed application routes for companies and individuals in China.",
+        "highlights": [],
+        "discard_reason": "该内容为通用 AI 实验室测试动态，属于非区块链领域的科技新闻。"
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/pq-cl-breakout-10-december-15-2026/30733",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-11T19:27:58.000Z",
+        "title_en": "PQ-CL Breakout #10, December 15, 2026",
+        "title_zh": "PQ-CL Breakout #10, December 15, 2026",
+        "keep": false,
+        "section": "安全与协议研究",
+        "topic": "快讯",
+        "summary": "Agenda PQ Consensus Layer working session Meeting Time: Tuesday, December 15, 2026 at 14:00 UTC (120 minutes) GitHub Issue 1 post - 1 participant Read full topic",
+        "highlights": [],
+        "discard_reason": "该条目仅为以太坊抗量子共识层日常会议议程通知，缺乏实质技术内容。"
+      },
+      {
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-11T18:39:21.000Z",
+        "title_en": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
+        "title_zh": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Mike Belshe argued that the long-term security of Bitcoin matters more than fighting over the what to do about Satoshi's holdings.",
+        "highlights": [],
+        "discard_reason": "包含 BitGo CEO 对中本聪持币被盗假设的假想推测，属于无实质安全内容的观点分析。"
+      },
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-11T17:51:22.000Z",
+        "title_en": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+        "title_zh": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Goldman Sachs asked the SEC to withdraw its Bitcoin Premium Income ETF after seven delays, after buying income ETF issuer NEOS Investments.",
+        "highlights": [],
+        "discard_reason": "属于机构撤回常规 ETF 产品的商业动态，缺乏对区块链生态的重大监管或技术影响。"
+      },
+      {
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-11T17:00:11.000Z",
+        "title_en": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
+        "title_zh": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "JPMorgan warned last month that miners were likely selling bitcoin reserves to sustain operations and fund pivots to AI infrastructure.",
+        "highlights": [],
+        "discard_reason": "属于比特币矿工收益与 Hashprice 行情分析，缺乏实质技术升级或安全情报。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-13T00:07:04.640Z"
+  }
+}
