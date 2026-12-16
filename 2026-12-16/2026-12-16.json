@@ -1,0 +1,717 @@
+{
+  "date": "2026-12-16",
+  "model": "openai-gemini-3.6-flash",
+  "generated_at": "2026-12-16T01:17:47.239Z",
+  "arxiv": {
+    "date": "2026-12-16",
+    "query_date": "2026-12-15",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "total_fetched": 10,
+    "kept_count": 7,
+    "filtered_count": 3,
+    "papers": [
+      {
+        "url": "https://arxiv.org/abs/2410.01107",
+        "arxiv_id": "2410.01107",
+        "pdf_url": "https://arxiv.org/pdf/2410.01107",
+        "title_en": "Count of Monte Crypto: Accounting-based Defenses for Cross-Chain Token Bridges",
+        "title_zh": "Monte Crypto 计数：基于账本会计的跨链代币桥防御机制",
+        "authors": [
+          "Enze Liu",
+          "Elisa Luo",
+          "Jian Chen Yan",
+          "Katherine Izhikevich",
+          "Stewart Grant",
+          "Deian Stefan",
+          "Geoffrey M Voelker",
+          "Stefan Savage"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-12-12T00:00:00.000Z",
+        "version": "v4",
+        "is_update": true,
+        "created_date": "2024-10-01",
+        "updated_date": "2026-12-12",
+        "comment": "Accepted to AsiaCCS 27. Please cite the conference version",
+        "keep": true,
+        "topic": "跨链桥安全防御",
+        "summary": "针对 2021 至 2023 年间跨链桥漏洞导致超 26 亿美元资产被盗问题，研究揭示其根源在于缺乏端到端的跨链价值会计机制。通过对主要跨链桥超 2000 万笔交易的实证分析，提出一种基于跨链资金流入与流出平衡的简单不变性条件。该不变性在兼容合法交易的同时，精准识别出所有已知攻击。该方法不仅适用于事后审计，还可内嵌至现有跨链桥中提供实时内生防护。",
+        "highlights": [
+          "实证分析超 2000 万笔跨链交易，揭示价值会计缺失的根本缺陷",
+          "提出资金进出平衡不变性条件，精准识别所有已知及潜在攻击",
+          "防御方案可内嵌至现有跨链桥设计，实现实时内生漏洞防护"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.41377",
+        "arxiv_id": "2611.41377",
+        "pdf_url": "https://arxiv.org/pdf/2611.41377",
+        "title_en": "When the Peg Breaks: Measuring and Containing Stablecoin Depeg Contagion in DeFi Systems",
+        "title_zh": "当锚定断裂：DeFi系统中稳定币脱锚传染的度量与防范",
+        "authors": [
+          "Weilin Li",
+          "Jiahua Xu"
+        ],
+        "categories": [
+          "cs.CR",
+          "q-fin.RM"
+        ],
+        "published_at": "2026-12-12T00:00:00.000Z",
+        "version": "v2",
+        "is_update": true,
+        "created_date": "2026-11-30",
+        "updated_date": "2026-12-12",
+        "keep": true,
+        "topic": "DeFi脱锚传染与风险控制",
+        "summary": "评估稳定币及锚定资产脱锚在组合化 DeFi 系统中的传染效应。通过建模资产集成图并分析跨 46 条链、历时 3 年的链上数据，发现 15 起借贷偏离事件造成 7.519 亿美元真实损失，其中 70% 由非持有者承担；共享资金池与储备关联冻结了 771 亿美金·天的存款。为此设计了暴露上限、双预言机熔断器与自动暂停三项协议级控制措施，重放实验阻止了 75.1%–96.1% 的资金排空。",
+        "highlights": [
+          "揭示 70% 的脱锚损失由非持有者承担，冻结 771 亿美金·天存款",
+          "53.5% 损失源于固定预言机水下贷款，43.3% 源于质押无背书资产",
+          "提出三种协议级防范控制，实盘重放阻止高达 96.1% 的资金流失"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.22128",
+        "arxiv_id": "2612.22128",
+        "pdf_url": "https://arxiv.org/pdf/2612.22128",
+        "title_en": "Measuring Stablecoin Activity Under Hybrid Accounts: Classification, Counting Granularity, and Out-of-Time Stability on Ethereum",
+        "title_zh": "混合账户下的稳定币活动度量：分类、统计粒度与以太坊时效稳定性",
+        "authors": [
+          "Zhang Sheng",
+          "Benrui Chen",
+          "Shengrong Zhu",
+          "Yiran Huang",
+          "Shengchen Duan",
+          "Shen Wang"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-12-14T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-14",
+        "updated_date": "2026-12-14",
+        "keep": true,
+        "topic": "链上数据度量与账户抽象",
+        "summary": "针对以太坊 Pectra 升级（EIP-7702）引入委托代码后导致传统代码存在性分类失效问题，系统评估账户分类与统计粒度对稳定币转账指标的影响。基于 598 个分层主网区块及 8 周样本外校验，发现调整委托钱包归属使 USDT 合约侧日志比例从 55.94% 改变至 36.34%，且常用过滤手段无法消除偏差。研究揭示了混合账户模糊性对下游指标的影响，并提出了四维审计框架。",
+        "highlights": [
+          "首次系统评估 EIP-7702 委托账户对链上稳定币度量的影响",
+          "证明常用过滤防护在时效和下游应用中均无法消除归属偏差",
+          "提出四维审计框架以准确划分混合账户模糊性对指标的具体影响"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.21640",
+        "arxiv_id": "2612.21640",
+        "pdf_url": "https://arxiv.org/pdf/2612.21640",
+        "title_en": "VIC-HTN: Verifiable Intent Compilation with LLMs as Untrusted Parsers",
+        "title_zh": "VIC-HTN：利用大语言模型作为不可信解析器的可验证意图编译",
+        "authors": [
+          "Hong Kang",
+          "Eric Wang",
+          "Oguzhan Baser",
+          "Nico Vergauwen",
+          "Sam Kazemian",
+          "Elahe Sadeghi",
+          "Weixu Zhang",
+          "Yankai Chen",
+          "Xiuying Chen",
+          "Xue Liu"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "published_at": "2026-12-14T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-14",
+        "updated_date": "2026-12-14",
+        "comment": "Accepted to AAAI 2027 (extended version with appendices)",
+        "keep": true,
+        "topic": "DeFi意图编译与安全",
+        "summary": "针对大语言模型 Agent 在 DeFi 交易中因幻觉引发不可逆损失的痛点，提出神经符号编译器 VIC-HTN。该机制将 LLM 限制为仅输出类型化意图的不可信解析器，由确定性包络完成缺失字段补全、分层任务规划及状态锚定，并进行严格约束检查。在包含 4,300 个真实重放校验场景的 RIVET 基准测试中，VIC-HTN 将交易参数正确率比纯 LLM 基线提升 9.6-35.1 个百分点，且不可行请求拦截率达 100%。",
+        "highlights": [
+          "提出神经符号编译器，将 LLM 严格限制为不可信意图解析器",
+          "构建包含 4,300 个真实重放校验场景的 DeFi 评估基准 RIVET",
+          "相比纯 LLM 基线参数正确率提升最高 35.1%，不可行请求拦截率 100%"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2606.29826",
+        "arxiv_id": "2606.29826",
+        "pdf_url": "https://arxiv.org/pdf/2606.29826",
+        "title_en": "Rethinking Collaborative Trust for Verifiably Decentralized Blockchain Systems",
+        "title_zh": "重新思考协同信任：可验证去中心化区块链系统的构建框架",
+        "authors": [
+          "Yunqi Zhang",
+          "Shaileshh Bojja Venkatakrishnan"
+        ],
+        "categories": [
+          "cs.CR",
+          "cs.CE",
+          "cs.DC",
+          "cs.GT",
+          "cs.SI"
+        ],
+        "published_at": "2026-12-13T00:00:00.000Z",
+        "version": "v2",
+        "is_update": true,
+        "created_date": "2026-06-29",
+        "updated_date": "2026-12-13",
+        "keep": true,
+        "topic": "去中心化度量与协同激励",
+        "summary": "针对区块链各层普遍存在的中心化倾向及缺乏去中心化定量界定的难题，提出基于用户间协同互动丰富度与多样性的去中心化系统构建框架。该框架利用防女巫攻击的非对称 Shapley 值进行协同组内的奖励归因，并结合扩展图理论测量与强制去中心化，激励用户进行跨联盟协作。该方法可通用于区块链各层级与 DAO 治理，并自然拓展至解决区块链可扩展性问题。",
+        "highlights": [
+          "提出以协同互动多样性定义与度量去中心化的通用理论框架",
+          "采用非对称 Shapley 值与扩展图理论设计防女巫协同奖励机制",
+          "机制可通用推广至区块链各层级，并能有效提升系统可扩展性"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.21078",
+        "arxiv_id": "2612.21078",
+        "pdf_url": "https://arxiv.org/pdf/2612.21078",
+        "title_en": "Beyond Cash: Financial Primitives from Signature-Capable Quantum Money",
+        "title_zh": "超越现金：基于具备签名能力量子货币的金融原语",
+        "authors": [
+          "Fabrizio Genovese"
+        ],
+        "categories": [
+          "cs.CR",
+          "quant-ph"
+        ],
+        "published_at": "2026-12-13T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-13",
+        "updated_date": "2026-12-13",
+        "comment": "17 pages (25 with appendix and references), 1 table, 1 figure",
+        "keep": true,
+        "topic": "量子货币与智能合约",
+        "summary": "针对传统量子货币不可分割、无法在确定性账本结算及缺乏不可置疑性等缺陷，提出“适度钞票方案”，将可拆分性、链上结算与额度管理归结为量子钞票签署单一消息的能力。基于 Merkle 累加树构建了比例拆分与绝对拆分两种图结构，并设计了单代币峰值量子内存的延迟铸造、智能合约检查点保存及隐藏来源的转账机制，为量子金融原语提供了统一安全框架。",
+        "highlights": [
+          "提出具备单次签名能力的量子钞票概念，解决传统量子货币缺陷",
+          "利用 Merkle 树实现量子货币的比例拆分与绝对拆分原语",
+          "设计智能合约检查点与延迟铸造机制，降低量子内存硬件需求"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.22346",
+        "arxiv_id": "2612.22346",
+        "pdf_url": "https://arxiv.org/pdf/2612.22346",
+        "title_en": "Formal Modeling and Verification of BEEFY, a Protocol for Supporting Light Clients",
+        "title_zh": "Polkadot 轻客户端证明协议 BEEFY 的形式化建模与验证",
+        "authors": [
+          "Daniel O. Dirdal",
+          "Leander Jehl",
+          "Bhargav Nagaraja Bhatt",
+          "Hein Meling",
+          "Nejm Saadallah"
+        ],
+        "categories": [
+          "cs.LO",
+          "cs.DC"
+        ],
+        "published_at": "2026-12-14T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-14",
+        "updated_date": "2026-12-14",
+        "keep": true,
+        "topic": "轻客户端协议形式化验证",
+        "summary": "针对 Polkadot 链上用于支持轻客户端与跨链桥的证明协议 BEEFY，本文使用 TLA+ 对其进行了形式化建模与验证。研究揭示了 Polkadot 初始规范中的死锁缺陷并完成修正。利用 TLC 和 Apalache 工具以及 TLA+ 证明系统，定理证明了协议的安全性与活性，确保验证者变更证明按序生成；同时构建同步模型，分析了故障节点导致轻客户端状态滞后的边界。",
+        "highlights": [
+          "揭示 Polkadot BEEFY 原规范死锁缺陷并予以修正",
+          "基于 TLA+ 完成了协议安全性和活性的机器检查证明",
+          "建立了同步模型量化分析故障节点造成的轻客户端状态滞后"
+        ]
+      }
+    ],
+    "filtered_papers": [
+      {
+        "url": "https://arxiv.org/abs/2612.19561",
+        "arxiv_id": "2612.19561",
+        "pdf_url": "https://arxiv.org/pdf/2612.19561",
+        "title_en": "Share the Indicators, Not the Victim: Revocably Anonymous CTI Sharing with DACTIE",
+        "title_zh": "Share the Indicators, Not the Victim: Revocably Anonymous CTI Sharing with DACTIE",
+        "authors": [
+          "Veronique Momeu",
+          "Fabian Pr\\\"obstle",
+          "Alexander Giehl"
+        ],
+        "categories": [
+          "cs.CR",
+          "cs.DC",
+          "cs.NI"
+        ],
+        "published_at": "2026-12-12T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-12",
+        "updated_date": "2026-12-12",
+        "comment": "8 pages, 2 figures, 4 tables. Accepted at the Workshop on AI for Cyber Threat Intelligence (WAITI), co-located with ACSAC 2026. Code: https://github.com/VeroSec/DACTIE",
+        "keep": false,
+        "topic": "其他",
+        "summary": "A breached organization holds indicators that could be helpful to others, but sharing them reveals that it became a victim. Sender anonymity is a solution, yet it also lets members share malicious cyber threat intelligence (CTI) without consequence. We present",
+        "highlights": [],
+        "discard_reason": "该论文关注去中心化威胁情报共享，非区块链与智能合约核心技术研究。"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.20305",
+        "arxiv_id": "2612.20305",
+        "pdf_url": "https://arxiv.org/pdf/2612.20305",
+        "title_en": "A Lightweight Blockchain-Assisted Trust-Aware Federated Learning Framework for IoT Intrusion Detection",
+        "title_zh": "A Lightweight Blockchain-Assisted Trust-Aware Federated Learning Framework for IoT Intrusion Detection",
+        "authors": [
+          "Chen Yuyin",
+          "Mohammad Riyaz Belgaum",
+          "Saad Ahmed Sazan",
+          "Mahdi H. Miraz"
+        ],
+        "categories": [
+          "cs.CR",
+          "cs.ET",
+          "cs.NI"
+        ],
+        "published_at": "2026-12-12T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-12",
+        "updated_date": "2026-12-12",
+        "journal_ref": "Artificial Intelligence and Applications, 2026",
+        "keep": false,
+        "topic": "其他",
+        "summary": "Federated intrusion detection for Internet of Things (IoT) environments must address heterogeneous client data, malicious updates, auditability and operational overhead while retaining local training data. However, these factors are often evaluated separately,",
+        "highlights": [],
+        "discard_reason": "该论文将区块链用于物联网联邦学习审计存储，对区块链核心无技术贡献。"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.22353",
+        "arxiv_id": "2612.22353",
+        "pdf_url": "https://arxiv.org/pdf/2612.22353",
+        "title_en": "Decentralized Coordination and Physics-Based Accountability of Grid-Forming Inverters through AI Agent Representations",
+        "title_zh": "Decentralized Coordination and Physics-Based Accountability of Grid-Forming Inverters through AI Agent Representations",
+        "authors": [
+          "Dan Mitrea (1)",
+          "Tudor Cioara (1)",
+          "Liana Toderean (1) ((1) Technical University of Cluj-Napoca, Cluj-Napoca, Romania)"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.MA",
+          "cs.SY",
+          "eess.SY"
+        ],
+        "published_at": "2026-12-14T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-14",
+        "updated_date": "2026-12-14",
+        "comment": "34 pages, 7 figures, 18 tables. Submitted to International Journal of Electrical Power & Energy Systems",
+        "keep": false,
+        "topic": "其他",
+        "summary": "The coordination of distributed grid-forming inverters is challenging because independently owned resources must achieve system-level stability and power-sharing objectives using decentralized and potentially malicious information about local capabilities and ",
+        "highlights": [],
+        "discard_reason": "属于电力与逆变器协调的跨界应用，缺乏对区块链核心技术的实质贡献。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-16T01:15:48.903Z"
+  },
+  "venues": {
+    "date": "2026-12-16",
+    "query_date": "2026-12-15",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "venue_count": 68,
+    "total_fetched": 1,
+    "kept_count": 1,
+    "filtered_count": 0,
+    "papers": [
+      {
+        "url": "https://doi.org/10.1109/tifs.2026.3763632",
+        "doi": "https://doi.org/10.1109/tifs.2026.3763632",
+        "title_en": "Blockchain-Based Accountable Decryption with Robust and Privacy-Preserving Evidence",
+        "authors": [
+          "Rujia Li (Tsinghua University)",
+          "Zhaoyang Xie (Tsinghua University)",
+          "Handong Cui (China Mobile (China))",
+          "Si Liu (Zhengzhou Normal University)",
+          "Kaiwen Guo (China Mobile (China))",
+          "Ru Su (China Mobile (China))",
+          "Yunxia Liu (Zhengzhou Normal University)",
+          "Sisi Duan (Tsinghua University)"
+        ],
+        "venue_abbr": "TIFS",
+        "venue_name": "IEEE Transactions on Information Forensics and Security",
+        "venue_tier": "CCF-A",
+        "pub_date": "2026-01-01",
+        "created_date": "2026-12-15",
+        "title_zh": "基于区块链的健壮且隐私保护可追责解密方案",
+        "keep": true,
+        "topic": "区块链可追责解密",
+        "summary": "针对数据共享中解密行为难以审计、解密证据易被抵赖及用户隐私泄露等痛点，结合区块链与密码学技术提出一种健壮且隐私保护的可追责解密方案。该方案利用区块链的不可篡改性记录分布式解密凭证，引入隐私保护证据生成机制，确保在不泄露明文与用户敏感信息的前提下对非法解密与泄密行为实施精准追责。",
+        "highlights": [
+          "结合区块链与密码学构建隐私保护的解密追责机制",
+          "生成不可篡改且抗抵赖的健壮解密证据",
+          "确保追责全过程无需泄露明文与用户敏感隐私"
+        ]
+      }
+    ],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-16T01:15:59.774Z"
+  },
+  "news": {
+    "date": "2026-12-16",
+    "query_date": "2026-12-15",
+    "source_count": 21,
+    "total_fetched": 21,
+    "kept_count": 18,
+    "filtered_count": 3,
+    "items": [
+      {
+        "url": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-15T13:59:32.000Z",
+        "title_en": "Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem",
+        "title_zh": "Ledger披露Bitcoin Taproot随机性漏洞复盘，涉及多款钱包私钥风险",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "漏洞复盘",
+        "summary": "Ledger发布事后复盘报告，披露了一个影响部分Bitcoin Taproot用户及多款加密钱包应用的随机性漏洞。攻击者可利用该漏洞分析交易签名并恢复用户的私钥，直接威胁链上资产安全。",
+        "highlights": [
+          "随机性漏洞可能导致攻击者恢复用户私钥",
+          "影响部分Bitcoin Taproot用户及多款第三方钱包"
+        ]
+      },
+      {
+        "url": "https://slowmist.medium.com/critical-private-key-recovery-vulnerability-hits-ledger-hardware-wallets-white-hat-rescue-becomes-5a27950d471c?source=rss-4ceeedda40e8------2",
+        "source_name": "SlowMist 慢雾",
+        "source_group": "安全机构",
+        "published_at": "2026-12-15T03:51:44.000Z",
+        "title_en": "Critical Private Key Recovery Vulnerability Hits Ledger Hardware Wallets; White-Hat Rescue Becomes…",
+        "title_zh": "Ledger硬件钱包爆发私钥恢复高危漏洞，引发白帽资金救援行动",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "漏洞预警",
+        "summary": "慢雾发布安全预警，Ledger 硬件钱包被曝出可导致私钥恢复的严重高危漏洞。该漏洞可能威胁用户链上资产安全，目前安全研究人员与白帽团队正展开紧急救援，协助转移受影响用户的风险资金。",
+        "highlights": [
+          "Ledger 硬件钱包暴露私钥恢复高危漏洞",
+          "白帽团队正协助转移受影响资产"
+        ]
+      },
+      {
+        "url": "https://collective.flashbots.net/t/laymark-storage-layouts-from-bytecode-for-simulating-against-unverified-contracts/6178",
+        "source_name": "Flashbots Collective",
+        "source_group": "协议研究",
+        "published_at": "2026-12-15T15:07:55.000Z",
+        "title_en": "Laymark: storage layouts from bytecode, for simulating against unverified contracts",
+        "title_zh": "Flashbots 推出 Laymark：可从字节码推导未验证合约存储布局",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "合约安全工具",
+        "summary": "Flashbots 论坛发布 Laymark 工具，能直接从运行时字节码中恢复未验证智能合约的存储布局，包括槽位、偏移量及读写选择器。该工具处理单个合约中位数仅需 17 毫秒，支持在无源码情况下高效模拟交易束并重写 Token 余额或授权。",
+        "highlights": [
+          "支持从字节码逆向恢复合约槽位",
+          "平均耗时 17 毫秒且支持命令行与 Rust 库"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/who-authorized-the-key-that-signed-this-transaction/26439",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-15T15:03:55.000Z",
+        "title_en": "Who authorized the key that signed this transaction?",
+        "title_zh": "ethresear.ch 探讨后量子签名与密钥授权链路追溯难题",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "密码学与权限",
+        "summary": "ethresear.ch 研讨多签金库在过渡至后量子签名时面临的密钥授权验证问题。当金库废除对旧算法（如 ECDSA）的信任后，如何审计由已注销算法所授权的新密钥权限成为挑战，研究强调了交易签名验证需独立于认证机制本身。",
+        "highlights": [
+          "探讨传统签名向后量子签名过渡的风险",
+          "强调多签金库权限历史追溯的重要性"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/infrastructure/zksync-reports-sub-second-median-for-ethereum-proofs",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-15T15:46:10.000Z",
+        "title_en": "ZKsync Reports Sub-Second Median for Ethereum Proofs",
+        "title_zh": "ZKsync 报告以太坊证明生成中位数耗时降至 0.75 秒",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "ZK 扩容",
+        "summary": "ZKsync 宣布其最新技术 Earthbender 在单台服务器 GPU 上运行 7,200 个以太坊主网历史区块时，零知识证明生成的中位数耗时仅为 0.75 秒。该测试专注于证明生成阶段，显著提升了以太坊 Rollup 的扩容验证效率。",
+        "highlights": [
+          "单服务器 GPU 实现亚秒级证明生成",
+          "基于 7,200 个主网历史区块测试"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-15T13:35:02.000Z",
+        "title_en": "RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum",
+        "title_zh": "RedStone与Securitize在以太坊测试抗量子签名，涵盖贝莱德BUIDL数据",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "抗量子签名",
+        "summary": "预言机项目RedStone与代币化平台Securitize正在以太坊上测试抗量子签名技术，旨在为贝莱德旗下的BUIDL等代币化基金数据提供抗量子计算攻击的链上安全保障，提升预言机传输安全性。",
+        "highlights": [
+          "为贝莱德BUIDL等RWA代币化数据引入抗量子签名",
+          "保障预言机数据传输在量子计算时代的链上安全"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/blockchains/input-output-targets-first-half-of-2027-for-cardano-mini-pq",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-15T14:46:28.000Z",
+        "title_en": "Input Output Targets First Half of 2027 for Cardano ‘Mini-PQ’",
+        "title_zh": "Input Output计划于2027上半年在Cardano激活Mini-PQ抗量子方案",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "路线图更新",
+        "summary": "Cardano开发公司Input Output更新路线图，计划于2027年上半年推出紧急应对方案并激活「Mini-PQ」微型抗量子密码技术，以抵御潜在的量子计算威胁，但目前尚未确定主网全面升级的具体日期。",
+        "highlights": [
+          "计划2027上半年激活Mini-PQ抗量子防御方案",
+          "主网全面升级的确切日期目前尚未设定"
+        ]
+      },
+      {
+        "url": "https://collective.flashbots.net/t/flashbox-and-the-december-2026-cryptography-announcements/6173",
+        "source_name": "Flashbots Collective",
+        "source_group": "协议研究",
+        "published_at": "2026-12-15T10:35:25.000Z",
+        "title_en": "Flashbox and the December 2026 cryptography announcements",
+        "title_zh": "Flashbots评估椭圆曲线P-256安全性对Flashbox与机密计算的影响",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "密码学与TEE",
+        "summary": "Flashbots 评估 2026 年 12 月密码学新动态。尽管 Mozilla 与谷歌已将 P-256 曲线列为不安全，目前尚未出现针对 Flashbox 私钥的有效攻击。Flashbots 正在评估 Google Cloud C3 架构下的硬件可信度与抗量子升级路线。",
+        "highlights": [
+          "主流浏览器弃用 P-256 椭圆曲线",
+          "Flashbots 评估 Flashbox 架构抗量子升级路线"
+        ]
+      },
+      {
+        "url": "https://collective.flashbots.net/t/intel-tdx-and-the-december-2026-cryptography-announcements-what-we-know/6172",
+        "source_name": "Flashbots Collective",
+        "source_group": "协议研究",
+        "published_at": "2026-12-15T10:16:48.000Z",
+        "title_en": "Intel TDX and the December 2026 cryptography announcements: what we know",
+        "title_zh": "Intel TDX可信执行环境因椭圆曲线漏洞暴露证明机制风险",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "密码学与TEE",
+        "summary": "Flashbots 研究指出，Intel TDX 内存加密本身虽不依赖椭圆曲线，但其虚拟机远程证明机制使用了椭圆曲线算法。若椭圆曲线存在密码缺陷，将影响用户对 TDX 的校验信任，英特尔目前正开发下一代平台的抗量子证明技术。",
+        "highlights": [
+          "Intel TDX 证明机制依赖椭圆曲线加密",
+          "英特尔正针对下一代平台开发抗量子证明"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/erc-relayable-vouches-for-restricted-ecrecover/30788",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-15T02:26:45.000Z",
+        "title_en": "ERC: Relayable Vouches for Restricted ecRecover",
+        "title_zh": "新ERC提案提出可中继担保机制，解决抗量子账户迁移后的无Gas交易兼容问题",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP提案",
+        "summary": "在 EIP-8151 限制 ecRecover 的背景下，已迁移至抗量子签名的账户在无 Gas 许可（Permit）与 ERC-3009 中继转账时会导致交易回滚。新 ERC 规范了中继者可调用的 vouch 统一入口，允许中继交易在暂态存储中注入担保凭证，恢复中继支付体验。",
+        "highlights": [
+          "解决 EIP-8151 限制下无 Gas Permit 等中继失败问题",
+          "规范统一 vouch 接口实现暂态存储担保"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/relayed-token-signatures-after-migration-to-post-quantum-accounts-results-from-hegota-devnet-0/30787",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-15T02:16:38.000Z",
+        "title_en": "Relayed token signatures after migration to post-quantum accounts: results from hegota-devnet-0",
+        "title_zh": "hegota-devnet-0测试显示：抗量子账户迁移将打破代币签名中继流程",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "抗量子研究",
+        "summary": "研究人员在 hegota-devnet-0 测试网模拟了 EIP-7851（禁用 ECDSA）与 EIP-8151（限制 ecRecover）环境下的代币中继交易。测试结果显示，在未引入担保机制前，所有依赖 ecrecover 的 ERC-2612、ERC-3009 及 Permit2 中继路径均会发生失败回滚。",
+        "highlights": [
+          "测试网证实 EIP-7851/8151 会导致 Permit2 等中继交易回滚",
+          "推动代币签名机制向抗量子架构平滑过渡"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/transparent-hash-based-stark-aggregation-for-post-quantum-erc-4337-smart-accounts-on-todays-evm-zero-dependency-rust-prover-solidity-verifier/26431",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-14T22:39:57.000Z",
+        "title_en": "Transparent hash-based STARK aggregation for post-quantum ERC-4337 smart accounts on today's EVM (zero-dependency Rust prover + Solidity verifier)",
+        "title_zh": "基于哈希的透明 STARK 聚合实现现役 EVM 后量子智能账户",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "后量子安全",
+        "summary": "研究人员在 ethresear.ch 提出一种无需外部基础设施依赖的透明哈希 STARK 证明器与 Solidity 验证器。该方案仅基于 ERC-4337 聚合器与 ERC-7579 模块，即可在现行 EVM 环境中实现无需密码学配对假设的后量子交易聚合。",
+        "highlights": [
+          "实现无需链下基础设施更改的后量子交易聚合验证"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/binary-field-recursion-with-proven-bits-only-and-a-two-hash-transcript/26429",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-14T21:52:13.000Z",
+        "title_en": "Binary field recursion with proven bits only and a two hash transcript",
+        "title_zh": "基于二进制域的递归证明技术：实现 129 个哈希证明的高效折叠",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "零知识证明",
+        "summary": "最新研究展示了二进制域上的递归证明器进展。在普通桌面 CPU 上耗时 58 分钟将 129 个哈希工作证明成功折叠为 1 个，生成的顶级证明大小为 2.09 MB，链上验证耗时仅为 0.85 秒，方案采用了 SHA-256 与 Keccak 双哈希转录结构。",
+        "highlights": [
+          "将 129 个证明折叠为 2.09 MB，验证仅需 0.85 秒"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/converge/regulation/sec-staff-give-wisdomtree-s-tokenized-etf-no-action-relief",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-15T15:56:33.000Z",
+        "title_en": "SEC Staff Give WisdomTree’s Tokenized ETF No-Action Relief",
+        "title_zh": "美国 SEC 监管人员向 WisdomTree 代币化 ETF 发出无异议函",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管动态",
+        "summary": "美国 SEC 监管人员向 WisdomTree 拟议的代币化 ETF 发出无异议函（No-Action Relief）。该基金计划给予经纪账户和钱包持有者同等的投票权与股息分配权，并允许股份在经批准的钱包间进行盘后转移。",
+        "highlights": [
+          "代币化 ETF 获 SEC 监管人员无异议支持",
+          "允许批准钱包之间在盘后转移股份"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-15T15:10:47.000Z",
+        "title_en": "Bank of England keeps £40 billion cap in final UK stablecoin framework",
+        "title_zh": "英国央行在最终监管框架中保留 400 亿英镑稳定币发行上限",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "稳定币监管",
+        "summary": "英国央行在最终确定的稳定币监管框架中保留了 400 亿英镑的发行上限，同时规定了严格的储备金管理要求与法币兑付义务，旨在建立合规可控的英国稳定币生态。",
+        "highlights": [
+          "设定 400 亿英镑稳定币系统性发行上限",
+          "提出严格的储备金与赎回合规要求"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-15T13:31:02.000Z",
+        "title_en": "Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains",
+        "title_zh": "Chainlink通过DataLink将纽交所实时行情引入70多条区块链",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "基础设施",
+        "summary": "Chainlink推出DataLink服务，将纽约证券交易所（NYSE）的实时股票与ETF报价及交易数据接入70多条区块链，旨在为RWA代币化股票、ETF定价以及链上借贷协议的抵押品估值提供支撑。",
+        "highlights": [
+          "纽交所实时股票及ETF数据接入70+区块链",
+          "为RWA代币化资产与链上抵押品提供实时定价"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/defi/cap-details-fixed-rate-lending-revamp-for-january",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-15T14:20:06.000Z",
+        "title_en": "Cap Details Fixed-Rate Lending Revamp for January",
+        "title_zh": "固定利率借贷协议Cap公布1月升级计划，调整cUSD铸造与提现机制",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "协议升级",
+        "summary": "固定利率借贷协议Cap公布将于明年1月实施的重构升级计划。升级后，当协议流动性不足时将开启提现排队机制，并限定USDC为铸造和赎回稳定币cUSD的唯一资产，以提升系统流动性管理的安全性。",
+        "highlights": [
+          "流动性匮乏时将自动开启提现排队机制",
+          "设定USDC为铸造和赎回cUSD的唯一底层资产"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/business/2026-12-15-swissquote-taurus-post-quantum-usdc-transaction-circle-arc-455362",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-15T13:00:00.000Z",
+        "title_en": "Swiss bank Swissquote signs USDC transfer with NIST post-quantum algorithm",
+        "title_zh": "瑞讯银行与Taurus在Circle Arc链上完成首笔NIST抗量子USDC转账",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "基础设施",
+        "summary": "瑞士瑞讯银行（Swissquote）与数字资产平台 Taurus 宣布，在 Circle Arc 区块链上利用 NIST SLH-DSA 抗量子签名算法与 ERC-4337 智能账户，成功签署并完成了首笔实机 USDC 转账，标志着传统基础设施向抗量子密码学迈出关键一步。",
+        "highlights": [
+          "使用 NIST SLH-DSA 抗量子签名算法",
+          "结合 ERC-4337 智能账户在 Circle Arc 链完成"
+        ]
+      }
+    ],
+    "filtered_items": [
+      {
+        "url": "https://thedefiant.io/frontier/markets/nvidia-falls-below-120-nearly-50-off-october-closing-high",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-15T15:27:17.000Z",
+        "title_en": "Nvidia Falls Below $120, Nearly 50% Off October Closing High",
+        "title_zh": "Nvidia Falls Below $120, Nearly 50% Off October Closing High",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "The AI chipmaker hit its lowest price since May 2025, extending a selloff steeper than declines in a chip-stock fund and the Nasdaq-100.",
+        "highlights": [],
+        "discard_reason": "属于传统美股与芯片公司行情播报，缺乏加密行业与安全技术价值。"
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/eip-editing-office-hour-eip-erc-meeting-122-december-15-2026/30789",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-15T14:04:50.000Z",
+        "title_en": "EIP Editing Office Hour (EIP + ERC ) Meeting #122, December 15, 2026",
+        "title_zh": "以太坊EIP编辑工作例会第122期议程发布",
+        "keep": false,
+        "section": "安全与协议研究",
+        "topic": "例行会议",
+        "summary": "Agenda Editor - @SamWilsn EIP Editing Office Hours · EIPsInsight Link Note for Authors - Please Review (click for more details) 1. Author Questions (Live Q&A) (PRs where authors are joining with a specific question) Author question (require",
+        "highlights": [],
+        "discard_reason": "以太坊EIP编辑例行会议议程通知，缺乏实质性技术研究或安全分析内容"
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/all-core-devs-testing-acdt-108-december-21-2026/30779",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-14T20:44:01.000Z",
+        "title_en": "All Core Devs - Testing (ACDT) #108, December 21, 2026",
+        "title_zh": "All Core Devs - Testing (ACDT) #108, December 21, 2026",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Agenda TBD Meeting Time: Monday, December 21, 2026 at 14:00 UTC (90 minutes) GitHub Issue 1 post - 1 participant Read full topic",
+        "highlights": [],
+        "discard_reason": "该帖仅为以太坊核心开发者测试会议的占位预告，缺乏实质技术讨论内容。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-16T01:17:47.238Z"
+  }
+}
