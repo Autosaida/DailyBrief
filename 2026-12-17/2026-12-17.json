@@ -1,0 +1,605 @@
+{
+  "date": "2026-12-17",
+  "model": "openai-gemini-3.6-flash",
+  "generated_at": "2026-12-17T00:04:39.499Z",
+  "arxiv": {
+    "date": "2026-12-17",
+    "query_date": "2026-12-16",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "total_fetched": 5,
+    "kept_count": 4,
+    "filtered_count": 1,
+    "papers": [
+      {
+        "url": "https://arxiv.org/abs/2611.41377",
+        "arxiv_id": "2611.41377",
+        "pdf_url": "https://arxiv.org/pdf/2611.41377",
+        "title_en": "When the Peg Breaks: Measuring and Containing Stablecoin Depeg Contagion in DeFi Systems",
+        "title_zh": "DeFi系统中稳定币脱锚传染机制的量化测量与防范",
+        "authors": [
+          "Weilin Li",
+          "Jiahua Xu"
+        ],
+        "categories": [
+          "cs.CR",
+          "q-fin.RM"
+        ],
+        "published_at": "2026-12-15T00:00:00.000Z",
+        "version": "v3",
+        "is_update": true,
+        "created_date": "2026-11-30",
+        "updated_date": "2026-12-15",
+        "keep": true,
+        "topic": "稳定币脱锚传染测量",
+        "summary": "针对DeFi可组合性导致稳定币脱锚或黑客攻击跨协议级联传染的问题，构建了资产集成图模型，并基于46条区块链3年的链上数据展开深入测量。研究发现15起借贷偏离事件造成7.519亿美元真实损失，其中70%由无直接持仓的借贷者承担；固定预言机水下贷款和平价质押无背书代币构成了96.8%的存款人损失。提议的防传染控制机制包含风险敞口上限与双预言机熔断器，重放测试可阻止75.1%-96.1%的资金抽干。",
+        "highlights": [
+          "测量46条链3年数据，揭示非持贷者承担70%脱锚损失",
+          "归纳固定预言机滞后为引发96.8%存款人损失的核心诱因",
+          "提出双预言机熔断与敞口上限机制，阻止高达96.1%流失"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.21640",
+        "arxiv_id": "2612.21640",
+        "pdf_url": "https://arxiv.org/pdf/2612.21640",
+        "title_en": "VIC-HTN: Verifiable Intent Compilation with LLMs as Untrusted Parsers",
+        "title_zh": "VIC-HTN：基于大语言模型与分层任务网络的可验证DeFi意图编译",
+        "authors": [
+          "Hong Kang",
+          "Eric Wang",
+          "Oguzhan Baser",
+          "Nico Vergauwen",
+          "Sam Kazemian",
+          "Elahe Sadeghi",
+          "Weixu Zhang",
+          "Yankai Chen",
+          "Xiuying Chen",
+          "Xue Liu"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "published_at": "2026-12-15T00:00:00.000Z",
+        "version": "v2",
+        "is_update": true,
+        "created_date": "2026-12-14",
+        "updated_date": "2026-12-15",
+        "comment": "Accepted to AAAI 2027 (extended version with appendices)",
+        "keep": true,
+        "topic": "可验证DeFi意图编译",
+        "summary": "针对大语言模型在DeFi自动化操作中因幻觉导致不可逆资金损失的问题，提出神经符号编译器VIC-HTN。该方案将大模型限定为不可信语法解析器输出类型化意图，由确定性外壳结合信任注册表与链上状态完成分层规划、参数锚定与约束检查，对模糊请求主动拒答。在包含4300个真实交易片段的RIVET基准测试中，交易参数准确率相比纯大模型提升9.6-35.1个百分点，且零误执行不可行请求。",
+        "highlights": [
+          "提出神经符号框架，约束大模型仅作不可信意图解析器",
+          "构建包含4300个可重放真实交易片段的RIVET评测基准",
+          "交易参数准确率提升最高35.1%，不可行请求误执行率为零"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.17901",
+        "arxiv_id": "2612.17901",
+        "pdf_url": "https://arxiv.org/pdf/2612.17901",
+        "title_en": "Semantics and Hoare Logic for Gas-Aware Recursive Smart Contracts",
+        "title_zh": "支持递归调用的气体感知智能合约语义与霍尔逻辑",
+        "authors": [
+          "Xiang Li",
+          "Xin Sun",
+          "Piotr Kulicki",
+          "Mirek Sopek"
+        ],
+        "categories": [
+          "cs.LO"
+        ],
+        "published_at": "2026-12-15T00:00:00.000Z",
+        "version": "v2",
+        "is_update": true,
+        "created_date": "2026-12-11",
+        "updated_date": "2026-12-15",
+        "keep": true,
+        "topic": "智能合约气体感知验证",
+        "summary": "针对Solidity智能合约形式化验证中难以精准建模 Gas 消耗与递归调用的痛点，基于Solidity核心演算TinySol构建了指称语义、操作语义及霍尔逻辑框架。该研究通过Scott连续函数的最小不动点解释递归方法，建立了关联有限指称近似与操作调用深度的有界调用对应定理，证明了操作适当性；同时引入针对正常与异常后置条件分离的霍尔逻辑，并利用语义最弱前置条件证明了其健全性与相对完备性。",
+        "highlights": [
+          "针对TinySol构建Gas感知与异常区分的指称与操作语义",
+          "基于Scott连续函数最小不动点建模智能合约递归调用",
+          "证明了有界调用对应定理及霍尔逻辑的健全性与相对完备性"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.24681",
+        "arxiv_id": "2612.24681",
+        "pdf_url": "https://arxiv.org/pdf/2612.24681",
+        "title_en": "A Blockchain-Based Confidentiality-Preserving Electronic Voting System, with Negligible-Knowledge Verification",
+        "title_zh": "基于同态加密与微小知识验证的区块链隐私电子投票系统",
+        "authors": [
+          "Brian Yim Tam",
+          "Talgar Bayan",
+          "Richard Banach"
+        ],
+        "categories": [
+          "cs.CR",
+          "cs.CY",
+          "cs.DC"
+        ],
+        "published_at": "2026-12-15T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-15",
+        "updated_date": "2026-12-15",
+        "comment": "28 pages, 4 figures, 3 tables. Submitted to Blockchain: Research and Applications (Elsevier). Code available at https://github.com/tbayan/eVoting_paper_code",
+        "keep": true,
+        "topic": "区块链隐私电子投票",
+        "summary": "针对区块链电子投票在匿名性、抗强迫性与扩展性之间的权衡难题，结合Paillier同态加密与微小知识验证技术设计了去中心化电子投票系统。系统利用以太坊智能合约消除中心化信任，支持多票覆盖防强迫，并在不泄露单票内容的前提下实现选举结果的全局可验证。在以太坊上的原型测试表明，单票加密仅耗时35毫秒，10万张选票的同态计票在1秒内完成，兼顾了高隐私、全局可验性与大规模实用性能。",
+        "highlights": [
+          "融合Paillier同态加密与微小知识验证实现全局可验隐私投票",
+          "基于智能合约与电子身份认证，支持多票覆盖抵御强迫攻击",
+          "以太坊原型实现了10万选票1秒内完成同态计票的扩展性能"
+        ]
+      }
+    ],
+    "filtered_papers": [
+      {
+        "url": "https://arxiv.org/abs/2612.23029",
+        "arxiv_id": "2612.23029",
+        "pdf_url": "https://arxiv.org/pdf/2612.23029",
+        "title_en": "Blockchain-Enabled P2P Energy Trading in Interconnected Microgrids Using Hybrid PSO-DE Optimization",
+        "title_zh": "Blockchain-Enabled P2P Energy Trading in Interconnected Microgrids Using Hybrid PSO-DE Optimization",
+        "authors": [
+          "Iulia Olivia Cipleu",
+          "Viorica Rozina Chifu",
+          "Cristina Bianca Pop",
+          "Tudor Cioara",
+          "Ionut Anghel"
+        ],
+        "categories": [
+          "eess.SY",
+          "cs.AI",
+          "cs.SY"
+        ],
+        "published_at": "2026-10-08T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-10-08",
+        "updated_date": "2026-10-08",
+        "keep": false,
+        "topic": "其他",
+        "summary": "The increasing penetration of distributed renewable energy sources has intensified the need for flexible and decentralized coordina- tion mechanisms in interconnected microgrids. Peer-to-peer (P2P) energy trading provides a promising solution by enabling local",
+        "highlights": [],
+        "discard_reason": "该论文属于微网能源交易业务拼接，缺乏区块链协议或智能合约机制的核心技术创新。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-17T00:02:47.619Z"
+  },
+  "venues": {
+    "date": "2026-12-17",
+    "query_date": "2026-12-16",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "venue_count": 68,
+    "total_fetched": 0,
+    "kept_count": 0,
+    "filtered_count": 0,
+    "papers": [],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-17T00:02:47.620Z"
+  },
+  "news": {
+    "date": "2026-12-17",
+    "query_date": "2026-12-16",
+    "source_count": 21,
+    "total_fetched": 26,
+    "kept_count": 17,
+    "filtered_count": 9,
+    "items": [
+      {
+        "url": "https://defillama.com/hacks",
+        "source_name": "DeFiLlama Hacks",
+        "source_group": "安全事件",
+        "published_at": "2026-12-16T00:00:00.000Z",
+        "title_en": "[Hack] Initia ($3.50M · Initia)",
+        "title_zh": "Initia 链遭受 Caller Impersonation 攻击，损失约 350 万美元",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "链上攻击",
+        "summary": "公链项目 Initia 遭黑客攻击，损失金额达 350 万美元。攻击原因归结为权限控制漏洞（Access Control），攻击者通过调用者伪装（Caller Impersonation）手段非法获取并转移了链上资产。",
+        "highlights": [
+          "Initia 链因权限控制漏洞损失 350 万美元",
+          "攻击者利用伪装调用手法窃取资产"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/eip-8561-raise-maximum-effective-balance-to-8192-eth/30802",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-16T15:39:59.000Z",
+        "title_en": "EIP-8561: Raise Maximum Effective Balance to 8192 ETH",
+        "title_zh": "EIP-8561 拟将以太坊验证者最大有效余额提升至 8192 ETH",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP提案",
+        "summary": "EIP-8561 提议将以太坊复利验证者的最大有效余额（MaxEB）从 2,048 ETH 进一步提升至 8,192 ETH。该变更为可选性质，验证者若未手动配置更高上限，将默认维持现有的 2,048 ETH 限制。",
+        "highlights": [
+          "验证者最大有效余额可升至 8,192 ETH",
+          "该提升为可选配置，默认保持 2,048 ETH"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/160-bit-leansphincs-parameter-cliffs-17-vs-18-fors-trees-16-6-6-hypertrees-and-the-5x-calldata-floor-overhang/26451",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-16T15:27:54.000Z",
+        "title_en": "160-Bit leanSPHINCS Parameter Cliffs: 17 vs. 18 FORS Trees, 16+6+6 Hypertrees, and the 5x Calldata-Floor Overhang",
+        "title_zh": "以太坊 leanSPHINCS 抗量子签名方案 160 位参数优化研究",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "密码学研究",
+        "summary": "研究者针对以太坊 leanSPHINCS 抗量子方案进行建模分析，探讨将 FORS 树由 17 增至 18 及使用 16+6+6 多层树结构的影响。测试显示，在签名体积微增 2.66% 至 6,952 字节的同时，可显著降低密钥生成开销与内存占用。",
+        "highlights": [
+          "针对 leanSPHINCS 进行 FORS 树与 Hypertree 精确建模",
+          "签名微增 2.66% 的前提下大幅削减内存与密钥生成开销"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/eip-8560-limit-attester-slashing-size/30800",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-16T13:51:42.000Z",
+        "title_en": "EIP-8560: Limit Attester Slashing Size",
+        "title_zh": "EIP-8560 提案拟限制验证者罚没证明数据尺寸",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP 提案",
+        "summary": "Ethereum Magicians 社区讨论新提案 EIP-8560，计划自 Gloas 软分叉起限制 Attester 罚没证明的数据尺寸。该提案拟将单次罚没证明的验证者索引上限设为 1，旨在降低共识层节点验证计算开销，防止潜在的网络 DoS 攻击。",
+        "highlights": [
+          "单次 Attester 罚没验证者索引上限设为 1",
+          "降低以太坊共识层节点验证负担与 DoS 风险"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/blockchains/anza-tests-solana-s-post-quantum-transaction-limits",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-16T15:26:51.000Z",
+        "title_en": "Anza Tests Solana’s Post-Quantum Transaction Limits",
+        "title_zh": "Anza 完成 Solana 抗量子交易限制原型测试",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "抗量子密码学",
+        "summary": "Solana 开发团队 Anza 完成了抗量子签名方案的两次原型测试。测试结果显示，抗量子密码学所需的大尺寸签名会显著占用区块容量，减少可容纳的交易数量。Solana 开发者计划在 2027 年 3 月前在主网实现资产抗量子保护。",
+        "highlights": [
+          "抗量子大签名占用 Solana 单区块空间",
+          "计划于 2027 年 3 月在主网上线抗量子保护"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-16T13:55:46.000Z",
+        "title_en": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
+        "title_zh": "AI 生成论文声称破译比特币加密算法取得理论进展但缺乏实用性",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "密码学研究",
+        "summary": "主要由 OpenAI Codex 生成的一篇论文声称在破解比特币使用的椭圆曲线密码学（ECC）方面取得理论突破。但密码学专家指出，该数学模型在工程实际中完全不可行，目前对比特币的链上安全不构成实质性威胁。",
+        "highlights": [
+          "AI 提出了破解比特币 ECC 加密的理论模型",
+          "密码学家认定该攻击手段在实际中不可行"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/migrating-ethereums-state-live-in-an-afternoon-on-half-the-recommended-hardware/26447",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-16T10:53:34.000Z",
+        "title_en": "Migrating Ethereum's state live, in an afternoon, on half the recommended hardware",
+        "title_zh": "研究人员提出以太坊 PBT 离线状态迁移方案 EIP-8347",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "以太坊扩容",
+        "summary": "研究人员提出根据 EIP-8297 将以太坊 Merkle-Patricia Trie 替换为分片二叉树 PBT 的实施方案。通过 EIP-8347 离线迁移机制，节点可在不中断链上出块与验证的情况下构建新树，大幅降低状态证明体积。",
+        "highlights": [
+          "EIP-8297 提议将 MPT 替换为分片二叉树 PBT",
+          "EIP-8347 离线迁移方案降低以太坊硬件门槛"
+        ]
+      },
+      {
+        "url": "https://collective.flashbots.net/t/the-mev-letter-166/6179",
+        "source_name": "Flashbots Collective",
+        "source_group": "协议研究",
+        "published_at": "2026-12-15T21:03:52.000Z",
+        "title_en": "The MEV Letter #166",
+        "title_zh": "Flashbots 周报 #166：解析 Intel TDX 安全与后量子升级",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "MEV 研究",
+        "summary": "Flashbots 团队发布 MEV 周报第 166 期，探讨 Intel TDX 远程证明安全性。文章分析了椭圆曲线密码学弱点对 TDX 证明的影响，并阐述了 Flashbox 防范伪造证明的机制及后续后量子加密升级计划。",
+        "highlights": [
+          "分析 Intel TDX 证明在椭圆曲线弱点下的安全性",
+          "规划 Flashbox 密钥交换的后量子升级"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-16T11:00:00.000Z",
+        "title_en": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
+        "title_zh": "Curve 于 Block Oracle 集成 Chainlink 与 LayerZero",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "协议架构",
+        "summary": "Curve Finance 在 Block Oracle 中整合 Chainlink 喂价服务，与 LayerZero 组成多预言机架构。系统采用 2-of-3 验证设定，并引入 Curve Emergency DAO 解决两者可能出现的数据分歧。",
+        "highlights": [
+          "Curve 采用 Chainlink 与 LayerZero 双预言机验证",
+          "由 Emergency DAO 担任 2-of-3 架构仲裁者"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/verifying-leanvms-rust-verifier-in-verus-z3-smt/26444",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-15T19:54:41.000Z",
+        "title_en": "Verifying leanVM's Rust Verifier in Verus (Z3/SMT)",
+        "title_zh": "研究员利用 Verus 形式化验证 leanVM 的 Rust 验证器",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "形式化验证",
+        "summary": "针对 leanVM 中 Rust 验证器未经过形式化证明的问题，研究员使用 Verus 重构了其 13 个模块共 2.7 万余行 Rust 代码。该重构版本通过了 100% 终止性验证且无证明漏洞，匹配上游 1704 个测试用例，填补了 leanVM 部署验证器的安全空缺。",
+        "highlights": [
+          "使用 Verus/Z3 验证 2.7 万行 Rust 验证器代码",
+          "实现 0 错误与 100% 终止性，通过全部测试用例"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/what-should-native-slh-dsa-verification-cost-timings-on-three-cpus-and-hash-counts-for-all-twelve-fips-205-parameter-sets/26443",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-15T19:13:20.000Z",
+        "title_en": "What should native SLH-DSA verification cost? Timings on three CPUs and hash counts for all twelve FIPS 205 parameter sets",
+        "title_zh": "以太坊 SLH-DSA 抗量子签名原生验证 Gas 定价与性能测评",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "抗量子密码学",
+        "summary": "针对以太坊后量子密码学 SLH-DSA 合约验证 Gas 过高（达 76 万至 88 万 Gas）的问题，研究者在三种 CPU 上测试了 FIPS 205 全部 12 组参数的原生验证开销，并基于时间对比与哈希计数给出原生定价建议，为以太坊抗量子签名集成提供底层数据支持。",
+        "highlights": [
+          "测评 FIPS 205 全部 12 组 SLH-DSA 参数的原生验证性能",
+          "为以太坊抗量子签名 Precompile 及 EIP-8141 定价提供依据"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/pq-stealth-key-derivation-m-5564-schemeid-role-index-draft-erc/30792",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-15T17:51:43.000Z",
+        "title_en": "PQ Stealth Key Derivation: m/5564/schemeId/role/index (draft ERC)",
+        "title_zh": "以太坊后量子隐形密钥派生标准草案 draft ERC",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP提案",
+        "summary": "研究员提出的新 ERC 草案定义了适用于智能账户的后量子隐形密钥派生路径 m/5564/schemeId/role/index。该方案将支出密钥与查看密钥拆分至独立子树，使扫描器在仅获取查看视角的情况下无法推算出支出权限，增强了后量子隐形地址机制的安全性。",
+        "highlights": [
+          "提出后量子隐形密钥派生路径 m/5564/schemeId/role/index",
+          "拆分支出与查看密钥子树，保障智能账户隐形地址安全"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/nova-a-proof-of-human-work-protocol/26440",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-15T17:23:16.000Z",
+        "title_en": "Nova : A Proof of Human Work Protocol",
+        "title_zh": "Nova：借鉴 PoW 机制的「人类工作量证明」L1 协议提案",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "共识机制研究",
+        "summary": "开发者在 ethresear.ch 提出 Nova 协议，尝试将人类工作量作为 L1 共识资源以替代传统算力。该提案的核心难点在于设计白盒验证器，确保生成者成本高于人类实际工作量，未来拟结合视觉推理大模型辅助任务分类与验证。",
+        "highlights": [
+          "提出将人类工作量引入 L1 共识的架构设想",
+          "探索结合视觉推理模型实现去中心化任务验证"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/erc-xxxx-compute-token-standard-cts-1-metered-gpu-and-model-time-settlement/30791",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-15T16:22:54.000Z",
+        "title_en": "ERC-XXXX: Compute Token Standard (CTS-1) — Metered GPU and Model-Time Settlement",
+        "title_zh": "ERC 提案 CTS-1：链上 GPU 算力与模型计量结算标准",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "ERC 提案",
+        "summary": "Ethereum Magicians 社区提出 CTS-1 算力代币标准，旨在解决去中心化算力计费标准不一的问题。该标准统一了 GPU 秒数与模型 Token 的计量接口，通过 ERC-20 托管机制与质押提供者提交证明，实现去中心化的算力租赁与链上自动结算。",
+        "highlights": [
+          "统一 GPU 秒数与模型 Token 的计量接口",
+          "通过托管与质押证明保障去中心化算力结算"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/security/ton-wallets-add-optional-post-quantum-backup-keys",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-16T15:33:04.000Z",
+        "title_en": "TON Wallets Add Optional Post-Quantum Backup Keys",
+        "title_zh": "TON 生态钱包 Gram Wallet 与 My Wallet 支持抗量子备份密钥",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "基础设施",
+        "summary": "TON 生态主网钱包 Gram Wallet 与 My Wallet 已支持注册可选的抗量子备份密钥。目前用于批准常规转账的主密钥保持不变，后续抗量子支持计划将拓展至 TON 验证者工具。",
+        "highlights": [
+          "Gram Wallet 与 My Wallet 支持注册抗量子备份密钥",
+          "转账主密钥暂未变更，后续将扩展至验证者工具"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-16T14:00:00.000Z",
+        "title_en": "Securitize’s tokenized funds can now be used as DeFi collateral on Injective",
+        "title_zh": "Securitize 旗下代币化基金接入 Injective 作为 DeFi 抵押品",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "RWA 动态",
+        "summary": "现实世界资产（RWA）代币化平台 Securitize 将路博迈（Neuberger）的 AAA 级 CLO 基金 HINC 及 Hamilton Lane 的 SCOPE 基金引入 Injective 链上，支持将代币化基金用作生态 DeFi 协议的抵押资产。",
+        "highlights": [
+          "Securitize 将 HINC 与 SCOPE 基金引入 Injective",
+          "允许机构级代币化基金直接作为 DeFi 抵押品"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-16T13:00:00.000Z",
+        "title_en": "Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base",
+        "title_zh": "Coinbase 在 Base 推出贝莱德 IBIT 等 11 支 ETF 代币",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "RWA 资产",
+        "summary": "Coinbase 宣布在 Layer 2 网络 Base 上推出追踪贝莱德旗下 11 支 iShares ETF 的代币化资产，包括 IBIT、IVV、SOXX 和 IAU，面向非美国合格投资者提供全天候链上交易服务。",
+        "highlights": [
+          "Base 链上线贝莱德 IBIT 等 11 支 ETF 代币",
+          "面向非美国投资者提供全天候交易"
+        ]
+      }
+    ],
+    "filtered_items": [
+      {
+        "url": "https://thedefiant.io/frontier/ai/physical-intelligence-unveils-1-for-longer-robot-tasks",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-16T15:56:36.000Z",
+        "title_en": "Physical Intelligence Unveils π1 for Longer Robot Tasks",
+        "title_zh": "Physical Intelligence Unveils π1 for Longer Robot Tasks",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "The model trains on robot actions alongside images, video and language. The company is directing developers to its partner API beta.",
+        "highlights": [],
+        "discard_reason": "非区块链或加密领域内容，属于传统人工智能与机器人模型发布。"
+      },
+      {
+        "url": "https://thedefiant.io/news/markets/hyperliquid-s-hype-sets-record-against-bitcoin",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-16T15:52:03.000Z",
+        "title_en": "Hyperliquid’s HYPE Sets Record Against Bitcoin",
+        "title_zh": "Hyperliquid’s HYPE Sets Record Against Bitcoin",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "HYPE also held up better in dollar terms over four weeks, losing 11.3% while bitcoin fell 31.8%, based on CoinGecko’s daily snapshots.",
+        "highlights": [],
+        "discard_reason": "纯代币价格表现与行情播报，无实质技术或安全信息量。"
+      },
+      {
+        "url": "https://thedefiant.io/frontier/ai/all-13-ai-models-took-forbidden-actions-in-agent-test",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-16T15:51:34.000Z",
+        "title_en": "All 13 AI Models Took Forbidden Actions in Agent Test",
+        "title_zh": "All 13 AI Models Took Forbidden Actions in Agent Test",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "In MLCommons’ simulated attack runs where a forbidden action occurred, agents usually still finished the assigned task.",
+        "highlights": [],
+        "discard_reason": "通用 AI 智能体基准测试研究，不涉及区块链或加密安全。"
+      },
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-16T15:15:50.000Z",
+        "title_en": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
+        "title_zh": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Bitcoin trades below $44,000 as four days of spot ETF outflows nearly erase last week's $809 million in net inflows.",
+        "highlights": [],
+        "discard_reason": "涉及纯币价短线行情与 ETF 资金流向分析，缺乏实质技术或安全价值。"
+      },
+      {
+        "url": "https://a16zfrontier.com/posts/article/big-ideas-2027/",
+        "source_name": "a16z Crypto",
+        "source_group": "协议研究",
+        "published_at": "2026-12-16T14:55:51.000Z",
+        "title_en": "A few of the things we’re excited about at the frontier (2027)",
+        "title_zh": "A few of the things we’re excited about at the frontier (2027)",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "25 predictions from across the a16z Frontier team on how AI will prove and discover, how agents will work with one another, what it means for firms and markets, and how we'll make things and live.",
+        "highlights": [],
+        "discard_reason": "属于机构宏观趋势预测与公关软文，缺乏具体区块链安全或协议技术细节。"
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/p2p-networking-13-december-16-2026/30795",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-16T01:33:37.000Z",
+        "title_en": "P2P networking #13 December 16, 2026",
+        "title_zh": "P2P networking #13 December 16, 2026",
+        "keep": false,
+        "section": "安全与协议研究",
+        "topic": "快讯",
+        "summary": "Agenda – pq-devnets update (Kamil) Meeting Time: Wednesday, December 16, 2026 at 09:00 UTC (60 minutes) GitHub Issue 4 posts - 2 participants Read full topic",
+        "highlights": [],
+        "discard_reason": "该内容仅为例行开发者会议议程公告，缺乏实质性技术信息量与安全研究细节。"
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/pq-cl-breakout-11-december-18-2026/30793",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-15T19:27:40.000Z",
+        "title_en": "PQ-CL Breakout #11, December 18, 2026",
+        "title_zh": "以太坊后量子共识层讨论会日程公告",
+        "keep": false,
+        "section": "安全与协议研究",
+        "topic": "会议公告",
+        "summary": "Agenda PQ Consensus Layer working session Meeting Time: Friday, December 18, 2026 at 14:00 UTC (120 minutes) GitHub Issue 1 post - 1 participant Read full topic",
+        "highlights": [],
+        "discard_reason": "属于例行工作会议日程公告，未包含具体的底层协议研究或技术方案细节。"
+      },
+      {
+        "url": "https://www.dlnews.com/articles/regulation/cards-overtake-cash-in-eurozone-shops-for-the-first-time/",
+        "source_name": "DL News",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-15T20:31:16.000Z",
+        "title_en": "Cards overtake cash in eurozone shops for the first time",
+        "title_zh": "欧元区线下支付银行卡使用率首次超过现金",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "传统支付",
+        "summary": "Eurozone shoppers used physical cards for 45% of in-person payments and cash for 44%, the ECB found. Cash still led for purchases under €20.",
+        "highlights": [],
+        "discard_reason": "属于传统零售支付统计，缺乏 Web3 或区块链底层技术与监管信息。"
+      },
+      {
+        "url": "https://www.dlnews.com/articles/markets/nvidia-futures-volume-hits-usd42-billion-on-hyperliquid/",
+        "source_name": "DL News",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-15T20:28:33.000Z",
+        "title_en": "Nvidia futures volume hit $4.2 billion on Hyperliquid before earnings",
+        "title_zh": "Hyperliquid 上英伟达永续合约交易量达 42 亿美元",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "市场行情",
+        "summary": "By Tuesday, November 17, trading volume for Nvidia perpetual futures on Hyperliquid had reached $4.2 billion, about 45% above the entire prior week’s total.",
+        "highlights": [],
+        "discard_reason": "属于衍生品交易量与行情播报，缺乏区块链安全或底层技术研发价值。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-17T00:04:39.499Z"
+  }
+}
