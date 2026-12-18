@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-18",
+  "model": "openai-gemini-3.6-flash",
+  "generated_at": "2026-12-18T01:02:17.736Z",
+  "arxiv": {
+    "date": "2026-12-18",
+    "query_date": "2026-12-17",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "total_fetched": 0,
+    "kept_count": 0,
+    "filtered_count": 0,
+    "papers": [],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-18T01:01:02.601Z"
+  },
+  "venues": {
+    "date": "2026-12-18",
+    "query_date": "2026-12-17",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "venue_count": 68,
+    "total_fetched": 0,
+    "kept_count": 0,
+    "filtered_count": 0,
+    "papers": [],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-18T01:01:02.601Z"
+  },
+  "news": {
+    "date": "2026-12-18",
+    "query_date": "2026-12-17",
+    "source_count": 21,
+    "total_fetched": 17,
+    "kept_count": 14,
+    "filtered_count": 3,
+    "items": [
+      {
+        "url": "https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/",
+        "source_name": "Chainalysis",
+        "source_group": "安全机构",
+        "published_at": "2026-12-17T14:00:00.000Z",
+        "title_en": "Crypto Theft Tops $10 Billion Amid Rising Nation-State and AI Threats",
+        "title_zh": "Chainalysis：2026年加密货币被盗资金突破100亿美元创历史新高",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "安全威胁情报",
+        "summary": "Chainalysis 发布的最新加密犯罪报告显示，2026 年加密货币盗窃总额超过 100 亿美元，损失较上年增加了一倍以上。国家级黑客组织的参与以及 AI 驱动的安全威胁成为盗窃规模急剧激增的核心推手。",
+        "highlights": [
+          "2026年加密盗窃达100亿美元创历史新高",
+          "国家级黑客与AI威胁加剧损失规模"
+        ]
+      },
+      {
+        "url": "https://defillama.com/hacks",
+        "source_name": "DeFiLlama Hacks",
+        "source_group": "安全事件",
+        "published_at": "2026-12-17T00:00:00.000Z",
+        "title_en": "[Hack] CosmicSignatureGame ($17.2K · Arbitrum)",
+        "title_zh": "Arbitrum 生态 CosmicSignatureGame 因奖励逻辑漏洞遭遇攻击，损失约 1.72 万美元",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "链上攻击",
+        "summary": "Arbitrum 链上游戏项目 CosmicSignatureGame 因协议逻辑与奖励发放逻辑缺陷（Reward Logic Flaw）遭遇黑客攻击，导致约 1.72 万美元资金损失。",
+        "highlights": [
+          "攻击源于奖励发放逻辑缺陷",
+          "项目损失共计 1.72 万美元"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/blockchains/zcash-adds-quantum-resistant-addresses-in-nu8-upgrade",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-17T15:23:13.000Z",
+        "title_en": "Zcash Adds Quantum-Resistant Addresses in NU8 Upgrade",
+        "title_zh": "Zcash 完成 NU8 升级引入抗量子攻击地址",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "协议升级",
+        "summary": "Zcash 在 NU8 协议升级中引入了抗量子攻击的全新地址架构「Bonsai 地址」。持币者需要使用兼容钱包将 ZEC 迁移至新地址以获得抗量子安全性，相关转账记录在此阶段仍保持公开。",
+        "highlights": [
+          "Zcash NU8 升级推出抗量子 Bonsai 地址",
+          "持有者需迁移 ZEC 至兼容钱包以获得安全增强"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-17T13:31:40.000Z",
+        "title_en": "Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says",
+        "title_zh": "以太坊基金会研究员发现针对椭圆曲线密码学的重大新攻击途径",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "密码学安全研究",
+        "summary": "以太坊基金会研究员 Justin Drake 透露，7 名以太坊基金会研究人员发现了一项针对椭圆曲线密码学（ECC）具有“更大破坏力”的全新攻击方法，该发现对底层加密协议的基础安全性提出了重要警示与研究方向。",
+        "highlights": [
+          "7名EF研究员联合发现新型ECC攻击手法",
+          "对区块链底层密码学安全性提出新挑战"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-17T14:00:00.000Z",
+        "title_en": "Avalanche unveils Quill to bring post-quantum security to multisig wallets",
+        "title_zh": "Avalanche 推出 Quill 为多签智能合约钱包引入后量子安全保障",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "后量子密码学",
+        "summary": "Avalanche 宣布推出名为 Quill 的后量子安全方案，旨在赋能现有的智能合约多签钱包使用抗量子攻击的加密签名技术，从而提升链上资产在未来量子计算威胁下的长期安全性。",
+        "highlights": [
+          "赋能智能合约钱包升级抗量子签名",
+          "全面提升Avalanche生态后量子防御能力"
+        ]
+      },
+      {
+        "url": "https://collective.flashbots.net/t/takers-kept-an-estimated-9-3k-at-onchain-fee-auctions-in-90-days-89-of-it-on-two-days/6183",
+        "source_name": "Flashbots Collective",
+        "source_group": "协议研究",
+        "published_at": "2026-12-17T14:52:05.000Z",
+        "title_en": "Takers kept an estimated $9.3k at onchain fee auctions in 90 days, 89% of it on two days",
+        "title_zh": "Flashbots 研讨：90天内链上手续费拍卖吃单者获利约9300美元",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "MEV与机制研究",
+        "summary": "Flashbots 社区研究员对 90 天链上手续费拍卖的分析显示，吃单者累计获利约 9,299 美元，且 89% 的收益集中于其中 2 天。研究重点剖析了在市场剧烈波动及 Liquity V2 清算等特殊场景下的套利机制与收益分布。",
+        "highlights": [
+          "90天拍卖收益89%集中于极少数极端行情日",
+          "深度解析Liquity V2清算拍卖套利机制"
+        ]
+      },
+      {
+        "url": "https://collective.flashbots.net/t/can-tees-help-in-ethereums-post-quantum-transition/6182",
+        "source_name": "Flashbots Collective",
+        "source_group": "协议研究",
+        "published_at": "2026-12-17T10:50:47.000Z",
+        "title_en": "Can TEEs help in Ethereum's post-quantum transition?",
+        "title_zh": "Flashbots 探讨硬件可信执行环境（TEE）在以太坊后量子转型中的作用",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "密码学工程",
+        "summary": "Flashbots 社区探讨在以太坊向后量子签名方案（如 leanXMSS）转型过程中，利用硬件可信执行环境（TEE）维持状态持续性，防止验证者因重复使用签名节点而泄露金钥风险，为验证者提供深度防御。",
+        "highlights": [
+          "探讨 leanXMSS 算法下的验证者状态安全",
+          "利用 TEE 硬件缓解后量子签名重用风险"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/pq-stealth-account-bootstrap-spend-a-stealth-address-with-one-frame-transaction-draft-erc/30803",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-16T16:40:00.000Z",
+        "title_en": "PQ Stealth Account Bootstrap: spend a stealth address with one frame transaction (draft ERC)",
+        "title_zh": "新 ERC 提案：结合 EIP-8141 帧交易实现后量子隐蔽地址支出",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP 提案",
+        "summary": "Ethereum Magicians 社区提出全新 ERC 草案，结合 EIP-8141 帧交易与 leanSPHINCS 证明帧，允许用户通过单次帧交易完成后量子隐蔽地址的资产提取与支出，优化后量子公钥绑定的交易开销。",
+        "highlights": [
+          "结合 EIP-8141 与 leanSPHINCS 证明",
+          "支持单笔帧交易支出后量子隐蔽地址"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/arcos-ownership-module-programmable-operational-ownership-for-erc-721-tokens/30805",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-16T22:12:59.000Z",
+        "title_en": "ARCOS Ownership Module: programmable, operational ownership for ERC-721 tokens",
+        "title_zh": "ARCOS 提出 ERC-721 可编程链上使用权与分层所有权模块 V2.0",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "协议设计",
+        "summary": "Ethereum Magicians 开发者提出 ARCOS 所有权模块 V2.0，旨在解决标准 ERC-721 仅能证明单个钱包持有代币而无法表达使用权、租赁许可与分层权益的问题，提供可编程的链上操作权管理。",
+        "highlights": [
+          "突破 ERC-721 仅支持单钱包持有的局限",
+          "实现链上可编程使用权与租赁管理"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/defi/galaxy-opposes-sky-rules-package-and-25m-usds-transfer",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-17T15:23:15.000Z",
+        "title_en": "Galaxy Opposes Sky Rules Package and 25M USDS Transfer",
+        "title_zh": "Galaxy 反对 Sky 规则修改包及 2500 万美元 USDS 拨款转移",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "协议治理",
+        "summary": "曾领导 1.03 亿美元 SKY 购买的 Galaxy 机构表态反对 Sky（原 MakerDAO）最新拟定的规则修改包以及向第三方转移 2500 万美元 USDS 的提案。Galaxy 要求 Sky 独立审议规则变更，并按常规计划考虑修订后的债务还款方案。",
+        "highlights": [
+          "Galaxy 反对 Sky 治理提案与 2500 万美元 USDS 转移",
+          "要求独立审查规则变更并制定常规还款计划"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-17T15:17:39.000Z",
+        "title_en": "KuCoin Global to challenge EU transaction ban over Russia sanctions, urges affected users to withdraw funds",
+        "title_zh": "KuCoin 将就涉俄制裁交易禁令起诉欧盟并提示用户提现",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管与制裁",
+        "summary": "加密交易所 KuCoin Global 宣布计划针对欧盟因涉俄制裁对其实施的交易禁令发起法律挑战。同时，KuCoin 已提示受影响的用户在 1 月 7 日前完成资金提现，以规避后续潜在的合规受阻风险。",
+        "highlights": [
+          "KuCoin 拟针对欧盟涉俄制裁引起的交易禁令提起诉讼",
+          "建议受影响用户于 1 月 7 日前提取资金"
+        ]
+      },
+      {
+        "url": "https://www.trmlabs.com/resources/blog/eu-s-22nd-sanctions-package-targets-crypto-businesses-including-kucoin-and-applies-its-third",
+        "source_name": "TRM Labs",
+        "source_group": "安全机构",
+        "published_at": "2026-12-17T14:30:00.000Z",
+        "title_en": "EU’s 22nd Sanctions Package Targets Crypto Businesses, including KuCoin, and Applies Its Third-Country Crypto Ban to Kyrgyzstan | TRM Labs",
+        "title_zh": "欧盟第22轮制裁方案列入 KuCoin 等加密企业并扩大禁令适用范围",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "制裁与监管",
+        "summary": "欧盟发布的第 22 轮制裁方案将 KuCoin、Cryptomus、Heleket 和 Asterium 等加密企业列入制裁清单，同时将其第三国加密货币禁令延伸覆盖至吉尔吉斯斯坦，合规团队需及时更新合规筛查机制。",
+        "highlights": [
+          "KuCoin等多家加密企业被列入欧盟制裁清单",
+          "加密制裁禁令范围延伸至吉尔吉斯斯坦"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-17T15:09:30.000Z",
+        "title_en": "Kraken parent Payward launches xPO to tokenize shares in private companies",
+        "title_zh": "Kraken 母公司 Payward 推出 xPO 平台推进未上市公司股权代币化",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "RWA与代币化",
+        "summary": "Kraken 母公司 Payward 宣布推出私营公司股权代币化平台 xPO，支持按 1:1 比例锚定私营公司股份发行代币，首批预计包含三家未上市公司的股权代币化产品，计划于 2027 年 1 月正式上线。",
+        "highlights": [
+          "支持1:1锚定未上市公司股份发行代币",
+          "计划于2027年1月推出首批股权代币项目"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-17T11:08:57.000Z",
+        "title_en": "Zcash launches quantum-resistant transparent addresses ahead of planned upgrade for shielded transactions",
+        "title_zh": "Zcash 推出抗量子透明地址，为后续屏蔽交易升级奠定基础",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "基础设施",
+        "summary": "隐私公链 Zcash 宣布率先在透明交易中引入抗量子签名支持。本次升级标志着 Zcash 正式推进后量子密码学部署，针对屏蔽交易（Shielded Transactions）的后量子防护功能目前仍处于开发阶段。",
+        "highlights": [
+          "透明交易率先集成抗量子签名",
+          "屏蔽交易的后量子防护正在研发"
+        ]
+      }
+    ],
+    "filtered_items": [
+      {
+        "url": "https://thedefiant.io/converge/tradfi-and-fintech/interactive-brokers-adds-weekend-trading-for-us-stocks",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-17T15:51:49.000Z",
+        "title_en": "Interactive Brokers Adds Weekend Trading for US Stocks",
+        "title_zh": "Interactive Brokers Adds Weekend Trading for US Stocks",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Nearly 13,000 stocks and ETFs are eligible for the new session, which covers the hours Nasdaq and NYSE Arca are closed between Friday and Sunday evenings.",
+        "highlights": [],
+        "discard_reason": "传统金融股票交易服务更新，缺乏区块链与加密货币行业相关技术或安全信息量。"
+      },
+      {
+        "url": "https://thedefiant.io/frontier/regulation/lutnick-calls-bessent-wrong-in-megaspeed-exchange",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-17T15:46:16.000Z",
+        "title_en": "Lutnick Calls Bessent ‘Wrong’ in Megaspeed Exchange",
+        "title_zh": "Lutnick Calls Bessent ‘Wrong’ in Megaspeed Exchange",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Bessent said four agencies had long favored adding the Singapore company to the US export blacklist. The listing took effect Nov. 23.",
+        "highlights": [],
+        "discard_reason": "美政界关于出口黑名单的争端，与区块链安全、协议技术及加密生态无关。"
+      },
+      {
+        "url": "https://thedefiant.io/frontier/ai/alp-ge-s-claude-aided-math-proofs-pass-independent-checks",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-17T15:16:05.000Z",
+        "title_en": "Alpöge’s Claude-Aided Math Proofs Pass Independent Checks",
+        "title_zh": "Alpöge’s Claude-Aided Math Proofs Pass Independent Checks",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "A petition urging mathematicians to stop collaborating with Anthropic’s Levent Alpöge drew 306 public signatures after a dispute over how the proofs were released.",
+        "highlights": [],
+        "discard_reason": "涉及数学家使用 AI 辅助验证数学证明的争端，与区块链技术、安全及加密行业无关。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-18T01:02:17.736Z"
+  }
+}
