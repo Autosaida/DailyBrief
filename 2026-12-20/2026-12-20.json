@@ -1,0 +1,358 @@
+{
+  "date": "2026-12-20",
+  "model": "openai-gemini-3.6-flash",
+  "generated_at": "2026-12-20T00:56:08.170Z",
+  "arxiv": {
+    "date": "2026-12-20",
+    "query_date": "2026-12-19",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "total_fetched": 0,
+    "kept_count": 0,
+    "filtered_count": 0,
+    "papers": [],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-20T00:53:14.221Z"
+  },
+  "venues": {
+    "date": "2026-12-20",
+    "query_date": "2026-12-19",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "venue_count": 68,
+    "total_fetched": 0,
+    "kept_count": 0,
+    "filtered_count": 0,
+    "papers": [],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-20T00:53:14.222Z"
+  },
+  "news": {
+    "date": "2026-12-20",
+    "query_date": "2026-12-19",
+    "source_count": 21,
+    "total_fetched": 20,
+    "kept_count": 14,
+    "filtered_count": 6,
+    "items": [
+      {
+        "url": "https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-19T08:55:43.000Z",
+        "title_en": "Panoptic Halts V2 Options Markets After Funds Drained",
+        "title_zh": "Panoptic 因资金被盗暂停 V2 期权市场，黑客涉嫌获利 40.4 万美元",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "黑客攻击",
+        "summary": "DeFi 期权协议 Panoptic 在遭黑客攻击后暂停其 V2 期权市场。据 SlowMist 估计，本次攻击导致协议损失约 40.45 万美元。链上追踪记录显示，攻击者关联地址已将 231.1 枚 ETH 存入混币平台 Tornado Cash 进行转移洗钱。",
+        "highlights": [
+          "Panoptic V2 遭黑，损失约 40.45 万美元",
+          "攻击者将 231.1 ETH 转入 Tornado Cash"
+        ]
+      },
+      {
+        "url": "https://defillama.com/hacks",
+        "source_name": "DeFiLlama Hacks",
+        "source_group": "安全事件",
+        "published_at": "2026-12-19T00:00:00.000Z",
+        "title_en": "[Hack] EVAA Protocol ($1.17M · TON)",
+        "title_zh": "TON 生态 DeFi 协议 EVAA Protocol 遭黑客攻击，损失约 117 万美元",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "链上攻击",
+        "summary": "TON 链上 DeFi 协议 EVAA Protocol 遭受黑客攻击，导致约 117 万美元资金损失。受影响目标为协议的 DeFi 合约，目前相关被盗资金及攻击数据已被 DeFiLlama Hacks 记录。",
+        "highlights": [
+          "TON 链 DeFi 协议 EVAA 遭遇攻击",
+          "资金损失金额达 117 万美元"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-19T05:30:00.000Z",
+        "title_en": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+        "title_zh": "比特币开发者修改 Waystone 抗量子方案，古老地址异动 9200 万美元",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "抗量子协议",
+        "summary": "面对社区的质疑与讨论，比特币开发者修改了「Waystone」抗量子升级提案，并移除了存在争议的 Tripwire 机制。与此同时，链上监测到休眠超过十年的多个古老比特币地址发生异动，累计向新地址转移了价值约 9200 万美元的 BTC。",
+        "highlights": [
+          "Waystone 抗量子提案删除争议机制 Tripwire",
+          "休眠超 10 年的古老地址异动 9200 万美元 BTC"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/address-bound-checksums-for-ethereum-names/30842",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-19T10:03:37.000Z",
+        "title_en": "Address-Bound Checksums for Ethereum Names",
+        "title_zh": "以太坊社区探讨域名地址绑定校验码机制，以防范打字转账错误",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "以太坊提案",
+        "summary": "以太坊社区提案讨论引入基于地址绑定的域名校验码机制。借鉴 ERC-55 及银行 IBAN 校验规则，该方案旨在解决 ENS 等人类可读标识符因手动打字错误而误转账至其他有效地址的安全隐患，提升钱包交互的抗错安全性。",
+        "highlights": [
+          "提出地址绑定校验码以防范域名打字错投风险"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/all-core-devs-execution-acde-252-december-29-2026/30840",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-19T09:10:24.000Z",
+        "title_en": "All Core Devs - Execution (ACDE) #252, December 29, 2026",
+        "title_zh": "以太坊全核心开发者执行会议 ACDE #252 议程正式公布",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "协议开发",
+        "summary": "以太坊全核心开发者执行会议（ACDE）#252 议程公布。本次会议主要围绕以太坊 Glamsterdam 及 Hegotá 等后续升级路线图、底层执行层 EIP 提案改进及核心架构等重要议题展开讨论。",
+        "highlights": [
+          "讨论 Glamsterdam 与 Hegotá 等执行层升级议题"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/advice-for-a-new-ethereum-focused-wallet/26477",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-18T22:51:27.000Z",
+        "title_en": "Advice for a new Ethereum focused Wallet",
+        "title_zh": "ethresear.ch 社区探讨以太坊单链专属钱包的架构设计与功能需求",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "协议研究",
+        "summary": "开发者在 ethresear.ch 发起讨论，针对当前多链钱包兼容体验不佳的问题，提出开发专注于以太坊生态的专属钱包构想，并与社区探讨其核心功能需求与架构设计建议。",
+        "highlights": [
+          "探讨多链钱包在兼容体验上的痛点",
+          "针对以太坊生态提出专属钱包设计构思"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/leanfaest-faest-post-quantum-signature-in-leanvm/26475",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-18T19:54:27.000Z",
+        "title_en": "leanFAEST: FAEST Post-Quantum Signature in leanVM",
+        "title_zh": "leanVM 实现 FAEST 后量子签名验证原型 leanFAEST",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "后量子密码学",
+        "summary": "Nyx Foundation 开发者在 leanVM 中开发了验证 FAEST 后量子签名的原型 leanFAEST。通过引入实验性的 AES128_ENC 操作码，完成了完整 FAEST-EM-128f 签名验证的端到端证明，并获验证器接收。目前循环次数较多且成本尚不可行。",
+        "highlights": [
+          "完成 FAEST-EM-128f 签名验证端到端证明",
+          "依赖实验性 AES128_ENC 操作码，成本尚待优化"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/pricing-eip-8563-keccakf1600-for-zk-evms-and-hegota-shake256-320-the-17w-4-coupling-invariant/26474",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-18T18:39:37.000Z",
+        "title_en": "Pricing EIP-8563 (KECCAKF1600) for ZK-EVMs and Hegota SHAKE256-320: The 17W/4 Coupling Invariant",
+        "title_zh": "EIP-8563 操作码在 ZK-EVM 与 Hegota 中的 Gas 定价研究",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP 提案",
+        "summary": "针对 Vitalik 等提出的 EIP-8563（KECCAKF1600 操作码 0x21），研究人员使用 Lean 4 形式化证明了 ZK-EVM 证明成本边界，提出了 17W/4 耦合不变量。当前暂定 60 Gas 覆盖了 CPU 执行客户端需求，但对 ZK-EVM 证明成本给出了定量推导。",
+        "highlights": [
+          "基于 Lean 4 形式化推导 ZK-EVM 证明成本边界",
+          "评估 EIP-8563 在 60 Gas 暂定定价下的可行性"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/erc-8568-swarm-entropy-framework/30836",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-18T17:24:18.000Z",
+        "title_en": "ERC-8568: Swarm Entropy Framework",
+        "title_zh": "ERC-8568 提案提出 Swarm 熵框架用于群体协作与 AI 评估",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "底层协议",
+        "summary": "新提出的 ERC-8568（Swarm Entropy Framework，SEF）定义了注册表与测量格式，旨在评估与比较蜂群及 AI Agent 在任务分配、多样性保持与信息传播上的表现，并对相关干预和任务结果进行独立报告。",
+        "highlights": [
+          "定义 Swarm AI 与蜂群协作的测量格式与注册表",
+          "支持量化评估任务分配与信息传播效率"
+        ]
+      },
+      {
+        "url": "https://collective.flashbots.net/t/relay-problem-still/6185",
+        "source_name": "Flashbots Collective",
+        "source_group": "协议研究",
+        "published_at": "2026-12-18T17:09:06.000Z",
+        "title_en": "Relay problem, still",
+        "title_zh": "Flashbots 社区研讨：以太坊 MEV 中继器中心化与信任假设隐患",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "MEV中心化",
+        "summary": "讨论针对当前以太坊 MEV 架构中中继器（Relay）高度中心化的问题。单个或少数运营者处理绝大多数区块生产，带来了严重的单点故障与信任假设风险。作者呼吁生态应优先解决中继器栈的信任问题，而非仅关注 TEE 或后量子密码学。",
+        "highlights": [
+          "少数中继器控制多数区块生产存在单点风险",
+          "呼吁优先解决 MEV 中继器栈的信任假设问题"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/slh-dsa-capability-fragments-delegated-spending-classes-inside-standard-fips-205-signatures/26471",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-18T16:52:28.000Z",
+        "title_en": "SLH-DSA Capability Fragments: delegated spending classes inside standard FIPS 205 signatures",
+        "title_zh": "基于 SLH-DSA 标准的链上授权签名方案：无需注册即可实现多代理独立签名",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "后量子密码学",
+        "summary": "提议利用 FIPS 205（SLH-DSA）超树结构中的 XMSS 子树实现链上授权。单个主公钥可分发给多个代理独立签名权，生成的 7856 字节标准签名可直接被链上未修改的验证器接收，且智能合约可从中提取代理身份，无需额外的链上注册过程。",
+        "highlights": [
+          "基于 SLH-DSA-SHA2-128s 标准实现后量子签名授权",
+          "代理签名无需链上注册，合约可直接提取身份信息"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/defi/3jane-turns-to-auctions-as-re-works-to-reopen-redemptions",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-19T05:19:14.000Z",
+        "title_en": "3Jane Turns to Auctions as Re Works to Reopen Redemptions",
+        "title_zh": "3Jane 推出折价竞拍赎回机制，Re 致力恢复 reUSD 即时提现",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "流动性与赎回",
+        "summary": "DeFi 协议 3Jane 开启折价竞拍赎回模式，允许 USD3 持有者通过接受折价出价竞拍现金流动性。同时，再保险协议 Re 表示随着再保险资本的不断释放，正积极推进恢复 reUSD 的即时提现服务。",
+        "highlights": [
+          "USD3 持有者可通过折价竞拍赎回现金",
+          "Re 计划释放再保险资本以恢复 reUSD 提现"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-18T22:09:09.000Z",
+        "title_en": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+        "title_zh": "美国 SEC 允许 Bullish 与 Equiniti 将传统股票转换为代币",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管动态",
+        "summary": "美国 SEC 员工向金融服务机构 Equiniti 与加密平台 Bullish 发出不采取行动信函，确认对其将传统公司股票转换为链上代币的试点计划不会建议执法行动，推升了证券代币化发展。",
+        "highlights": [
+          "SEC 发出不采取行动信函支持股票代币化",
+          "许可传统股票在 Bullish 平台转换为代币"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-18T18:06:12.000Z",
+        "title_en": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
+        "title_zh": "孙宇晨与 Witkoff 围绕 World Liberty 稳定币 USD1 安全性爆发争议",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "稳定币动态",
+        "summary": "孙宇晨公开指责 World Liberty 旗下的 USD1 稳定币持有并不安全，引发与 Witkoff 的公开争吵。数据显示，过去两个月中 USD1 的市场供应量已大幅下降约 51%。该事件凸显了市场对相关项目稳定性与储备情况的担忧。",
+        "highlights": [
+          "USD1 稳定币供应量近两个月大幅下降约 51%",
+          "围绕 World Liberty 稳定币安全与储备陷入信任争议"
+        ]
+      }
+    ],
+    "filtered_items": [
+      {
+        "url": "https://thedefiant.io/frontier/ai/prime-intellect-releases-intellect-4-with-open-weights",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-19T05:16:54.000Z",
+        "title_en": "Prime Intellect Releases INTELLECT-4 With Open Weights",
+        "title_zh": "Prime Intellect Releases INTELLECT-4 With Open Weights",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "The model was trained to delegate subtasks and write summaries that let agent software resume long jobs. Developers can self-host it with vLLM, but the launch recipe calls for multiple data-center GPUs.",
+        "highlights": [],
+        "discard_reason": "该内容涉及通用 AI 模型发布，缺乏区块链安全、协议或监管层面的实质信息。"
+      },
+      {
+        "url": "https://thedefiant.io/frontier/ai/deepmind-extends-security-proofs-for-an-arm-build-of-libsignal",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-19T04:20:36.000Z",
+        "title_en": "DeepMind Extends Security Proofs for an Arm Build of libsignal",
+        "title_zh": "DeepMind Extends Security Proofs for an Arm Build of libsignal",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Gemini agents wrote machine-checked proofs for selected security properties of Signal’s one-to-one messaging code, not the full app.",
+        "highlights": [],
+        "discard_reason": "属于传统加密通信与 AI 形式化验证研究，缺乏区块链与智能合约相关信息。"
+      },
+      {
+        "url": "https://thedefiant.io/frontier/ai/next-claude-opus-to-block-llm-pretraining-research-requests",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-19T02:15:26.000Z",
+        "title_en": "Next Claude Opus to Block LLM Pretraining Research Requests",
+        "title_zh": "Next Claude Opus to Block LLM Pretraining Research Requests",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Anthropic is also changing how it trains public Claude models to slow their gains in large language model research. Its internal research models won’t have the same limits.",
+        "highlights": [],
+        "discard_reason": "属于纯 AI 模型训练策略新闻，缺乏区块链、智能合约或密码学安全相关内容。"
+      },
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-18T21:16:29.000Z",
+        "title_en": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+        "title_zh": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals.",
+        "highlights": [],
+        "discard_reason": "属于交易所常规衍生品上线公告，缺乏底层技术突破或重大行业监管影响。"
+      },
+      {
+        "url": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-18T20:48:09.000Z",
+        "title_en": "Kalshi and five Native American tribes launch prediction-markets consortium",
+        "title_zh": "Kalshi and five Native American tribes launch prediction-markets consortium",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "The partnership comes as tribal nations remain divided over prediction markets and how they should be regulated.",
+        "highlights": [],
+        "discard_reason": "属于常规商业合作与预测市场合规公关，缺乏区块链底层技术或安全研究信息。"
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/pq-cl-breakout-12-december-22-2026/30838",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-18T19:26:18.000Z",
+        "title_en": "PQ-CL Breakout #12, December 22, 2026",
+        "title_zh": "PQ-CL Breakout #12, December 22, 2026",
+        "keep": false,
+        "section": "安全与协议研究",
+        "topic": "快讯",
+        "summary": "Agenda PQ Consensus Layer working session Meeting Time: Tuesday, December 22, 2026 at 14:00 UTC (120 minutes) GitHub Issue 1 post - 1 participant Read full topic",
+        "highlights": [],
+        "discard_reason": "属于常规工作组例会通知与议程发布，缺乏具体的实质性技术研究成果。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-20T00:56:08.170Z"
+  }
+}
