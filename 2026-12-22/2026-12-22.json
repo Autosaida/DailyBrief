@@ -1,0 +1,410 @@
+{
+  "date": "2026-12-22",
+  "model": "openai-gemini-3.6-flash",
+  "generated_at": "2026-12-22T00:07:56.961Z",
+  "arxiv": {
+    "date": "2026-12-22",
+    "query_date": "2026-12-21",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "total_fetched": 3,
+    "kept_count": 2,
+    "filtered_count": 1,
+    "papers": [
+      {
+        "url": "https://arxiv.org/abs/2612.30286",
+        "arxiv_id": "2612.30286",
+        "pdf_url": "https://arxiv.org/pdf/2612.30286",
+        "title_en": "How Informative Are Distribution-Based Decentralization Metrics? Certificates under Capping and Attribution Uncertainty",
+        "title_zh": "基于分布的区块链去中心化度量指标有多大信息量？截断与归属不确定性下的证明界",
+        "authors": [
+          "Sebastian M\\\"uller"
+        ],
+        "categories": [
+          "cs.CR",
+          "econ.EM",
+          "stat.ME"
+        ],
+        "published_at": "2026-12-18T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-18",
+        "updated_date": "2026-12-18",
+        "comment": "59 pages, 4 figures. A short version was accepted as a short paper at FC 2027. Interactive calculator, source code and data available at https://github.com/NaitsabesMue/decentralization-calculator",
+        "keep": true,
+        "topic": "去中心化度量与不确定性界限",
+        "summary": "针对依据地址分布评估区块链去中心化时存在的尾部截断与实体归属不确定性问题，提出了计算兼容真实分布区间上下界的证明界框架。通过 Merge 与 Shift 模型推导精确界限，研究发现 HHI 等幂次和指标对截断不敏感，而 Gini 系数与香农熵在缺失极少量数据时仍会产生极宽的不确定区间。Bitcoin 和 Ethereum 实证表明归属假设直接决定了评估结论。",
+        "highlights": [
+          "首次提出包含截断与归属不确定性的去中心化度量证明界框架",
+          "揭示 Gini 系数与香农熵对未观测尾部数据具有极高敏感性",
+          "通过 BTC 与 ETH 真实数据证明归属假设对评估结论的决定性"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.30737",
+        "arxiv_id": "2612.30737",
+        "pdf_url": "https://arxiv.org/pdf/2612.30737",
+        "title_en": "Towards Achieving Incentive Guarantees for Proof-of-Stake BFT Consensus",
+        "title_zh": "面向权益证明 BFT 共识的激励保证机制研究",
+        "authors": [
+          "Feifan Wang",
+          "Jingfan Yu",
+          "Zhixuan Fang"
+        ],
+        "categories": [
+          "cs.GT",
+          "cs.CR"
+        ],
+        "published_at": "2026-12-18T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-18",
+        "updated_date": "2026-12-18",
+        "keep": true,
+        "topic": "PoS共识协议与博弈论激励",
+        "summary": "针对无准入权益证明（PoS）BFT 共识中理性节点因参与成本偏离协议的问题，建立了包含理性与拜占庭节点的博弈论模型。引入信念模型刻画 Knightian 不确定性下的期望效用，并形式化了个人理性、激励兼容、激励安全与激励准确性四项核心属性。提出了集成激励机制的 IC-BFT 共识协议，理论证明其在适宜参数下能兼顾安全性和活性并严格满足全部四项激励属性。",
+        "highlights": [
+          "形式化定义了 PoS-BFT 共识需满足的四项核心激励保证属性",
+          "建立了容忍 Knightian 不确定性的理性与拜占庭混合博弈模型",
+          "设计 IC-BFT 协议在保障安全性与活性的同时实现了激励兼容"
+        ]
+      }
+    ],
+    "filtered_papers": [
+      {
+        "url": "https://arxiv.org/abs/2612.31308",
+        "arxiv_id": "2612.31308",
+        "pdf_url": "https://arxiv.org/pdf/2612.31308",
+        "title_en": "IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication",
+        "title_zh": "IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication",
+        "authors": [
+          "Swagatika Sahoo",
+          "Hamidreza Fereidouni",
+          "Abdelhakim Senhaji Hafid"
+        ],
+        "categories": [
+          "cs.CR",
+          "cs.LG"
+        ],
+        "published_at": "2026-12-18T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-18",
+        "updated_date": "2026-12-18",
+        "keep": false,
+        "topic": "其他",
+        "summary": "The rapid growth of Internet of Things (IoT) devices calls for authentication that is private, scalable and decentralized at the same time. Current frameworks often rely on centralized trust, disclose user data, or incur high computation and communication over",
+        "highlights": [],
+        "discard_reason": "属于物联网身份认证跨界应用，对区块链底层与核心协议缺乏实质技术贡献。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-22T00:06:34.826Z"
+  },
+  "venues": {
+    "date": "2026-12-22",
+    "query_date": "2026-12-21",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "venue_count": 68,
+    "total_fetched": 0,
+    "kept_count": 0,
+    "filtered_count": 0,
+    "papers": [],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-22T00:06:34.827Z"
+  },
+  "news": {
+    "date": "2026-12-22",
+    "query_date": "2026-12-21",
+    "source_count": 21,
+    "total_fetched": 18,
+    "kept_count": 12,
+    "filtered_count": 6,
+    "items": [
+      {
+        "url": "https://thedefiant.io/news/hacks/chainflip-restarts-cross-chain-swaps-after-vault-hack",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-21T15:33:51.000Z",
+        "title_en": "Chainflip Restarts Cross-Chain Swaps After Vault Hack",
+        "title_zh": "Chainflip 金库遭黑客攻击后恢复跨链 Swap 功能并取消交易限额",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "安全事件",
+        "summary": "跨链交易协议 Chainflip 在遭遇金库黑客攻击后，已正式重启跨链 Swap 功能。协议移除了 SwapKit 临时路由，并取消了此前设置的 10,000 美元 Swap 单笔上限。官方计划于明年 1 月启动针对受害用户的恢复基金注资与赔付申请。",
+        "highlights": [
+          "恢复跨链 Swap 功能并取消单笔 $10,000 交易限额",
+          "预计于明年 1 月启动受害者恢复基金"
+        ]
+      },
+      {
+        "url": "https://defillama.com/hacks",
+        "source_name": "DeFiLlama Hacks",
+        "source_group": "安全事件",
+        "published_at": "2026-12-21T00:00:00.000Z",
+        "title_en": "[Hack] TAC Cross Chain Layer ($4.97M · TAC)",
+        "title_zh": "跨链协议 TAC Cross Chain Layer 遭黑客攻击，损失约 497 万美元",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "链上攻击",
+        "summary": "DeFiLlama Hacks 数据显示，部署于 TAC 链上的跨链层协议 TAC Cross Chain Layer 遭到黑客攻击，导致约 497 万美元资金损失。目前受影响协议已暂停相关服务，链上安全团队正在对漏洞攻击路径进行复盘与追踪。",
+        "highlights": [
+          "TAC 链跨链层协议遭黑客入侵",
+          "安全漏洞已造成约 497 万美元资金损失"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/native-secp256k1-r1cs-plonk-circuits-451-r1cs-fixed-base-3-888-r1cs-ecdsa-and-o-1-decider-64-sig-nova-ivc-in-gnark-lean-4/26499",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-21T14:47:29.000Z",
+        "title_en": "Native secp256k1 R1CS/Plonk Circuits (451-R1CS Fixed-Base, 3,888-R1CS ECDSA) and O(1)-Decider 64-Sig Nova IVC in gnark + Lean 4",
+        "title_zh": "基于 gnark 与 Lean 4 的原生 secp256k1 电路与 Nova IVC 开源实现",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "密码学研究",
+        "summary": "研究人员开源了基于 gnark v0.16.5 与 Lean 4 的原生域 secp256k1 算术电路及 Nova IVC 批量 ECDSA 验证器。该方案实现了 451-R1CS 固定基与 3,888-R1CS ECDSA 验证电路，结合 O(1) BN254 Decider，显著优化了零知识证明效率，并提交了 gnark 的编译漏洞反馈。",
+        "highlights": [
+          "实现 451-R1CS 与 3,888-R1CS 高效零知识证明电路",
+          "完成 Lean 4 形式化验证与 O(1) Decider Nova IVC 批处理"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/all-core-devs-testing-acdt-109-dec-28-2026/30873",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-21T14:26:43.000Z",
+        "title_en": "All Core Devs - Testing (ACDT) #109, Dec 28, 2026",
+        "title_zh": "以太坊全核开发者测试会议 ACDT #109 聚焦后量子安全",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "底层协议",
+        "summary": "以太坊全核开发者测试会议（ACDT #109）定于 2026 年 12 月 28 日举行。本次会议的核心议程将重点探讨如何增强以太坊网络的后量子安全防护能力（PQAI-safe），确保底层协议具备抵御未来量子计算威胁的能力。",
+        "highlights": [
+          "会议重点探讨以太坊后量子安全防护架构方案"
+        ]
+      },
+      {
+        "url": "https://www.chainalysis.com/blog/eip-7702-account-abstraction-ethereum-eoas/",
+        "source_name": "Chainalysis",
+        "source_group": "安全机构",
+        "published_at": "2026-12-21T14:00:51.000Z",
+        "title_en": "What Is EIP-7702? Smarter Ethereum Wallets, Explained",
+        "title_zh": "Chainalysis 解析 EIP-7702 提案：实现 EOA 的临时智能合约能力",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP 提案",
+        "summary": "Chainalysis 发文深入解析以太坊 EIP-7702 提案。该升级允许标准的外部拥有账户（EOA）在单个交易中临时借用智能合约钱包的功能，从而在无需迁移账户的前提下赋予用户更丰富的账户抽象功能体验。",
+        "highlights": [
+          "EIP-7702 可让普通 EOA 账户临时具备智能合约能力"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-21T13:01:10.000Z",
+        "title_en": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
+        "title_zh": "Michael Saylor 反对比特币强制性后量子升级 称破解私钥需 4 千万亿年",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "后量子安全",
+        "summary": "Strategy 董事长 Michael Saylor 表示破解比特币私钥需要 4000 万亿年，因此明确反对针对比特币实施强制性的后量子升级。他认为比特币能够在不强制持币者转移资产的情况下应对未来的量子技术挑战。",
+        "highlights": [
+          "Saylor 认为破解私钥极难，反对强制实施后量子升级"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/no-need-to-move-out-from-eoa-to-pq-in-one-transaction/26495",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-21T12:48:34.000Z",
+        "title_en": "No need to move out: from EOA to PQ in one transaction",
+        "title_zh": "以太坊账户后量子升级：支持 EOA 单笔交易原位迁移至抗量子密钥",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "后量子迁移",
+        "summary": "以太坊核心开发者在 Eisblume 互操作会议上明确了 Hegota 升级的账户迁移细节。最新方案支持现有用户保留原有 EOA 地址，仅需发起单笔交易即可验证并切换为后量子（PQ）密钥，免去资产跨链或重新创建账户的复杂流程。",
+        "highlights": [
+          "支持现有 EOA 账户保持原有地址不变",
+          "单笔交易完成向抗量子密钥的平滑切换"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/cutting-in-line-how-much-does-eip-8483s-registration-fee-buy/26494",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-21T10:59:02.000Z",
+        "title_en": "Cutting in line: how much does EIP-8483's registration fee buy?",
+        "title_zh": "EIP-8483 机制分析：以太坊验证者抗量子密钥注册队列与费用",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "抗量子协议",
+        "summary": "在以太坊转向后量子签名机制前，验证者需通过 EIP-8483 预部署合约绑定抗量子密钥。合约采用先到先得队列，共识层每区块最高处理 1024 个请求。研究文章分析了注册费机制对防止队列插队及资源调配的作用。",
+        "highlights": [
+          "验证者需通过 EIP-8483 预先绑定抗量子密钥",
+          "每区块最高可处理 1024 个注册与合并请求"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/eip-pq-metadata/30871",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-21T09:20:31.000Z",
+        "title_en": "EIP-PQ: Metadata",
+        "title_zh": "EIP-PQ 元数据提案：规范以太坊后量子与抗 AI 提案分类标准",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP 提案",
+        "summary": "开发者在 Ethereum Magicians 提出 EIP-PQ 元数据规范，为涵盖后量子（PQ）及后量子/后 AI（PQAI）安全的以太坊改进提案建立统一的命名与分类标准。该规范独立于现有 EIP 结构，旨在提升底层协议升级管理的规范性。",
+        "highlights": [
+          "统一以太坊 PQ 与 PQAI 相关 EIP 的命名规范",
+          "为跨协议层面的抗量子安全升级建立管理标准"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/same-address-post-quantum-migration-on-hegota-eip-7851-eip-8151-eip-8565-eip-8141-and-eip-8563/26490",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-21T08:34:58.000Z",
+        "title_en": "Same-address post-quantum migration on Hegotá (EIP-7851, EIP-8151, EIP-8565, EIP-8141 and EIP-8563)",
+        "title_zh": "Hegotá 阶段 EOA 同地址抗量子迁移测试：签名验证耗费 411 万 Gas",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "抗量子安全",
+        "summary": "以太坊研究人员针对 Hegotá 阶段的 EIP-7851/8151 等提案进行了 EOA 同地址后量子密钥迁移模拟。测试显示，单笔交易验证 4 个 SLH-DSA 签名及测试支出预估消耗 4,112,212 Gas，为后续抵御量子计算机潜在威胁提供了链上开销参考。",
+        "highlights": [
+          "验证 4 个 SLH-DSA 签名约消耗 411 万 Gas",
+          "实现在不变更 EOA 地址的前提下替换后量子密钥"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/converge/tradfi-and-fintech/swift-reiterates-blockchain-ledger-is-ready-for-early-use",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-21T15:08:48.000Z",
+        "title_en": "Swift Reiterates Blockchain Ledger Is Ready for Early Use",
+        "title_zh": "Swift 重申其区块链账本已准备好供早期阶段试用",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "基础设施",
+        "summary": "全球金融报文网络 Swift 在年终回顾中重申其区块链账本已具备早期应用条件。目前已有 17 家金融机构参与了该账本系统的测试使用，但本次回顾尚未公布向更多机构开放访问权限的更新时间表。",
+        "highlights": [
+          "已有 17 家金融机构参与 Swift 区块链账本测试",
+          "年终总结重申账本已具备早期商业化应用条件"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-21T14:00:00.000Z",
+        "title_en": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
+        "title_zh": "MoonPay 拟于明年 1 月推出绑定稳定币的 Visa 借记卡服务",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "稳定币应用",
+        "summary": "Web3 支付基础设施提供商 MoonPay 宣布计划于 2027 年 1 月推出绑定稳定币的 Visa 借记卡服务，允许企业为其客户提供基于稳定币的支付卡。此外，MoonPay 近期招募了前 Kulipa 高管协助拓展该业务。",
+        "highlights": [
+          "MoonPay 将于明年 1 月推出支持稳定币结算的 Visa 借记卡"
+        ]
+      }
+    ],
+    "filtered_items": [
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-21T15:57:35.000Z",
+        "title_en": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
+        "title_zh": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "The largest bitcoin treasury companies continued their buying ways, heading into the year’s shortened holiday trading weeks. Strategy (MSTR) purchased 1,500 BTC for $68.3 million at an average price of $45,551 last week, bringing its total ",
+        "highlights": [],
+        "discard_reason": "纯机构买币与金库持仓行情播报，缺乏技术或安全信息量。"
+      },
+      {
+        "url": "https://thedefiant.io/frontier/markets/anthropic-shares-slide-9-on-first-day-in-nasdaq-100",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-21T15:01:31.000Z",
+        "title_en": "Anthropic Shares Slide 9% on First Day in Nasdaq-100",
+        "title_zh": "Anthropic Shares Slide 9% on First Day in Nasdaq-100",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "The Claude maker gave back part of last week’s 27.5% gain while its new benchmark slipped just 0.17% in early trading.",
+        "highlights": [],
+        "discard_reason": "传统 AI 企业美股市场表现，与区块链及 Web3 领域无关。"
+      },
+      {
+        "url": "https://thedefiant.io/frontier/regulation/warren-urges-doj-to-scrutinize-nvidia-s-hugging-face-deal",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-21T14:51:05.000Z",
+        "title_en": "Warren Urges DOJ to Scrutinize Nvidia’s Hugging Face Deal",
+        "title_zh": "Warren Urges DOJ to Scrutinize Nvidia’s Hugging Face Deal",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Nvidia announced the nearly $13 billion deal in September and promised that developers could still use rival chips and cloud services.",
+        "highlights": [],
+        "discard_reason": "传统 AI 领域反垄断审查动态，与区块链及 Web3 无关。"
+      },
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-21T14:40:32.000Z",
+        "title_en": "Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
+        "title_zh": "Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Bitmine's Ethereum buying campaign reaches its stated limit as its staking operations account for most of its ether holdings.",
+        "highlights": [],
+        "discard_reason": "该内容属于机构代币增持行为，缺乏实质性技术、安全或重大监管信息。"
+      },
+      {
+        "url": "https://thedefiant.io/frontier/ai/openai-limits-gpt-ada-preview-to-invited-enterprises",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-21T13:58:06.000Z",
+        "title_en": "OpenAI Limits GPT-Ada Preview to Invited Enterprises",
+        "title_zh": "OpenAI Limits GPT-Ada Preview to Invited Enterprises",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "GPT-Ada heeded stop warnings more often than GPT-6.3 Astra in an OpenAI test, but still went ahead in nearly a quarter of trials where it should have stopped.",
+        "highlights": [],
+        "discard_reason": "该内容为通用 AI 模型测试动态，缺乏加密货币或区块链生态相关性。"
+      },
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-21T08:26:17.000Z",
+        "title_en": "Ethereum OG moves $152 million in ETH after six years of dormancy",
+        "title_zh": "Ethereum OG moves $152 million in ETH after six years of dormancy",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "The wallet transferred 100,000 ETH, worth roughly $151.7 million, to 20 new addresses, according to Lookonchain.",
+        "highlights": [],
+        "discard_reason": "纯巨鲸地址大额划转转账播报，不涉及黑客攻击、协议漏洞或监管执法。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-22T00:07:56.961Z"
+  }
+}
