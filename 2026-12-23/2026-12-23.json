@@ -1,0 +1,785 @@
+{
+  "date": "2026-12-23",
+  "model": "openai-gemini-3.6-flash",
+  "generated_at": "2026-12-23T00:11:08.410Z",
+  "arxiv": {
+    "date": "2026-12-23",
+    "query_date": "2026-12-22",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "total_fetched": 10,
+    "kept_count": 9,
+    "filtered_count": 1,
+    "papers": [
+      {
+        "url": "https://arxiv.org/abs/2509.18934",
+        "arxiv_id": "2509.18934",
+        "pdf_url": "https://arxiv.org/pdf/2509.18934",
+        "title_en": "From Bytecode to Intent: Evidence-Grounded Verification for Adversarial Smart Contract Detection",
+        "title_zh": "针对对抗性智能合约检测的证据锚定语义验证框架",
+        "authors": [
+          "Yating Liu",
+          "Xing Su",
+          "Hao Wu",
+          "Sijin Li",
+          "Yuxi Cheng",
+          "Xiao Li",
+          "Fengyuan Xu",
+          "Sheng Zhong"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-12-19T00:00:00.000Z",
+        "version": "v3",
+        "is_update": true,
+        "created_date": "2025-09-23",
+        "updated_date": "2026-12-19",
+        "comment": "Accepted to ICSE 2027 (Research Track)",
+        "keep": true,
+        "topic": "对抗性智能合约检测",
+        "summary": "针对对抗性智能合约部署时仅有字节码且缺少样本的痛点，提出无需训练的语义验证框架FinDet。该框架将字节码提升为行为描述，提取操作证据并构建证据支持图（ESG），将事实归入触发、价值转换及实现三大角色，引导LLM校验。在455个对抗合约和2万个良性合约测试中，达到95.08%平衡准确率与94.95%召回率。",
+        "highlights": [
+          "提出证据支持图 ESG，解决字节码至意图的语义断层",
+          "在 455 个对抗合约测试中实现 94.95% 的攻击召回率"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.31929",
+        "arxiv_id": "2611.31929",
+        "pdf_url": "https://arxiv.org/pdf/2611.31929",
+        "title_en": "Shuttle: Workflow Evolution for Smart Contract Auditing",
+        "title_zh": "Shuttle：面向智能合约审计的LLM工作流演化系统",
+        "authors": [
+          "Yue Xue",
+          "Yi Rong",
+          "Ziqiao Kong",
+          "Ronghui Gu",
+          "Dan She",
+          "Yuannan Yang",
+          "Zhiju Yang",
+          "Yuqiang Sun"
+        ],
+        "categories": [
+          "cs.SE"
+        ],
+        "published_at": "2026-12-20T00:00:00.000Z",
+        "version": "v3",
+        "is_update": true,
+        "created_date": "2026-11-24",
+        "updated_date": "2026-12-20",
+        "comment": "18 pages, 8 figures, 9 tables",
+        "keep": true,
+        "topic": "智能合约漏洞审计",
+        "summary": "针对LLM智能合约项目级审计中漏洞线索易丢失及过拟合问题，提出工作流演化系统Shuttle。该系统将运行展开为图结构进行归因：对漏报溯源中间节点寻找线索丢失点，对误报防护稳定命中节点；结合留一法重跑与通用性约束演化工作流。在13个真实验证项目上，将中高危漏洞召回率从27.3%提升至69.4%，显著优于现有审计工具。",
+        "highlights": [
+          "基于图归因精确定位工作流中的漏洞线索丢失与误报源头",
+          "在真实项目测试中将中高危漏洞召回率提升至 69.4%"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2606.00720",
+        "arxiv_id": "2606.00720",
+        "pdf_url": "https://arxiv.org/pdf/2606.00720",
+        "title_en": "To Wait or To Probe: Arbitrage Competition on High-Throughput Blockchains",
+        "title_zh": "等待还是探测：高吞吐量区块链上的套利竞争机制研究",
+        "authors": [
+          "Fei Wu",
+          "Burak \\\"Oz"
+        ],
+        "categories": [
+          "cs.CE"
+        ],
+        "published_at": "2026-08-04T00:00:00.000Z",
+        "version": "v2",
+        "is_update": true,
+        "created_date": "2026-05-30",
+        "updated_date": "2026-08-04",
+        "comment": "This is the full version of the work. The proceedings is to appear in 8th Conference on Advances in Financial Technologeis (AFT 2026)",
+        "keep": true,
+        "topic": "区块链套利实证研究",
+        "summary": "针对高吞吐区块链上MEV套利导致垃圾交易与区块空间浪费问题，建模分析了排序粒度、最低费率等对定向与概率套利竞争的影响。利用Base链环形套利数据构建交易级分类器，发现概率套利仅占活动的23%却产生95%的垃圾交易。Base调整配置后，协议手续费向有效套利转移，垃圾交易对区块空间的占用显著降低。",
+        "highlights": [
+          "揭示概率套利搜索仅占活动 23% 却贡献 95% 垃圾交易",
+          "基于 Base 链交易数据量化了机制变更对 MEV 的抑制效果"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.33652",
+        "arxiv_id": "2612.33652",
+        "pdf_url": "https://arxiv.org/pdf/2612.33652",
+        "title_en": "VIPER: Scalable Volume Tracking for Economic Safety and Accountability",
+        "title_zh": "VIPER：面向区块链经济安全的可扩展交易量追踪协议",
+        "authors": [
+          "Zeta Avarikioti",
+          "Clemens Blum",
+          "Daniel Mader",
+          "Ray Neiheiser",
+          "Christos Stefo"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-12-20T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-20",
+        "updated_date": "2026-12-20",
+        "keep": true,
+        "topic": "区块链经济安全",
+        "summary": "针对权益证明区块链为防范双花而对转账总额设限导致的终局性延迟问题，提出追踪最大双花价值（MDV）的协议VIPER。论文证明MDV等于客户端净持仓正值之和，更精准反映风险资金。VIPER在共识之上运行，仅在MDV未超限时确认区块。在以太坊6个月数据实测中，MDV比毛总额小7至20倍，显著加快了安全终局性确认。",
+        "highlights": [
+          "证明最大双花价值 MDV 等于客户端净持仓正值之和",
+          "以太坊实测中将安全评估额度缩减 7 至 20 倍加快终局性"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.32948",
+        "arxiv_id": "2612.32948",
+        "pdf_url": "https://arxiv.org/pdf/2612.32948",
+        "title_en": "Multiplayer Lotteries Without Advanced Cryptography",
+        "title_zh": "无需高级密码学的多玩家链上彩票协议与公平性验证",
+        "authors": [
+          "Jonas Lindstr{\\o}m",
+          "Kostas Kryptos Chalkias",
+          "Lam-Anh Phan"
+        ],
+        "categories": [
+          "cs.CR",
+          "cs.DC",
+          "cs.GT",
+          "cs.LO",
+          "econ.GN",
+          "q-fin.EC"
+        ],
+        "published_at": "2026-12-20T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-20",
+        "updated_date": "2026-12-20",
+        "comment": "57 pages, 6 figures",
+        "keep": true,
+        "topic": "链上应用机制设计",
+        "summary": "针对现有链上多奖项彩票协议难以抵御联盟操纵的问题，定义了联盟主导性这一公平性标准，指出传统多胜者设计均无法满足。提出基于哈希承诺-揭示的顺序消除轮次彩票方案，证明其在动态参赛与提前退出场景下满足公平性。构建了从单挑到多玩家的归约定理，并在Lean 4中对核心证明进行了定理机器验证。",
+        "highlights": [
+          "定义联盟主导性标准并揭示传统链上彩票设计缺陷",
+          "基于 Lean 4 机器验证了动态参赛场景下的公平性组合定理"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.32360",
+        "arxiv_id": "2612.32360",
+        "pdf_url": "https://arxiv.org/pdf/2612.32360",
+        "title_en": "NEAT: A Decentralized High-Performance Cross-Chain Bridge",
+        "title_zh": "NEAT：兼具自治验证与高效消息处理的去中心化跨链桥",
+        "authors": [
+          "Liangrong Chen",
+          "Ru Cheng",
+          "Maofan Yin",
+          "Lizan Zhou",
+          "Chenyuan Wu"
+        ],
+        "categories": [
+          "cs.DC"
+        ],
+        "published_at": "2026-12-19T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-19",
+        "updated_date": "2026-12-19",
+        "keep": true,
+        "topic": "跨链桥基础设施",
+        "summary": "针对现有跨链桥因全局僵化验证和消息/治理路径耦合导致高延迟的问题，提出去中心化跨链桥NEAT。NEAT将验证隔离为按应用定制的独立实例，分离链下消息认证与链上治理协调；同时允许纪元内乱序执行与状态回收，实现高并发处理。在6个主网30个跨链对实验中，NEAT吞吐与延迟性能达到 LayerZero v2 的1.2至14.3倍。",
+        "highlights": [
+          "提出按应用隔离自治验证与链下认证/链上治理解耦架构",
+          "在 30 组主网跨链实验中性能超越 LayerZero v2 等跨链桥"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2512.09409",
+        "arxiv_id": "2512.09409",
+        "pdf_url": "https://arxiv.org/pdf/2512.09409",
+        "title_en": "Proof of Trusted Execution: A Consensus Paradigm for Deterministic Blockchain Finality",
+        "title_zh": "可信执行证明：实现确定性区块链终局性的共识范式",
+        "authors": [
+          "Kyle Habib",
+          "Vladislav Kapitsyn",
+          "Giovanni Mazzeo",
+          "Faisal Mehrban"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-12-21T00:00:00.000Z",
+        "version": "v2",
+        "is_update": true,
+        "created_date": "2025-12-10",
+        "updated_date": "2026-12-21",
+        "keep": true,
+        "topic": "TEE共识机制",
+        "summary": "针对分布式共识在执行完整性与验证开销间的折衷瓶颈，提出基于硬件根信任的可信执行证明（PoTE）共识范式。PoTE利用跨异构TEE厂商（如Intel TDX、AMD SEV）的生成证明绑定状态转换，通过可验证挑选提议者与多厂商门限实现独立于Slot的确定性终局性。在异构硬件与客户端上评估了区块提交延迟，为金融应用提供高吞吐共识支持。",
+        "highlights": [
+          "结合异构 TEE 厂商硬件证明提出确定性终局共识范式 PoTE",
+          "在 Intel TDX 与 AMD SEV 异构测试床中完成实测"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2501.19290",
+        "arxiv_id": "2501.19290",
+        "pdf_url": "https://arxiv.org/pdf/2501.19290",
+        "title_en": "Noninterference Analysis of Irreversible Systems and Reversible Systems Featuring both Nondeterminism and Probabilities",
+        "title_zh": "兼具非确定性与概率的不可逆与可逆系统无干扰分析",
+        "authors": [
+          "Andrea Esposito",
+          "Alessandro Aldini",
+          "Marco Bernardo"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-12-21T00:00:00.000Z",
+        "version": "v4",
+        "is_update": true,
+        "created_date": "2025-01-31",
+        "updated_date": "2026-12-21",
+        "comment": "arXiv admin note: text overlap with arXiv:2311.15670",
+        "keep": true,
+        "topic": "智能合约形式化验证",
+        "summary": "针对并发与概率环境下智能合约安全计算的形式化验证难题，拓展了同时包含非确定性与 Hansson-Jonsson 交替模型概率的不可逆与可逆系统无干扰理论。分别采用弱双相似性与分支双相似性的概率变体重新表述无干扰性质，建立了无干扰性质分类法并证明了其组合性与保持性，最后通过概率智能合约彩票案例验证了该理论在智能合约信息流安全分析中的有效性。",
+        "highlights": [
+          "扩展概率与非确定性协同下可逆与不可逆系统的无干扰理论",
+          "建立无干扰性质的系统分类法并证明其保持性与组合性",
+          "通过概率智能合约彩票案例验证形式化安全分析能力"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.35465",
+        "arxiv_id": "2612.35465",
+        "pdf_url": "https://arxiv.org/pdf/2612.35465",
+        "title_en": "Winter Solstice: A Compact Constant-Sum Winternitz One-Time Signature for Quantum-Secure Blockchains",
+        "title_zh": "Winter Solstice：面向抗量子区块链的高紧凑定和 WOTS 一次性签名",
+        "authors": [
+          "Markus Jakobsson",
+          "Chanathip Namprempre",
+          "Keir Finlow-Bates"
+        ],
+        "categories": [
+          "cs.CR",
+          "cs.CY",
+          "cs.ET"
+        ],
+        "published_at": "2026-12-21T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-21",
+        "updated_date": "2026-12-21",
+        "comment": "14 pages, 11 tables",
+        "keep": true,
+        "topic": "抗量子签名协议",
+        "summary": "针对抗量子签名在区块链代币转账中尺寸过大的难题，提出基于 Winternitz 一次性签名（WOTS）的紧凑签名方案 Winter Solstice。该方案结合哈希截断与单次密钥使用机制，大幅降低签名长度与验证开销。评估显示，198 字节配置在 1 ZettaHashes/s 算力攻击下可维持超 1.42 年安全性，227 字节配置可防御攻击达 335 年，尺寸逼近传统 ECDSA。",
+        "highlights": [
+          "提出紧凑型抗量子签名 Winter Solstice，性能逼近 ECDSA",
+          "198 和 227 字节配置可分别抵抗算力攻击 1.42 年与 335 年",
+          "结合单次密钥使用与哈希截断机制，显著降低区块链存储开销"
+        ]
+      }
+    ],
+    "filtered_papers": [
+      {
+        "url": "https://arxiv.org/abs/2612.33397",
+        "arxiv_id": "2612.33397",
+        "pdf_url": "https://arxiv.org/pdf/2612.33397",
+        "title_en": "SyntZoo: Synthesis Benchmarks from the Wild",
+        "title_zh": "SyntZoo: Synthesis Benchmarks from the Wild",
+        "authors": [
+          "Maximilian Prokop"
+        ],
+        "categories": [
+          "cs.LO"
+        ],
+        "published_at": "2026-12-20T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-20",
+        "updated_date": "2026-12-20",
+        "keep": false,
+        "topic": "其他",
+        "summary": "We present SyntZoo, a collection of benchmarks for reactive synthesis. It contains 116 parametric families with a total of 63 500 specifications in LTL, LTLf, and the prefix-quantified logics LTLf+ and PPLTL+, covering 15 domains ranging from hardware, over ro",
+        "highlights": [],
+        "discard_reason": "通用反应式合成基准集，智能合约仅为多领域之一，缺乏区块链核心技术贡献。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-23T00:08:47.126Z"
+  },
+  "venues": {
+    "date": "2026-12-23",
+    "query_date": "2026-12-22",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "venue_count": 68,
+    "total_fetched": 0,
+    "kept_count": 0,
+    "filtered_count": 0,
+    "papers": [],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-23T00:08:47.127Z"
+  },
+  "news": {
+    "date": "2026-12-23",
+    "query_date": "2026-12-22",
+    "source_count": 21,
+    "total_fetched": 28,
+    "kept_count": 25,
+    "filtered_count": 3,
+    "items": [
+      {
+        "url": "https://thedefiant.io/news/hacks/metis-reopens-ethereum-bridge-with-reserve-gap-unfilled",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-22T14:54:28.000Z",
+        "title_en": "Metis Reopens Ethereum Bridge With Reserve Gap Unfilled",
+        "title_zh": "Metis 重新开放以太坊跨链桥，仍存在约 1.2 万枚 METIS 储备缺口",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "链上安全",
+        "summary": "L2 网络 Metis 在此前安全事件后重新开放以太坊跨链桥。官方预估在完全兑付情况下存在约 12,025 枚 METIS 的储备缺口，其中包含三笔代币已被销毁但未能成功支付的未结提现请求。",
+        "highlights": [
+          "Metis 重新开放以太坊跨链桥",
+          "仍存在约 12,025 METIS 储备缺口"
+        ]
+      },
+      {
+        "url": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
+        "source_name": "Trail of Bits",
+        "source_group": "安全机构",
+        "published_at": "2026-12-22T12:00:00.000Z",
+        "title_en": "Escaping the Lean web editor's sandbox",
+        "title_zh": "Trail of Bits 披露 Lean Web 编辑器沙箱逃逸漏洞",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "漏洞披露",
+        "summary": "Trail of Bits 团队在 Lean 语言 Web 编辑器中发现沙箱逃逸漏洞。由于 Bubblewrap 配置缺少 `--unshare-ipc` 标记，导致不同用户会话可跨 IPC 命名空间读取私密消息。目前 Lean 已修补该漏洞，独立了 IPC 命名空间。",
+        "highlights": [
+          "沙箱配置缺失导致跨会话消息泄漏",
+          "修复方案为配置 unshare-ipc 隔离命名空间"
+        ]
+      },
+      {
+        "url": "https://slowmist.medium.com/how-should-enterprises-and-institutions-respond-to-ai-driven-attacks-f8b66eaee281?source=rss-4ceeedda40e8------2",
+        "source_name": "SlowMist 慢雾",
+        "source_group": "安全机构",
+        "published_at": "2026-12-22T09:16:14.000Z",
+        "title_en": "How Should Enterprises and Institutions Respond to AI-Driven Attacks?",
+        "title_zh": "慢雾发布企业与机构应对 AI 驱动攻击的防御指南",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "威胁情报",
+        "summary": "慢雾发布最新安全指南，探讨企业与机构如何应对 AI 驱动的新型网络攻击。文章分析了黑客利用人工智能自动生成钓鱼攻击、自动化智能合约漏洞挖掘与社会工程学手段的威胁，建议建立基于 AI 的实时链上监控与多重身份验证防御体系。",
+        "highlights": [
+          "AI 驱动攻击已转向自动化漏洞利用与精准社会工程学",
+          "建议机构部署链上实时风控与多重身份验证体系"
+        ]
+      },
+      {
+        "url": "https://defillama.com/hacks",
+        "source_name": "DeFiLlama Hacks",
+        "source_group": "安全事件",
+        "published_at": "2026-12-22T00:00:00.000Z",
+        "title_en": "[Hack] CoTrader (Bancor LM fund) ($14.0K · Ethereum)",
+        "title_zh": "CoTrader 协议遭预言机操纵攻击 损失约 1.4 万美元",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "链上攻击",
+        "summary": "Ethereum 链上的 DeFi 协议 CoTrader（Bancor LM fund）遭遇预言机操纵攻击。攻击者利用现货价格操纵（Spot Price Manipulation）手段套取资金，导致协议损失约 1.4 万美元。",
+        "highlights": [
+          "CoTrader 遭现货价格操纵攻击，损失 1.4 万美元"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-21T21:46:39.000Z",
+        "title_en": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
+        "title_zh": "美国司法部打击诈骗工作组关闭 48 个加密庞氏骗局网站",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "执法打击",
+        "summary": "美国司法部（DOJ）旗下的诈骗中心打击工作组查封了 48 个涉嫌针对美国公民的加密庞氏骗局（Ponzi-style）非法网站，进一步加大对链上欺诈及加密货币犯罪的执法打击力度。",
+        "highlights": [
+          "美司法部查封 48 个针对美国公民的加密庞氏诈骗网站"
+        ]
+      },
+      {
+        "url": "https://www.trmlabs.com/resources/blog/token-impersonation-scams-are-spreading-how-to-spot-one-before-you-buy",
+        "source_name": "TRM Labs",
+        "source_group": "安全机构",
+        "published_at": "2026-12-21T19:13:00.000Z",
+        "title_en": "Token Impersonation Scams Are Spreading: How to Spot One Before You Buy | TRM Labs",
+        "title_zh": "TRM Labs 发布代币冒充诈骗预警与防范指南",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "威胁情报",
+        "summary": "区块链安全机构 TRM Labs 发布分析警示，恶意分子通过使用新合约地址复制知名代币名称的「代币冒充诈骗」（Token Impersonation Scams）正加速扩散。报告提出了核验合约地址与流动性池等 5 项关键检查方法。",
+        "highlights": [
+          "TRM Labs 发布代币冒充诈骗预警及 5 项识别检查规则"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/private-account-abstraction/26517",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-22T14:12:26.000Z",
+        "title_en": "Private account abstraction",
+        "title_zh": "研究员提出基于 EIP-8288 的隐私账户抽象方案",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "账户抽象",
+        "summary": "ethresear.ch 提出隐私账户抽象概念，允许控制账户的策略与账户本身解耦且在公链上取消显式关联。该方案需借助 EIP-8288，可为隔离的隐私账户提供多签级别的安全保障，同时隐藏和动态更新安全策略。",
+        "highlights": [
+          "解除策略与账户的公链关联",
+          "基于 EIP-8288 实现策略隐蔽更新"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/eip-8566-pq-light-client-verification/30895",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-22T14:04:10.000Z",
+        "title_en": "EIP-8566: PQ Light Client Verification",
+        "title_zh": "EIP-8566：后量子以太坊轻客户端验证提案",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "后量子以太坊",
+        "summary": "EIP-8566 提出了后量子 Orbit（EIP-8558）移除同步委员会后轻客户端跟进信标链的规范。由于后量子 XMSS 签名无法像 BLS 签名那样轻松聚合，该提案拟让轻客户端直接验证核心节点的 XMSS 投票以维持确定性验证。",
+        "highlights": [
+          "解决移除同步委员会后的轻客户端验证困境",
+          "利用 XMSS 签名直接验证核心节点投票"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/light-clients-after-the-sync-committee-verifying-pq-orbit-core-votes-directly/26515",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-22T13:59:35.000Z",
+        "title_en": "Light clients after the sync committee: verifying PQ Orbit core votes directly",
+        "title_zh": "后量子以太坊轻客户端直接验证 PQ Orbit 核心投票机制",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "后量子共识",
+        "summary": "研究员探讨了 EIP-8558 移除同步委员会后轻客户端的应对机制。提出的方案（具体在 EIP-8566 规范）允许轻客户端直接验证验证者核心投票，仅需状态中增加一个 core_root 字段，且无需验证者承担额外职责或新密钥。",
+        "highlights": [
+          "轻客户端无需依赖同步委员会",
+          "只需新增 core_root 字段即可验证确定性"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/efficient-networking-for-a-post-quantum-slot/26514",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-22T12:50:01.000Z",
+        "title_en": "Efficient networking for a post-quantum slot",
+        "title_zh": "以太坊后量子 Slot 的高效网络传输与签名瓶颈研究",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "后量子网络",
+        "summary": "研究分析了后量子签名对以太坊网络层的影响。哈希后量子签名体积比 BLS 签名大（约 2.4 KB 对比 96 字节）且无法无损聚合。文章对比了 PQ-Gasper（生成聚合证明）与 PQ-Orbit（缩小委员会规模）在 Slot 内的网络开销表现。",
+        "highlights": [
+          "PQ 签名较传统 BLS 签名大数十倍",
+          "对比 PQ-Gasper 与 PQ-Orbit 的传输开销"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/new-eip-system-contract-for-default-frame-transaction-account-delegation/30893",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-22T12:46:47.000Z",
+        "title_en": "New EIP: System Contract For Default Frame Transaction Account Delegation",
+        "title_zh": "全新 EIP 提出用于 Frame 交易账户委托的系统合约",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP提案",
+        "summary": "该提案从 EIP-8141 Frame Transactions 中拆分出默认账户逻辑，定义了一个专门用于 Frame 交易的系统合约「默认账户」。该合约支持 ERC-165、ERC-721、ERC-1155 及 ERC-1271，无需使用伪造 EOA 的代码长度技巧即可完成链上链下签名验证。",
+        "highlights": [
+          "解耦 EIP-8141 中的默认账户实现",
+          "原生支持多类型 ERC 标准与链上链下验签"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/post-quantum-content-access-wots-gated-key-release-for-encrypted-media-nfts/30891",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-22T04:54:44.000Z",
+        "title_en": "Post-Quantum Content Access: WOTS-Gated Key Release for Encrypted Media NFTs",
+        "title_zh": "基于 WOTS 一次性签名的高级抗量子加密 NFT 内容访问方案",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "密码学研究",
+        "summary": "开发者在 Ethereum Magicians 社区提出一种在 Polygon 链上运行的抗量子内容访问方案。该方案结合 WOTS 一次性签名技术，在每次 NFT 所有权转移时自动重置签名模式，确保仅当持有者身份与权限匹配时才释放加密媒体密钥。",
+        "highlights": [
+          "结合 WOTS 签名实现 NFT 转移时的密钥动态重置",
+          "已部署至 Polygon 链用于去中心化加密媒体保护"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/eip-editing-office-hour-eip-erc-meeting-123-december-22-2026/30890",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-22T03:21:54.000Z",
+        "title_en": "EIP Editing Office Hour (EIP + ERC ) Meeting #123, December 22, 2026",
+        "title_zh": "以太坊 EIP 编辑办公例会 #123 重点探讨多项 Core EIP 更新",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP提案",
+        "summary": "以太坊社区召开第 123 次 EIP/ERC 编辑办公会议，审议了多项底层协议改进提案。重点讨论包括 EIP-4758（取消 SELFDESTRUCT 规范）、EIP-8272（验证器结构优化）以及 EIP-8141（提升数据效率与 SETCODEFROM 规范修改）。",
+        "highlights": [
+          "审议 EIP-4758 等关于自毁指令与验证器框架的 PR",
+          "持续优化以太坊 Execution Layer 数据效率规范"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/stork-wallet-a-post-quantum-wots-vault-live-on-polygon-scrutiny-requested/30887",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-22T03:10:04.000Z",
+        "title_en": "Stork Wallet: a post-quantum WOTS vault live on Polygon — scrutiny requested",
+        "title_zh": "Stork Wallet 在 Polygon 主网上线抗量子 WOTS 金库合约",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "抗量子架构",
+        "summary": "Stork Wallet 在 Polygon 主网上线用于冷资金托管的抗量子金库。该金库采用无助记词设计及基于 WOTS 的单次消费密钥轮换机制，配合默认拒绝且可撤销的授权额度限制，并已通过 76 次变异测试验证，现请求社区安全审查。",
+        "highlights": [
+          "在 Polygon 完成 USDC 的 WOTS 密钥轮换交易验证",
+          "采用 Default-Deny 机制限制单次提款额度与时效"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/post-quantum-codeless-eoas-and-a-simple-clean-migration-path-for-existing-accounts/26508",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-21T22:17:31.000Z",
+        "title_en": "Post-quantum codeless EOAs and a simple, clean migration path for existing accounts",
+        "title_zh": "Category Labs 提出无需智能合约代码的以太坊抗量子 EOA 迁移方案",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "抗量子密码",
+        "summary": "Category Labs 研究人员提出了针对以太坊普通账户（EOA）的后量子安全方案。该设计旨在直接使用新签名算法替代现有 ECDSA，无需将账户委托给智能合约代码，避免了 EIP-7702 的机制冲突及复杂信任问题。",
+        "highlights": [
+          "提出无合约代码委托的以太坊抗量子 EOA 账户迁移路径"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/erc-8570-leanxmss-leaf-management-2401/30878",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-21T21:45:02.000Z",
+        "title_en": "ERC-8570: leanXMSS Leaf Management- #2401",
+        "title_zh": "ERC-8570 提案规范基于 leanXMSS 的签名叶节点管理机制",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "ERC 提案",
+        "summary": "Ethereum Magicians 社区发布 ERC-8570 提案。该提案针对后量子签名方案 leanXMSS，将其密钥叶节点划分为不同范围区间，分别分配给不同类型的签名者，并明确了签名者的叶节点选取规则以提升密码学密钥管理安全性。",
+        "highlights": [
+          "ERC-8570 优化 leanXMSS 签名算法的叶节点分配与管理"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/eip-native-authenticator-eoas-and-delegation/30876",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-21T17:32:07.000Z",
+        "title_en": "EIP: Native Authenticator EOAs and Delegation",
+        "title_zh": "EIP草案拟通过原生验证器衍生EOA与代码授权机制",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP提案",
+        "summary": "开发者于 Ethereum Magicians 提交 EIP 草案提出 Native Authenticator EOA 与 Delegation 机制。该方案允许直接从无状态 EIP-8130 验证器衍生反事实 EOA 账户，并定义了用于盐值声明、密钥轮换、secp256k1 EOA 迁移及可选代码授权的标识符结构。",
+        "highlights": [
+          "支持从无状态 EIP-8130 验证器衍生反事实 EOA",
+          "规范密钥轮换与 secp256k1 账户迁移路径"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/what-does-a-post-quantum-transfer-cost-under-eip-8141-and-how-much-of-it-is-verification/26501",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-21T17:25:40.000Z",
+        "title_en": "What does a post-quantum transfer cost under EIP-8141, and how much of it is verification?",
+        "title_zh": "EIP-8141 框架下抗量子转账 Gas 成本与验证开销基准评估",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "抗量子研究",
+        "summary": "研究人员基于不同 CPU 评测了 EIP-8141 框架交易下原生签名验证器与 ECRECOVER 的性能与 Gas 计费规则。分析指出，框架交易按证明字节数、帧执行限制及基础成本双重下限计费，旨在衡量抗量子签名验证的真实算力开销。",
+        "highlights": [
+          "基准测试对比抗量子签名验证器与 ECRECOVER 性能差异",
+          "剖析 EIP-8141 框架交易的 Gas 双重下限计费机制"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/regulation/cftc-sues-california-over-bid-to-block-kalshi-sports-trades",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-22T15:14:17.000Z",
+        "title_en": "CFTC Sues California Over Bid to Block Kalshi Sports Trades",
+        "title_zh": "美国 CFTC 起诉加州政府以捍卫预测市场 Kalshi 的体育合约监管权",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管动态",
+        "summary": "美国商品期货交易委员会（CFTC）起诉加利福尼亚州官员，反对该州试图阻挠合规预测市场 Kalshi 在加州提供体育预测合约。CFTC 强调，联邦法律规定此类衍生品交易的监管权独家归属 CFTC。",
+        "highlights": [
+          "CFTC 起诉加州确立预测市场独家监管权",
+          "捍卫 Kalshi 体育预测合约合规性"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-22T15:07:29.000Z",
+        "title_en": "Circle backs Variational with $300 million as Omni moves to Arc",
+        "title_zh": "Circle 向衍生品平台 Variational 提供 3 亿美元战略支持",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "基础设施",
+        "summary": "稳定币发行商 Circle 宣布与衍生品交易平台 Variational 达成战略合作并承诺投入 3 亿美元，其中包括对其 B 轮融资的 1 亿美元直接投资。同时该项目旗下 Omni 正在向 Arc 架构迁移。",
+        "highlights": [
+          "Circle 承诺 3 亿美元战略支持",
+          "包含 1 亿美元 B 轮投资与底层迁移"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/defi/jupiter-dao-votes-on-halving-or-ending-staking-rewards",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-22T15:23:20.000Z",
+        "title_en": "Jupiter DAO Votes on Halving or Ending Staking Rewards",
+        "title_zh": "Jupiter DAO 投票决定将 JUP 质押奖励减半或直接终止",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "协议治理",
+        "summary": "Solana 生态 DEX 聚合器 Jupiter 的 DAO 社区正就调整质押奖励进行投票，讨论方案包括将奖励减半或彻底终止。本次投票涉及约 1 亿枚已计入流通量的 JUP 奖励池，旨在抑制做空套利行为。",
+        "highlights": [
+          "Jupiter DAO 拟调整 1 亿枚 JUP 质押奖励池",
+          "旨在防范交易者做空同时通过质押套利"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-22T07:43:19.000Z",
+        "title_en": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
+        "title_zh": "法院判决 Galaxy Digital 就终止收购案向 BitGo 赔偿 1 亿美元",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管诉讼",
+        "summary": "美国法院对 BitGo 与 Galaxy Digital 的收购纠纷做出判决，裁定 Galaxy 因 2022 年 8 月单方面终止收购协议而需向 BitGo 支付 1 亿美元赔偿金。此前 Galaxy 曾以 BitGo 未能按时提供经审计的财务报表为由终止协议。",
+        "highlights": [
+          "裁定 Galaxy 支付 1 亿美元违约赔偿",
+          "诉讼源于 2022 年终止的加密托管商并购案"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-21T20:33:31.000Z",
+        "title_en": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk",
+        "title_zh": "美国众议院通过法案 禁止预测市场针对战争与死亡事件下注",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管政策",
+        "summary": "美国众议院通过一项法案，禁止预测市场平台提供涉及战争和死亡事件的博彩合约，该法案已提交总统签署。虽然 CFTC 声明对其拥有独家管辖权，但部分州立监管机构仍对此持不同意见。",
+        "highlights": [
+          "美众议院通过法案禁止预测市场下注战争与死亡合约"
+        ]
+      },
+      {
+        "url": "https://www.dlnews.com/articles/regulation/cash-app-linked-47percent-of-bitcoin-p2p-volume-to-flagged-users/",
+        "source_name": "DL News",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-21T17:02:52.000Z",
+        "title_en": "Cash App linked 47% of peer-to-peer Bitcoin volume to flagged users",
+        "title_zh": "Cash App 报告显示 47% 的点对点比特币交易量涉及风险标记账户",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "合规监管",
+        "summary": "内部估算数据显示，在 2022 年 1 月至 2023 年 2 月期间，Cash App 平台上约 47% 的点对点（P2P）比特币交易量归属于被系统标记的风险客户账户。不过报告明确说明，该统计并不直接代表非法资金交易的具体金额规模。",
+        "highlights": [
+          "2022至2023年间 47% P2P 比特币交易量关联标记账户",
+          "凸显消费级加密支付应用面临的洗钱防范与合规压力"
+        ]
+      },
+      {
+        "url": "https://www.dlnews.com/articles/defi/ethereum-developers-back-quantum-resistant-wallet-upgrades/",
+        "source_name": "DL News",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-21T17:02:19.000Z",
+        "title_en": "Ethereum developers back quantum-resistant wallet upgrades",
+        "title_zh": "以太坊开发者支持保留原钱包地址的抗量子签名升级提案",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "协议升级",
+        "summary": "以太坊开发者表达了对两项底层提案的支持，该方案允许用户在无缝切换至抗量子签名算法的同时保持原有钱包地址不变。相关功能测试预计最早于 12 月 21 日启动，为对抗未来量子计算威胁铺平道路。",
+        "highlights": [
+          "允许用户切换至抗量子签名并保留原钱包地址",
+          "测试网测试预计最早将于 12 月 21 日展开"
+        ]
+      }
+    ],
+    "filtered_items": [
+      {
+        "url": "https://thedefiant.io/frontier/regulation/texas-senator-seeks-fast-repeal-of-data-center-tax-break",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-22T15:14:40.000Z",
+        "title_en": "Texas Senator Seeks Fast Repeal of Data Center Tax Break",
+        "title_zh": "Texas Senator Seeks Fast Repeal of Data Center Tax Break",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Texas projects $6.6 billion in data center tax breaks over two fiscal years. Two bills differ on whether projects already certified would lose the exemption early.",
+        "highlights": [],
+        "discard_reason": "属于特定地方通用数据中心税收政策调整，缺乏加密安全或链上技术信息量。"
+      },
+      {
+        "url": "https://thedefiant.io/converge/tradfi-and-fintech/payward-names-virgo-and-abra-for-first-xpo-token-sales",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-22T14:30:45.000Z",
+        "title_en": "Payward Names Virgo and Abra for First xPO Token Sales",
+        "title_zh": "Payward Names Virgo and Abra for First xPO Token Sales",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "The tokens offer exposure to private shares without ownership or voting rights. Payward is targeting more than $1 billion across three January sales.",
+        "highlights": [],
+        "discard_reason": "属于公司代币化股权发售与商业宣发活动，缺乏区块链底层技术与安全价值。"
+      },
+      {
+        "url": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-22T04:45:00.000Z",
+        "title_en": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
+        "title_zh": "Strategy 创始人讨论比特币抗量子升级与巨鲸转账",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "行业快讯",
+        "summary": "In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more.",
+        "highlights": [],
+        "discard_reason": "属于日常新闻速览与市场观点汇编，缺乏深度技术或重大监管信息。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-23T00:11:08.410Z"
+  }
+}
