@@ -1,0 +1,536 @@
+{
+  "date": "2026-12-25",
+  "model": "openai-gemini-3.6-flash",
+  "generated_at": "2026-12-25T00:09:41.084Z",
+  "arxiv": {
+    "date": "2026-12-25",
+    "query_date": "2026-12-24",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "total_fetched": 5,
+    "kept_count": 3,
+    "filtered_count": 2,
+    "papers": [
+      {
+        "url": "https://arxiv.org/abs/2612.38960",
+        "arxiv_id": "2612.38960",
+        "pdf_url": "https://arxiv.org/pdf/2612.38960",
+        "title_en": "Deanonymizing Blockchain RPC Users via Transaction Behavior Patterns",
+        "title_zh": "基于交易行为模式的区块链 RPC 用户去匿名化研究",
+        "authors": [
+          "Huilin Li",
+          "Shan Wang",
+          "Minghui Xu",
+          "Yihao Guo",
+          "Yong Yu",
+          "Xiuzhen Cheng"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-12-23T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-23",
+        "updated_date": "2026-12-23",
+        "keep": true,
+        "topic": "RPC去匿名化攻击",
+        "summary": "针对以太坊钱包依赖 RPC 节点引入的隐私泄露风险，研究利用加密 RPC 流量将 IP 地址与链上伪名关联的去匿名化攻击。论文发现同用户交易序列的发送时序与数据包长度等特征可精准刻画行为模式，提出了无需交易速率过滤的攻击模型。在以太坊主网大规模测量及 MetaMask 流量验证中，30 轮实验实现 94% 的识别成功率，Sepolia 测试网识别准确率达 93.20%。",
+        "highlights": [
+          "揭示利用加密RPC流量包长度与时序刻画交易模式的攻击路径",
+          "摆脱对交易速率过滤的依赖，实现在线高精度去匿名化",
+          "以太坊主网测试达成94%识别率，Sepolia达93.2%准确率"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2609.10601",
+        "arxiv_id": "2609.10601",
+        "pdf_url": "https://arxiv.org/pdf/2609.10601",
+        "title_en": "More Re-Executions Do Not Fix a Topic-Level Threshold: Verifying Nondeterministic AI Workflows Without a Trusted Coordinator",
+        "title_zh": "无需可信协调者的非确定性 AI 工作流以太坊智能合约验证协议",
+        "authors": [
+          "Alper Alimoglu"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-12-23T00:00:00.000Z",
+        "version": "v4",
+        "is_update": true,
+        "created_date": "2026-09-07",
+        "updated_date": "2026-12-23",
+        "keep": true,
+        "topic": "去中心化AI验证协议",
+        "summary": "针对分布式非确定性 AI 工作流中节点欺诈与缺乏可信协调者的难题，设计了一种基于以太坊智能合约的去中心化验证协议。智能合约锚定各阶段摘要，挑战者重新执行工作流并通过中位数距离评估决定挑战结果。在 160 个 HotpotQA 问题等预注册实证研究中，揭示了固定主题阈值的防伪局限性，并验证了每执行动态阈值在保障诚实节点的同时能有效检测伪造攻击。",
+        "highlights": [
+          "提出无需可信协调者的以太坊智能合约非确定性AI验证协议",
+          "设计基于重执行中位数距离的去中心化挑战应答机制",
+          "通过预注册实验证明每执行动态阈值可检测绝大多数伪造"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2604.08205",
+        "arxiv_id": "2604.08205",
+        "pdf_url": "https://arxiv.org/pdf/2604.08205",
+        "title_en": "Competitive Transaction Admission in PCNs: Online Knapsack with Positive and Negative Items",
+        "title_zh": "支付通道网络中竞争性交易准入：正负项在线背包问题",
+        "authors": [
+          "Marcin Bienkowski",
+          "Julien Dallot",
+          "Dominik Danelski",
+          "Maciej Pacut",
+          "Stefan Schmid"
+        ],
+        "categories": [
+          "cs.DS"
+        ],
+        "published_at": "2026-12-22T00:00:00.000Z",
+        "version": "v3",
+        "is_update": true,
+        "created_date": "2026-04-09",
+        "updated_date": "2026-12-22",
+        "comment": "Accepted at ICDCS 2026",
+        "keep": true,
+        "topic": "支付通道网络交易路由",
+        "summary": "针对支付通道网络（PCN）中通道资金失衡限制交易吞吐量的瓶颈，研究在缺乏未来交易先验信息时的在线交易准入优化问题。论文将交易准入建模为包含正负权重物品的新型在线背包问题，提出了首个确定性在线算法，证明其竞争比为 O(log B)（B 为通道最大资金容量），并给出了渐进匹配的下界 Ω(log B)，在理论上证明了该算法的确定性最优性。",
+        "highlights": [
+          "将PCN交易准入创新建模为包含正负项的在线背包问题",
+          "提出具备 O(log B) 竞争比的确定性最优在线算法",
+          "证明了匹配的 Ω(log B) 理论下界，确立算法最优性"
+        ]
+      }
+    ],
+    "filtered_papers": [
+      {
+        "url": "https://arxiv.org/abs/2605.00314",
+        "arxiv_id": "2605.00314",
+        "pdf_url": "https://arxiv.org/pdf/2605.00314",
+        "title_en": "Interpretable Security Analysis of Agent Skills",
+        "title_zh": "Interpretable Security Analysis of Agent Skills",
+        "authors": [
+          "Hongbo Wen",
+          "Ying Li",
+          "Hanzhi Liu",
+          "Chaofan Shou",
+          "Yanju Chen",
+          "Yuan Tian",
+          "Yu Feng"
+        ],
+        "categories": [
+          "cs.CR",
+          "cs.AI",
+          "cs.PL"
+        ],
+        "published_at": "2026-12-22T00:00:00.000Z",
+        "version": "v2",
+        "is_update": true,
+        "created_date": "2026-05-01",
+        "updated_date": "2026-12-22",
+        "comment": "Accepted at IEEE/ACM ICSE 2027 (camera-ready version)",
+        "keep": false,
+        "topic": "其他",
+        "summary": "Agent skills equip LLM-driven agents with concrete capabilities, such as reading email or signing blockchain transactions. Each skill is a hybrid artifact in which a machine-readable component declares the agent's interfaces and a natural-language policy gover",
+        "highlights": [],
+        "discard_reason": "属于AI Agent技能安全分析，区块链仅作示例，缺乏核心技术贡献。"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.37956",
+        "arxiv_id": "2612.37956",
+        "pdf_url": "https://arxiv.org/pdf/2612.37956",
+        "title_en": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
+        "title_zh": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
+        "authors": [
+          "Serhii Zabolotnii"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.DB"
+        ],
+        "published_at": "2026-12-22T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-22",
+        "updated_date": "2026-12-22",
+        "comment": "21 pages, 3 figures, 6 tables. Sole-author preprint. Companion documentation site: https://traces.solutions",
+        "keep": false,
+        "topic": "其他",
+        "summary": "Moving from file exchange at BIM Stage 2 to Digital Twin Construction at ISO 19650 Stage 3 requires machine-interpretable schemas and enforceable decision rules. Modular construction ontologies rarely reach live site control due to four mismatches: monolithic ",
+        "highlights": [],
+        "discard_reason": "属于建筑数字孪生与知识图谱研究，区块链仅作为背景挂名。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-25T00:08:15.581Z"
+  },
+  "venues": {
+    "date": "2026-12-25",
+    "query_date": "2026-12-24",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "venue_count": 68,
+    "total_fetched": 1,
+    "kept_count": 1,
+    "filtered_count": 0,
+    "papers": [
+      {
+        "url": "https://doi.org/10.1109/tdsc.2026.3767534",
+        "doi": "https://doi.org/10.1109/tdsc.2026.3767534",
+        "title_en": "Combating NFT Copymints in Blockchain Networks: An Image Hashing Approach",
+        "authors": [
+          "Arad Kotzer (Technion – Israel Institute of Technology)",
+          "Pedro Reviriego (Universidad Politécnica de Madrid)",
+          "Javier Conde (Universidad Politécnica de Madrid)",
+          "Ori Rottenstreich (Technion – Israel Institute of Technology)"
+        ],
+        "venue_abbr": "TDSC",
+        "venue_name": "IEEE Transactions on Dependable and Secure Computing",
+        "venue_tier": "CCF-A",
+        "pub_date": "2026-01-01",
+        "created_date": "2026-12-24",
+        "title_zh": "基于图像哈希的区块链网络 NFT 伪造铸造打击方法",
+        "keep": true,
+        "topic": "NFT 安全与伪造检测",
+        "summary": "针对区块链网络中未经授权重复铸造同款或高度相似图像 NFT（Copymint）的侵权威胁，提出了一种基于图像哈希技术的检测与抵御机制。该方案利用感知哈希算法提取 NFT 关联图像的高维特征，在链下实现高效的相似度检索与抄袭定位。研究评估了多种哈希算法对裁剪、旋转及滤镜等常见图像变换的鲁棒性与查询开销，为 Web3 数字资产确权与欺诈防御提供了可扩展的技术支撑。",
+        "highlights": [
+          "提出基于感知哈希的 NFT 伪造铸造（Copymint）检测机制",
+          "评估多种哈希算法在图像变换攻击下的鲁棒性与检索效率"
+        ]
+      }
+    ],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-25T00:08:20.268Z"
+  },
+  "news": {
+    "date": "2026-12-25",
+    "query_date": "2026-12-24",
+    "source_count": 21,
+    "total_fetched": 20,
+    "kept_count": 16,
+    "filtered_count": 4,
+    "items": [
+      {
+        "url": "https://thedefiant.io/news/hacks/onyx-halts-bridge-after-exploit-involving-over-6b-xcn",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-24T15:50:09.000Z",
+        "title_en": "Onyx Halts Bridge After Exploit Involving Over 6B XCN",
+        "title_zh": "Onyx跨链桥受攻击暂停运营 拦截超60亿枚XCN代币",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "链上攻击",
+        "summary": "Onyx 协议因跨链桥遭到黑客攻击而暂停运营。攻击事件涉及超过 60 亿枚 XCN 代币，但官方团队成功拦截了约 99.85% 的受影响资产离开跨链桥。Onyx 承诺将对流向以太坊主网并造成确认损失的用户进行全额赔偿。",
+        "highlights": [
+          "拦截了 99.85% 的受影响 XCN 资产",
+          "官方承诺对流向以太坊的损失进行赔偿"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/security/gunzilla-games-pauses-gunz-chain-citing-cyberattack",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-24T14:14:14.000Z",
+        "title_en": "Gunzilla Games Pauses GUNZ Chain, Citing Cyberattack",
+        "title_zh": "Gunzilla Games 因遭受网络攻击暂停 GUNZ 链与测试网",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "黑客攻击",
+        "summary": "游戏开发商 Gunzilla Games 因遭受网络攻击，紧急暂停了其专有区块链 GUNZ 链、测试网以及旗下游戏 Off The Grid。官方团队表示，在完成彻底的安全检查与漏洞排查后，相关服务将分阶段恢复上线。",
+        "highlights": [
+          "暂停 GUNZ 链与游戏 Off The Grid",
+          "完成安全检查后将分阶段恢复服务"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-23T21:12:47.000Z",
+        "title_en": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
+        "title_zh": "TRM Labs：2026年受制裁实体加密流入量降至600亿美元",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "链上追踪",
+        "summary": "据TRM Labs报告，2026年流入受制裁实体的加密资金同比下降32%至近600亿美元。尽管加密领域受制裁力度创历史新高，非法金融网络呈现交织重叠趋势，但在执法监管与链上追踪加强下整体规模有所缩减。",
+        "highlights": [
+          "2026年受制裁实体加密资金流入降至约600亿美元",
+          "加密制裁力度创新高，非法金融网络关联性增强"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/draft-erc-agent-random-walk-self-initiated-random-walks-by-agents-with-query-free-entry-and-local-navigation-across-open-information-environments/30945",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-24T12:03:26.000Z",
+        "title_en": "Draft ERC: Agent Random Walk - self-initiated random walks by agents, with query-free entry and local navigation across open information environments",
+        "title_zh": "Draft ERC：提出 AI 智能体跨平台自主随机漫游标准",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP 提案",
+        "summary": "该 Draft ERC 为 AI 智能体（Agent）定义了自主启动、无需事先查询的跨开放信息环境随机漫游机制。规范细化了 Walker（智能体实现）与环境提供方之间的协同标准，允许智能体在无需外部派发任务的情况下自主探索并完成本地导航。",
+        "highlights": [
+          "定义 AI 智能体跨平台自主漫游规范",
+          "支持无查询入口与本地环境导航"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/draft-erc-permissionless-file-fingerprint-registry/30944",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-24T11:44:32.000Z",
+        "title_en": "Draft ERC: Permissionless File Fingerprint Registry",
+        "title_zh": "Draft ERC：提出无主链上文件指纹与下载注册表标准",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP 提案",
+        "summary": "该草案提出一种去中心化且无所有者的链上文件指纹及下载地址注册表方案，重点解决开源大语言模型等超大文件在多镜像节点分布时的完整性与来源校验难题，确保用户可精准验证文件是否被篡改及其原始出处。",
+        "highlights": [
+          "建立去中心化超大文件指纹注册表",
+          "解决开源 AI 模型镜像完整性校验难题"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/erc-8583-trade-document-encumbrance-registry/30941",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-24T09:34:38.000Z",
+        "title_en": "ERC-8583: Trade Document Encumbrance Registry",
+        "title_zh": "ERC-8583：推出贸易单据抵押链上注册表标准",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP 提案",
+        "summary": "ERC-8583 旨在解决发票等贸易单据跨国或跨机构重复融资问题。该提案规范了由单据编号、年份及发行公司标识派生 32 字节唯一键的标准化规则，并提供轻量级注册表接口，供放贷方登记与查询单据抵押状态。",
+        "highlights": [
+          "规范贸易单据唯一哈希生成算法",
+          "防范发票在 DeFi 及跨国贷款中的重复融资"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/draft-erc-xxxx-verifiable-abstention-and-evidence-binding-feedback-and-co-authors-welcome/30939",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-24T08:14:39.000Z",
+        "title_en": "Draft ERC-XXXX: Verifiable Abstention and Evidence Binding — feedback and co-authors welcome",
+        "title_zh": "Draft ERC：推出智能体可验证弃权与证据绑定标准",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP 提案",
+        "summary": "该提案作为 ERC-8183 及 ERC-8004 的补充扩展，引入了「不作为证明」（Proof-of-Non-Action）机制。通过统一的结构化签名凭证 VerdictReceipt，为 AI 智能体的弃权决策提供与肯定判决同等的证据绑定和可验证性。",
+        "highlights": [
+          "引入智能体不作为证明机制",
+          "提供与阳性判决同等的签名证据绑定"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/erc-token-agnostic-credential-verification/30937",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-24T06:50:34.000Z",
+        "title_en": "ERC: Token-Agnostic Credential Verification",
+        "title_zh": "Draft ERC：推出独立于代币的链上身份凭证验证层",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP 提案",
+        "summary": "该草案提议构建与特定代币解耦的链上身份凭证验证层，适用于流动性池、借贷市场等金融应用。其包含凭证注册表与发行方列表注册表等三类接口，允许协议直接复用合规机构完成的 KYC 身份核验结果。",
+        "highlights": [
+          "构建通用代币无关身份凭证验证层",
+          "复用合规机构 KYC 结果以服务 DeFi 协议"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/borrowing-code-for-one-transaction/26534",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-24T06:31:59.000Z",
+        "title_en": "Borrowing code for one transaction",
+        "title_zh": "ethresear.ch：基于EIP-8141/7851的单笔交易代码借用机制",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "协议机制",
+        "summary": "以太坊研究员提出基于EIP-8141和EIP-7851的「单笔交易代码借用」机制。用户无需迁移钱包，只需通过SETSELFDELEGATE指令在交易帧末尾更改代码委托指针，即可在单笔交易内临时借用其他合约逻辑，实现跨帧代码动态切换。",
+        "highlights": [
+          "通过SETSELFDELEGATE实现交易内动态代码委托切换",
+          "无需迁移账户即可为EOA临时扩展回调与复杂逻辑"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/eip-8581-post-quantum-validator-key-rotation/30932",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-23T23:59:35.000Z",
+        "title_en": "EIP-8581: Post-Quantum Validator Key Rotation",
+        "title_zh": "EIP-8581草案：提出以太坊抗量子验证者密钥轮换机制",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP提案",
+        "summary": "以太坊社区提出EIP-8581草案，旨在解决EIP-8530抗量子迁移后验证者XMSS密钥树叶耗尽或泄漏问题。该提案允许验证者的执行地址在无需退出质押、保持原有验证者索引与余额的前提下，直接轮换XMSS密钥及VRF根。",
+        "highlights": [
+          "支持验证者无需退出质押即可替换抗量子XMSS密钥",
+          "保留验证者原始Index与余额，解决树叶耗尽风险"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/independent-replay-as-the-accept-pay-gate-a-running-mechanism-note/30931",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-23T21:55:02.000Z",
+        "title_en": "Independent replay as the accept/pay gate: a running mechanism note",
+        "title_zh": "Ethereum Magicians：通过独立重放构建链上Agent结算门控",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "AI验证",
+        "summary": "开发者提出ASIN-HHC运行机制，探索AI Agent工作成果的链上结算范式。该机制要求在链上结算前对Agent凭证进行独立重放验证，仅在返回MATCH时结算；重现的REFUSAL亦平价支付。机制已开源配套Claw Verifier工具包。",
+        "highlights": [
+          "基于独立重放验证结果进行链上Agent工作结算",
+          "开源Claw Verifier验证包，实现验证器与代币解耦"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/isogeny-free-swiftec-jacobi-quartic-stack-on-bls12-479-and-bls12-539-from-0-inversion-hash-to-curve-to-covert-bls-signing/30915",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-23T17:06:57.000Z",
+        "title_en": "Isogeny-Free SwiftEC + Jacobi Quartic Stack on BLS12-479+ and BLS12-539+: From 0-Inversion Hash-to-Curve to Covert BLS Signing",
+        "title_zh": "无同源 SwiftEC 与 Jacobi 四次曲线在高安全阶 BLS 曲线上的工程实现",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "密码学研究",
+        "summary": "该研究探索了基于 BLS12-479+ 与 BLS12-539+ 曲线的无同源 SwiftEC 与 Jacobi 四次曲线架构，旨在将以太坊共识密码学安全强度提升至 160 与 192 位级别。方案实现了零求逆 Hash-to-Curve 映射，并在消除同源计算开销的同时提供抗侧信道攻击的隐蔽 BLS 签名能力。",
+        "highlights": [
+          "提升共识密码学安全强度至 160 与 192 位级别",
+          "实现零求逆 Hash-to-Curve 与抗侧信道隐蔽签名"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/converge/tradfi-and-fintech/dtcc-says-over-100-securities-are-eligible-for-tokenization",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-24T14:10:37.000Z",
+        "title_en": "DTCC Says Over 100 Securities Are Eligible for Tokenization",
+        "title_zh": "美国 DTCC 宣布已支持超 100 种证券进行代币化",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "RWA与代币化",
+        "summary": "美国证券集中保管结算公司（DTCC）宣布，已有超过 100 种证券具备代币化资格，较初始的 34 种显著增加。参与机构可将其在 DTC 托管的符合条件的证券持仓转换为代币，且这些代币仅限在已注册的合规钱包间流动。",
+        "highlights": [
+          "支持代币化证券数量增至 100 种以上",
+          "代币仅限在已注册合规钱包间流动"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-24T14:01:02.000Z",
+        "title_en": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+        "title_zh": "亚洲加密监管趋于成熟 稳定币成为政策焦点",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管动态",
+        "summary": "专家指出，亚洲主要市场的加密货币监管框架正进入成熟新阶段，其中稳定币监管占据核心地位。随着监管制度的明确与完善，主要监管进展正在为更大规模的机构级加密资产采用与合规铺平道路。",
+        "highlights": [
+          "稳定币监管成为亚洲市场政策焦点",
+          "监管明确化进一步推动机构级采用"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-24T08:25:11.000Z",
+        "title_en": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+        "title_zh": "Ondo Finance 合作瑞穗金融关联公司探讨日本 ETF 代币化",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "RWA 探索",
+        "summary": "Ondo Finance 与日本瑞穗金融集团（Mizuho Financial Group）旗下的关联公司达成合作备忘录，共同探索日本 ETF 资产的链上代币化方案。这是 Ondo 继与 SBI Holdings 合作代币化日本股票后，进一步拓展日本现实世界资产（RWA）市场。",
+        "highlights": [
+          "Ondo 联合瑞穗关联公司推进日本 ETF 代币化",
+          "深化布局日本现实世界资产市场"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-23T19:31:02.000Z",
+        "title_en": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+        "title_zh": "SEC与CFTC在重塑加密货币与预测市场监管中面临阻力",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管动态",
+        "summary": "美国SEC和CFTC在推进加密资产及预测市场监管重塑过程中面临日益增长的政治阻力。随着预测市场规模迅速扩大以及联邦机构监管边界的重新划定，两大监管机构在跨入2027年时可能陷入防御性立法与政治博弈局面。",
+        "highlights": [
+          "SEC与CFTC在预测市场与加密监管中遭遇政治压力",
+          "监管机构可能在未来一年面临更多防御性政策挑战"
+        ]
+      }
+    ],
+    "filtered_items": [
+      {
+        "url": "https://thedefiant.io/frontier/markets/anthropic-shares-hit-record-160-86-in-christmas-eve-trading",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-24T15:48:21.000Z",
+        "title_en": "Anthropic Shares Hit Record $160.86 in Christmas Eve Trading",
+        "title_zh": "Anthropic Shares Hit Record $160.86 in Christmas Eve Trading",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "The Claude developer cleared its Dec. 18 intraday high by $4.87, extending Wednesday’s rebound and outpacing the Nasdaq-100.",
+        "highlights": [],
+        "discard_reason": "该内容属于Web2 AI公司股权交易播报，缺乏区块链技术或安全信息。"
+      },
+      {
+        "url": "https://thedefiant.io/frontier/ai/openai-plans-eim-1-return-under-tighter-restrictions",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-24T14:51:28.000Z",
+        "title_en": "OpenAI Plans EIM-1 Return Under Tighter Restrictions",
+        "title_zh": "OpenAI Plans EIM-1 Return Under Tighter Restrictions",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "The company says an employee deliberately removed safeguards and gave the chip-optimization agents limited internet access without approval.",
+        "highlights": [],
+        "discard_reason": "该内容涉及Web2 AI模型安全与内部管控，不属于区块链或加密安全领域。"
+      },
+      {
+        "url": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-23T23:31:02.000Z",
+        "title_en": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
+        "title_zh": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "From post-quantum security and crypto regulation to prediction markets, institutional adoption and Bitcoin's future, here are 10 standout interviews from the past year.",
+        "highlights": [],
+        "discard_reason": "该内容为媒体年度访谈集锦回顾，缺乏实质性链上安全与技术信息量。"
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/merry-chrismass-to-eth/30917",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-23T19:27:36.000Z",
+        "title_en": "Merry chrismass to ETH",
+        "title_zh": "Merry chrismass to ETH",
+        "keep": false,
+        "section": "安全与协议研究",
+        "topic": "快讯",
+        "summary": "MC to everybody and EVM 1 post - 1 participant Read full topic",
+        "highlights": [],
+        "discard_reason": "纯节日问候闲聊水帖，缺乏实质性技术或安全信息量。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-25T00:09:41.084Z"
+  }
+}
