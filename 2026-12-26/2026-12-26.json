@@ -1,0 +1,338 @@
+{
+  "date": "2026-12-26",
+  "model": "openai-gemini-3.6-flash",
+  "generated_at": "2026-12-26T00:04:08.865Z",
+  "arxiv": {
+    "date": "2026-12-26",
+    "query_date": "2026-12-25",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "total_fetched": 4,
+    "kept_count": 2,
+    "filtered_count": 2,
+    "papers": [
+      {
+        "url": "https://arxiv.org/abs/2612.40408",
+        "arxiv_id": "2612.40408",
+        "pdf_url": "https://arxiv.org/pdf/2612.40408",
+        "title_en": "An Empirical Study of Blockchain Application Attacks",
+        "title_zh": "区块链应用层攻击实证研究：漏洞、资金流与公共报告的关联分析",
+        "authors": [
+          "Rui Xi",
+          "Zehua Wang",
+          "Karthik Pattabiraman"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-12-24T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-24",
+        "updated_date": "2026-12-24",
+        "keep": true,
+        "topic": "区块链应用安全实证",
+        "summary": "针对现有区块链攻击研究缺乏漏洞、执行、资金来源与公共报告关联分析的问题，建立包含2050起攻击事件、总损失逾110亿美元的数据集。研究发现攻击主导类型已从重入与预言机操纵转向业务逻辑和访问控制缺陷。攻击发生至X平台首发报告的延迟中位数为4.39小时，Tornado Cash是最常被提及的资金来源与去向。",
+        "highlights": [
+          "整合2050起攻击事件与超110亿美元损失的数据链条",
+          "发现攻击焦点已转向业务逻辑与访问控制缺陷",
+          "揭示攻击事件至社交媒体首次公开报告的中位延迟为4.39小时"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.39610",
+        "arxiv_id": "2611.39610",
+        "pdf_url": "https://arxiv.org/pdf/2611.39610",
+        "title_en": "Auditing Fee Attribution in DeFi Exploit Profit Estimates: Historical Ledgers and a Structural Census of 901 Proofs of Concept",
+        "title_zh": "DeFi攻击获利估计中的费用归因审计：历史账本与901个概念验证的结构化普查",
+        "authors": [
+          "Sihao Kou"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-12-23T00:00:00.000Z",
+        "version": "v2",
+        "is_update": true,
+        "created_date": "2026-11-29",
+        "updated_date": "2026-12-23",
+        "comment": "33 pages. Revised fee-attribution audit with a 100-event screen, 10 scoped estimates and full 149-file PM review. Reports independent coding of 45 non-calibration files (kappa=0.661). Supersedes earlier mixed-count prevalence claims. Authorship updated; former coauthor acknowledged. Includes a reproducibility supplement",
+        "keep": true,
+        "topic": "DeFi攻击获利审计",
+        "summary": "针对DeFi攻击获利计算中未统一计入兑换成本、闪电贷溢价及Gas费的问题，提出一种可审计的费用核算规则。通过对100起事件的证据筛选与149个PM代码文件的结构化审阅，建立了显示账户边界的费用调整估计机制。实验验证了费用重新记账对净收益的影响，揭示了单向交易无法直接决定费用策略的局限性。",
+        "highlights": [
+          "提出DeFi攻击中兑换成本与闪电贷溢价的可审计核算规则",
+          "对901个概念验证文件及149个PM代码进行深度结构化审阅",
+          "揭示费用重新记账对攻击者净收益估计的关键影响边界"
+        ]
+      }
+    ],
+    "filtered_papers": [
+      {
+        "url": "https://arxiv.org/abs/2612.40962",
+        "arxiv_id": "2612.40962",
+        "pdf_url": "https://arxiv.org/pdf/2612.40962",
+        "title_en": "A Permissioned Blockchain-Based Decentralised Land Registry System Using Hyperledger Fabric and IPFS",
+        "title_zh": "A Permissioned Blockchain-Based Decentralised Land Registry System Using Hyperledger Fabric and IPFS",
+        "authors": [
+          "Tu\\u{g}\\c{c}e Erdo\\u{g}an",
+          "H\\\"useyin Bodur"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-12-24T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-24",
+        "updated_date": "2026-12-24",
+        "comment": "14 pages, 1 figure, 14th International European Conference On Interdisciplinary Scientific Research",
+        "keep": false,
+        "topic": "其他",
+        "summary": "Land registry systems are critical e-government services for protecting property rights and ensuring transaction security. Traditional centralised, database-based systems have significant disadvantages, such as a single point of failure, the risk of data manip",
+        "highlights": [],
+        "discard_reason": "仅将联盟链与IPFS结合用于土地登记业务，缺乏对区块链核心技术的实质创新。"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.41093",
+        "arxiv_id": "2612.41093",
+        "pdf_url": "https://arxiv.org/pdf/2612.41093",
+        "title_en": "An AES Based Secured Off-Chain Storage Layer for Three Tier IoT Framework",
+        "title_zh": "An AES Based Secured Off-Chain Storage Layer for Three Tier IoT Framework",
+        "authors": [
+          "Sahar Ali Laskar",
+          "J K M Sadique Uz Zaman"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-12-24T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-24",
+        "updated_date": "2026-12-24",
+        "comment": "21 pages, 4 figures and 6 tables",
+        "keep": false,
+        "topic": "其他",
+        "summary": "The three-tiered IoT-blockchain structure of Laskar et al. is able to effectively isolate the Tier 1 constrained sensing devices, the Tier 2 gateway/validator nodes that have the PBFT consensus, and the Tier 3 off-chain payload storage. The sensor payloads sto",
+        "highlights": [],
+        "discard_reason": "该论文属于物联网边缘存储加密应用，区块链仅作为背书组件，无核心技术贡献。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-26T00:03:12.847Z"
+  },
+  "venues": {
+    "date": "2026-12-26",
+    "query_date": "2026-12-25",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "venue_count": 68,
+    "total_fetched": 0,
+    "kept_count": 0,
+    "filtered_count": 0,
+    "papers": [],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-26T00:03:12.848Z"
+  },
+  "news": {
+    "date": "2026-12-26",
+    "query_date": "2026-12-25",
+    "source_count": 21,
+    "total_fetched": 12,
+    "kept_count": 7,
+    "filtered_count": 5,
+    "items": [
+      {
+        "url": "https://defillama.com/hacks",
+        "source_name": "DeFiLlama Hacks",
+        "source_group": "安全事件",
+        "published_at": "2026-12-25T00:00:00.000Z",
+        "title_en": "[Hack] Coinbase (未知金额)",
+        "title_zh": "Coinbase 遭遇充值逻辑漏洞攻击，受损金额暂未公布",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "链上攻击",
+        "summary": "据 DeFiLlama Hacks 监测，中心化交易所 Coinbase 因充值逻辑漏洞（Deposit Logic Flaw）遭受 Protocol Logic 类型的安全攻击，目前涉案的具体受损金额尚在进一步统计与核实中。",
+        "highlights": [
+          "Coinbase 遭遇充值逻辑漏洞攻击，涉案金额统计中"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/frontier/technology/microsoft-warns-of-unpatched-windows-file-sharing-flaw",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-24T16:54:37.000Z",
+        "title_en": "Microsoft Warns of Unpatched Windows File-Sharing Flaw",
+        "title_zh": "微软警告 Windows 文件共享存在未修复的高危安全漏洞",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "系统漏洞预警",
+        "summary": "微软就 Windows 11 及 Windows Server 系统中未修复的文件共享漏洞发布安全预警。攻击者可能利用该缺陷发动恶意攻击，目前官方正在紧急开发安全补丁，建议区块链节点运维方与终端用户采取临时变通方案降低风险。",
+        "highlights": [
+          "影响 Windows 11 与 Server 系统",
+          "官方建议采用临时缓解方案防护"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/pre-erc-off-chain-signature-checks-after-ecdsa-deactivation/30953",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-25T08:13:04.000Z",
+        "title_en": "Pre-ERC: Off-chain signature checks after ECDSA deactivation",
+        "title_zh": "Pre-ERC 提案：讨论 ECDSA 密钥停用后的链下签名校验安全隐患",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "协议安全研究",
+        "summary": "针对 EIP-7851 停用账户 ECDSA 密钥后，应用层与链下校验器（如 permit）仍可能误识别旧密钥签名的安全漏洞，Ethereum Magicians 社区发起 Pre-ERC 讨论，探讨如何补齐链下签名校验机制的防护短板。",
+        "highlights": [
+          "关注 EIP-7851 与 EIP-8151 下链下 permit 签名的绕过隐患"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/eip-codeless-post-quantum-eoas/30949",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-24T21:04:02.000Z",
+        "title_en": "EIP: Codeless Post-Quantum EOAs",
+        "title_zh": "EIP 草案提出「无代码抗量子 EOA」，拓展以太坊原生抗量子能力",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP 提案",
+        "summary": "Ethereum Magicians 论坛提出「Codeless Post-Quantum EOAs」草案，基于 EIP-8141 与 EIP-7702 拓展，允许普通 EOA 账户在无需部署智能合约代码的前提下引入抗量子公钥，并通过 Keystore 合约安全完成密钥轮换。",
+        "highlights": [
+          "基于 EIP-8141/7702 实现无代码抗量子 EOA 账户与密钥轮换"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/blockchains/algorand-tests-more-quantum-resistant-transaction-signatures",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-24T17:56:00.000Z",
+        "title_en": "Algorand Tests More Quantum-Resistant Transaction Signatures",
+        "title_zh": "Algorand 测试新型抗量子交易签名机制",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "密码学升级",
+        "summary": "Algorand 在其测试网 FNet 上测试新型抗量子交易签名方案。目前 FNet 支持 9 种单签名账户的原生签名算法（主网仅支持 2 种）。未来升级后，持币者无需转移资金即可直接无缝切换至抗量子签名，显著提升底层密码学安全性。",
+        "highlights": [
+          "FNet 支持 9 种原生签名算法",
+          "持币者无需迁移资金即可直接切换"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-24T17:00:00.000Z",
+        "title_en": "One Token Is a Third of Tokenized Commodities",
+        "title_zh": "SEC 开辟新规允许同一证券同时以传统股票与代币形式存在",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管与 RWA",
+        "summary": "美国 SEC 员工发表指导意见，为同一证券同时以传统股票与代币形式存在开辟途径，投资者可在两者间自由切换。 WisdomTree 率先获准在单一 ETF 内同时提供代币化和传统份额，标志着监管在传统金融与 RWA 代币化融合上取得重大突破。",
+        "highlights": [
+          "允许传统股票与代币自由切换",
+          "WisdomTree 率先在单个 ETF 内应用"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/defi/kamino-says-19m-called-back-from-commodity-loans",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-24T16:22:40.000Z",
+        "title_en": "Kamino Says $19M Called Back From Commodity Loans",
+        "title_zh": "Kamino 从商品贷款中召回 1900 万美元资产以应对提现",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "DeFi 协议动态",
+        "summary": "Solana 生态 DeFi 借贷协议 Kamino 宣布已从商品贷款中召回 1900 万美元资金，预计将于 2 月中下旬完成全部回款。目前其金库正在按排队顺序逐步处理用户的提现请求，确保资金回笼过程中的协议流动性安全。",
+        "highlights": [
+          "成功召回 1900 万美元贷款资金",
+          "按队列顺序逐步处理用户提现"
+        ]
+      }
+    ],
+    "filtered_items": [
+      {
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-25T15:01:03.000Z",
+        "title_en": "Crypto DATs in 2026: A year of reckoning and changing business models",
+        "title_zh": "Crypto DATs in 2026: A year of reckoning and changing business models",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings.",
+        "highlights": [],
+        "discard_reason": "属于常规市场趋势与上市公司持仓盘点，缺乏实质性技术与安全信息量。"
+      },
+      {
+        "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-25T02:01:02.000Z",
+        "title_en": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+        "title_zh": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure.",
+        "highlights": [],
+        "discard_reason": "属于区域性 RWA 代币化趋势的宏观总结，缺乏具体监管政策落地或基础设施突破。"
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/paylane-usdc-escrow-for-ai-agent-payments-on-base-live-on-testnet-seeking-audit-sponsor/30951",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-24T21:16:04.000Z",
+        "title_en": "Paylane — USDC escrow for AI-agent payments on Base (live on testnet, seeking audit sponsor)",
+        "title_zh": "Paylane — USDC escrow for AI-agent payments on Base (live on testnet, seeking audit sponsor)",
+        "keep": false,
+        "section": "安全与协议研究",
+        "topic": "快讯",
+        "summary": "I’m Cole Farrar, an independent founder (Low Level Logic Labs, Kansas). I’ve built Paylane: USDC escrow for AI-agent payments on Base. A buyer agent locks USDC into Paylane’s escrow vault with a machine-checkable definition of “done” (a JSO",
+        "highlights": [],
+        "discard_reason": "属于项目测试上线与寻求审计赞助的个人宣传帖，缺乏通用技术研究价值。"
+      },
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-24T20:01:02.000Z",
+        "title_en": "The year in data: 5 charts that show how crypto changed in 2026",
+        "title_zh": "2026年加密市场数据回顾：5张图表展现行业变化",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "市场盘点",
+        "summary": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries.",
+        "highlights": [],
+        "discard_reason": "该内容属于年终市场与行情数据盘点，缺乏深度技术或安全信息。"
+      },
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-24T17:01:02.000Z",
+        "title_en": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+        "title_zh": "2026年 XRP 与 SOL 主导山寨币 ETF 资金流入",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "市场分析",
+        "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
+        "highlights": [],
+        "discard_reason": "该内容仅涉及代币 ETF 资金流向及市场热点分析，缺乏实质技术价值。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-26T00:04:08.865Z"
+  }
+}
