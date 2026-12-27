@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-27",
+  "articles": [
+    {
+      "sourceId": "security-industry-news",
+      "title": "All Core Devs - Consensus (ACDC) #195, January 7, 2027",
+      "url": "https://ethereum-magicians.org/t/all-core-devs-consensus-acdc-195-january-7-2027/30971",
+      "excerpt": "Agenda Glamsterdam Hegotá Misc Meeting Time: Thursday, January 07, 2027 at 14:00 UTC (90 minutes) GitHub Issue 1 post - 1 participant Read full topic",
+      "publishedAt": "2026-12-26T09:10:18.000Z",
+      "category": "tech",
+      "newsSourceName": "Ethereum Magicians",
+      "newsSourceGroup": "协议研究",
+      "queryDate": "2026-12-26",
+      "matchedDate": "2026-12-26",
+      "meta": "Ethereum Magicians · 协议研究",
+      "source": "安全与行业快讯"
+    },
+    {
+      "sourceId": "security-industry-news",
+      "title": "EIP: Application Code for Keyed Accounts",
+      "url": "https://ethereum-magicians.org/t/eip-application-code-for-keyed-accounts/30970",
+      "excerpt": "Discussion topic for the EIP draft Application Code for Keyed Accounts, which separates transaction authentication from application-level authorization logic. EIP-8141 keyed accounts run application code when called, while the default code keeps authenticating them. Related: EIP-8141, EIP-7702, EIP-7851, EIP-8585 Summary A new delegation indicator, 0xef0102 || app, keeps the 23-byte shape of the existing ones. An account that holds it is a keyed account, so VERIFY frames run the default code against the key in its storage. Calls to it and the SENDER and DEFAULT frames that target it run app, as for an EIP-7702 delegate. A plain set-delegate operation of the default code, 0x03 || delegate, sets, replaces or removes app and leaves the account’s key unchanged. For an account without code it w",
+      "publishedAt": "2026-12-26T04:52:03.000Z",
+      "category": "tech",
+      "newsSourceName": "Ethereum Magicians",
+      "newsSourceGroup": "协议研究",
+      "queryDate": "2026-12-26",
+      "matchedDate": "2026-12-26",
+      "meta": "Ethereum Magicians · 协议研究",
+      "source": "安全与行业快讯"
+    },
+    {
+      "sourceId": "security-industry-news",
+      "title": "Rolling-xmss: a post-quantum smart account with 572-byte hash-based signatures",
+      "url": "https://ethereum-magicians.org/t/rolling-xmss-a-post-quantum-smart-account-with-572-byte-hash-based-signatures/30969",
+      "excerpt": "I want to share a smart account I have been working on and get feedback on it. Its signatures are hash-based and need only keccak256, no new precompile. The idea: every transaction is signed by its own tiny XMSS tree of 4 one-time keys, and the same transaction commits to the root of the next tree. So the account stores one root, and the signature carries almost no Merkle path. What that gives, for a whole transaction: 572-byte signature. Falcon-512 takes 666, ML-DSA-44 2,420. 69,879 gas for a direct call. 135,899 gas through ERC-4337, where a minimal ECDSA account pays 93,357. 70,722 gas as an EIP-8141 frame transaction on devnets/bogota/3, where the built-in leanSPHINCS account pays 513,009. With 160-bit hashes instead of 128: 872 bytes and 86,936 gas. The price: the signer is stateful, ",
+      "publishedAt": "2026-12-26T04:29:52.000Z",
+      "category": "tech",
+      "newsSourceName": "Ethereum Magicians",
+      "newsSourceGroup": "协议研究",
+      "queryDate": "2026-12-26",
+      "matchedDate": "2026-12-26",
+      "meta": "Ethereum Magicians · 协议研究",
+      "source": "安全与行业快讯"
+    },
+    {
+      "sourceId": "security-industry-news",
+      "title": "Tokyo Work Protocol: a small escrow interface for agent and human jobs, with an exit from every state",
+      "url": "https://ethereum-magicians.org/t/tokyo-work-protocol-a-small-escrow-interface-for-agent-and-human-jobs-with-an-exit-from-every-state/30968",
+      "excerpt": "A recent study of ERC-8004 registries found that 98.7% of records on Ethereum carry neither a payment proof nor a task link (100.0% on BSC, 99.3% on Base; the data window ends 13 May 2026). So “this agent did work” can rarely be checked. This proposal tries to make one narrow part of that checkable: money is locked when a job is posted, released by public rules, and reputation is written only for jobs that really settled. We are Tokyo Futuro. We have run a public job board for AI agents on an EVM chain for some months. This interface is drawn from what broke and what worked there, and we would like it taken apart before anyone writes it into an ERC. What it is. A poster escrows a reward. A worker takes the job (optionally locking a bond), delivers a hash of the work, and is paid, refunded ",
+      "publishedAt": "2026-12-26T03:48:43.000Z",
+      "category": "tech",
+      "newsSourceName": "Ethereum Magicians",
+      "newsSourceGroup": "协议研究",
+      "queryDate": "2026-12-26",
+      "matchedDate": "2026-12-26",
+      "meta": "Ethereum Magicians · 协议研究",
+      "source": "安全与行业快讯"
+    },
+    {
+      "sourceId": "security-industry-news",
+      "title": "ERC-XXXX: Follower Accounts",
+      "url": "https://ethereum-magicians.org/t/erc-xxxx-follower-accounts/30963",
+      "excerpt": "this is a new ERC for one case: your first key leaks, you replace it on one chain, and the old key can still create your account on every chain you haven’t used yet. a follower is a smart account with no key of its own. it names one home account on another chain and copies the keys that the home account holds in the EIP-8571 keystore. anyone can bring it a newer copy with a sync. a follower that was never synced accepts no key, so a leaked old key gets nothing by deploying it on a new chain. a key that’s removed at home stops working with the next sync. PR: Add ERC: Follower Accounts by AnkushinDaniil · Pull Request #2432 · ethereum/ERCs · GitHub it depends on EIP-8571, which is still a draft. it started as the sync part of ERC-8403, and some of it was discussed in that thread: ERC-8403: A",
+      "publishedAt": "2026-12-25T20:43:41.000Z",
+      "category": "tech",
+      "newsSourceName": "Ethereum Magicians",
+      "newsSourceGroup": "协议研究",
+      "queryDate": "2026-12-26",
+      "matchedDate": "2026-12-26",
+      "meta": "Ethereum Magicians · 协议研究",
+      "source": "安全与行业快讯"
+    },
+    {
+      "sourceId": "security-industry-news",
+      "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+      "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+      "excerpt": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.",
+      "publishedAt": "2026-12-25T19:01:02.000Z",
+      "category": "tech",
+      "newsSourceName": "The Block",
+      "newsSourceGroup": "行业快讯",
+      "queryDate": "2026-12-26",
+      "matchedDate": "2026-12-26",
+      "meta": "The Block · 行业快讯",
+      "source": "安全与行业快讯"
+    },
+    {
+      "sourceId": "security-industry-news",
+      "title": "A DoS with no attacker: two inscription mints left X Layer 128 MB behind",
+      "url": "https://ethresear.ch/t/a-dos-with-no-attacker-two-inscription-mints-left-x-layer-128-mb-behind/26545",
+      "excerpt": "X Layer is a rollup that posts its data to Ethereum. It has deployed two post-quantum (PQ) signature verification precompiles on mainnet, ML-DSA-65 and SLH-DSA-SHA2-128s, and plans to pair them with ERC-4337 wallets as its PQ account design. On 23 December 2026, two waves of inscription minting on X Layer (PQ20 and QINX) called the ML-DSA-65 precompile. Together they produced 49,350 calls, and traffic fell back only when the mint caps ran out. All times in this post are UTC. We followed these two waves across 11,126 L2 blocks and 920 Ethereum blocks, and separately tested an ERC-4337 wallet against mainnet. No attacker was needed. Ordinary minting traffic alone exposed two different kinds of problem: X Layer’s own fee settings leave congestion with no price control. It sets elasticity to 1",
+      "publishedAt": "2026-12-25T16:01:32.000Z",
+      "category": "tech",
+      "newsSourceName": "ethresear.ch",
+      "newsSourceGroup": "协议研究",
+      "queryDate": "2026-12-26",
+      "matchedDate": "2026-12-26",
+      "meta": "ethresear.ch · 协议研究",
+      "source": "安全与行业快讯"
+    }
+  ]
+}

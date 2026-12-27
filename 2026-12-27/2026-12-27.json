@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-27",
+  "model": "openai-gemini-3.6-flash",
+  "generated_at": "2026-12-27T00:58:50.117Z",
+  "arxiv": {
+    "date": "2026-12-27",
+    "query_date": "2026-12-26",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "total_fetched": 0,
+    "kept_count": 0,
+    "filtered_count": 0,
+    "papers": [],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-27T00:58:05.813Z"
+  },
+  "venues": {
+    "date": "2026-12-27",
+    "query_date": "2026-12-26",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "venue_count": 68,
+    "total_fetched": 0,
+    "kept_count": 0,
+    "filtered_count": 0,
+    "papers": [],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-27T00:58:05.814Z"
+  },
+  "news": {
+    "date": "2026-12-27",
+    "query_date": "2026-12-26",
+    "source_count": 21,
+    "total_fetched": 7,
+    "kept_count": 6,
+    "filtered_count": 1,
+    "items": [
+      {
+        "url": "https://ethereum-magicians.org/t/eip-application-code-for-keyed-accounts/30970",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-26T04:52:03.000Z",
+        "title_en": "EIP: Application Code for Keyed Accounts",
+        "title_zh": "以太坊拟推出 Keyed Accounts 应用程序代码提案",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP 提案",
+        "summary": "该提案为 EIP-8141 Keyed Accounts 引入 0xef0102 委托标识符，解耦交易身份验证与应用级授权逻辑。账户被调用时可执行特定应用代码，同时由默认代码维持密钥验证，扩展了 EIP-7702 的委托机制。",
+        "highlights": [
+          "解耦交易身份验证与应用授权逻辑",
+          "支持在保持密钥验证同时运行应用代码"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/rolling-xmss-a-post-quantum-smart-account-with-572-byte-hash-based-signatures/30969",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-26T04:29:52.000Z",
+        "title_en": "Rolling-xmss: a post-quantum smart account with 572-byte hash-based signatures",
+        "title_zh": "Rolling-XMSS：基于哈希的 572 字节后量子智能账户方案",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "后量子密码",
+        "summary": "开发者提出 Rolling-XMSS 智能账户方案，利用 Keccak256 生成 572 字节基于哈希的抗量子签名（比 Falcon-512 更小）。直接调用仅需 69,879 Gas，ERC-4337 下为 135,899 Gas，无需新增预编译合约。",
+        "highlights": [
+          "签名大小仅 572 字节且无需新增预编译",
+          "直接调用 Gas 消耗低至 69,879"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/tokyo-work-protocol-a-small-escrow-interface-for-agent-and-human-jobs-with-an-exit-from-every-state/30968",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-26T03:48:43.000Z",
+        "title_en": "Tokyo Work Protocol: a small escrow interface for agent and human jobs, with an exit from every state",
+        "title_zh": "Tokyo Work Protocol：AI Agent 链上托管与任务验证接口提案",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "协议架构",
+        "summary": "针对 ERC-8004 注册表中 98.7% 以太坊记录缺乏支付凭证与任务链接的问题，Tokyo Futuro 提出 Tokyo Work Protocol 托管接口，通过资金锁定、公开结算规则与全状态退出机制，实现 AI Agent 与人类任务的可验证结算。",
+        "highlights": [
+          "解决 98.7% ERC-8004 记录缺乏链上验证的问题",
+          "提供全状态退出机制与可验证声誉结算"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/erc-xxxx-follower-accounts/30963",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-25T20:43:41.000Z",
+        "title_en": "ERC-XXXX: Follower Accounts",
+        "title_zh": "Follower Accounts 草案：防止私钥泄露引发的跨链账户接管",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "智能合约安全",
+        "summary": "该 ERC 提案旨在解决私钥在单链泄露后导致未部署链账户仍可被攻击者控制的问题。Follower Accounts 无独立私钥，仅同步主链在 EIP-8571 密钥库中的最新密钥，使已被移除的废弃私钥在跨链同步后彻底失效。",
+        "highlights": [
+          "防止未部署链账户因单链旧私钥泄露遭接管",
+          "依赖 EIP-8571 实现多链私钥同步与失效"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/a-dos-with-no-attacker-two-inscription-mints-left-x-layer-128-mb-behind/26545",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-25T16:01:32.000Z",
+        "title_en": "A DoS with no attacker: two inscription mints left X Layer 128 MB behind",
+        "title_zh": "无黑客的 DoS：铭文铸造暴露 X Layer 抗量子预编译签名验证性能瓶颈",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "协议安全",
+        "summary": "X Layer 部署了 ML-DSA-65 等抗量子签名验证预编译合约。研究分析发现，在铭文铸造活动中，普通流量累计触发 49,350 次 ML-DSA-65 调用，无需恶意黑客攻击即可导致数据处理严重滞后，暴露了抗量子账户抽象设计在实际高并发场景下的性能缺陷。",
+        "highlights": [
+          "4.9 万次抗量子签名验证调用暴露高并发性能瓶颈",
+          "无需恶意攻击者，普通铭文铸造流量即引发系统滞后"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-25T19:01:02.000Z",
+        "title_en": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+        "title_zh": "The Block 盘点年度 12 大加密事件：涵盖 63 亿美元黑客案与代币化股票",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "行业动态",
+        "summary": "The Block 盘点了年度加密行业 12 项重大事件，重点涵盖比特币熊市周期、Strategy 的 BTC 抛售、代币化股票基础设施的推进，以及创下历史纪录的 63 亿美元 Binance 安全黑客事件。",
+        "highlights": [
+          "回顾 63 亿美元 Binance 黑客案等重大事件",
+          "涵盖比特币市场走势与代币化资产发展"
+        ]
+      }
+    ],
+    "filtered_items": [
+      {
+        "url": "https://ethereum-magicians.org/t/all-core-devs-consensus-acdc-195-january-7-2027/30971",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-26T09:10:18.000Z",
+        "title_en": "All Core Devs - Consensus (ACDC) #195, January 7, 2027",
+        "title_zh": "以太坊核心开发者共识会议 #195 议程公告",
+        "keep": false,
+        "section": "安全与协议研究",
+        "topic": "会议通知",
+        "summary": "Agenda Glamsterdam Hegotá Misc Meeting Time: Thursday, January 07, 2027 at 14:00 UTC (90 minutes) GitHub Issue 1 post - 1 participant Read full topic",
+        "highlights": [],
+        "discard_reason": "本文仅为以太坊核心开发者会议的时间与议程安排，缺乏实质技术信息。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-27T00:58:50.117Z"
+  }
+}
