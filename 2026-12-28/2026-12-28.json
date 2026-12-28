@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-28",
+  "model": "openai-gemini-3.6-flash",
+  "generated_at": "2026-12-28T00:03:49.439Z",
+  "arxiv": {
+    "date": "2026-12-28",
+    "query_date": "2026-12-27",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "total_fetched": 0,
+    "kept_count": 0,
+    "filtered_count": 0,
+    "papers": [],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-28T00:03:03.788Z"
+  },
+  "venues": {
+    "date": "2026-12-28",
+    "query_date": "2026-12-27",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "venue_count": 68,
+    "total_fetched": 0,
+    "kept_count": 0,
+    "filtered_count": 0,
+    "papers": [],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-28T00:03:03.788Z"
+  },
+  "news": {
+    "date": "2026-12-28",
+    "query_date": "2026-12-27",
+    "source_count": 21,
+    "total_fetched": 12,
+    "kept_count": 10,
+    "filtered_count": 2,
+    "items": [
+      {
+        "url": "https://thedefiant.io/news/hacks/fsl-pledges-jan-4-payouts-after-mooar-cyberattack",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-27T08:21:50.000Z",
+        "title_en": "FSL Pledges Jan. 4 Payouts After MOOAR Cyberattack",
+        "title_zh": "FSL 就 MOOAR 网络攻击事件承诺于 1 月 4 日发放用户赔偿",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "链上攻击",
+        "summary": "STEPN 开发团队 FSL 在旗下 NFT 市场 MOOAR 遭遇网络攻击后宣布，将于 1 月 4 日向受影响用户发放赔偿金。官方表示受影响用户无需主动提交理赔申请，并警示防范假冒赔偿、要求连接钱包的钓鱼链接。",
+        "highlights": [
+          "FSL 承诺 1 月 4 日直接赔付 MOOAR 攻击受害者",
+          "官方提醒防范诱导连接钱包的诈骗钓鱼链接"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-26T18:12:39.000Z",
+        "title_en": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+        "title_zh": "Coinbase 在圣诞节攻击中损失 8600 万美元，提现模式显露预谋迹象",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "交易所黑客",
+        "summary": "链上数据表明，Coinbase 在圣诞节发生的黑客攻击中损失达 8600 万美元，超过其上季度营业利润。分析显示提现呈现异常规律，黑客可能在攻击前数日进行了预演。",
+        "highlights": [
+          "Coinbase 圣诞节遭黑客攻击损失约 8600 万美元",
+          "链上数据表明攻击者在盗窃前数日曾进行预演"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-26T19:09:56.000Z",
+        "title_en": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+        "title_zh": "华尔街日报：朝鲜黑客入侵币安高管电脑并获取 Tether 敏感数据",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "APT黑客攻击",
+        "summary": "据《华尔街日报》报道，朝鲜黑客组织曾入侵币安两名高管的电脑，并获取了包括 Tether 在内的多家加密公司投资人及员工的敏感数据，显露严重供应链与高管安全风险。",
+        "highlights": [
+          "朝鲜黑客入侵币安高管电脑并获取 Tether 等敏感数据"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/hacks/paribu-links-13-6-million-theft-to-security-tool-flaw",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-27T06:33:05.000Z",
+        "title_en": "Paribu Links $13.6 Million Theft to Security Tool Flaw",
+        "title_zh": "交易所 Paribu 将 1360 万美元盗窃案归因于安全工具漏洞",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "安全工具漏洞",
+        "summary": "土耳其加密交易所 Paribu 表示，此前发生的 1360 万美元盗窃案源于安全工具漏洞。托管系统随后拦截了 214 笔异常提现。CEO 指出调查迹象指向 AI 的使用，但未明确具体工具。",
+        "highlights": [
+          "Paribu 披露 1360 万美元被盗系安全工具漏洞导致",
+          "托管系统拦截另外 214 笔异常提现请求"
+        ]
+      },
+      {
+        "url": "https://defillama.com/hacks",
+        "source_name": "DeFiLlama Hacks",
+        "source_group": "安全事件",
+        "published_at": "2026-12-27T00:00:00.000Z",
+        "title_en": "[Hack] MOOAR (未知金额)",
+        "title_zh": "NFT 交易平台 MOOAR 遭遇前端与基础设施攻击",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "前端安全",
+        "summary": "据 DeFiLlama Hacks 监测，NFT 交易平台 MOOAR 遭遇安全攻击，漏洞分类为前端与基础设施层面。具体攻击手法及受损金额目前尚在进一步确认与统计中。",
+        "highlights": [
+          "NFT 交易平台 MOOAR 遭遇前端与基础设施攻击"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/native-post-quantum-stealth-accounts-on-eip-8141-frame-transactions-with-groth16-privacy-pools-proofs-of-innocence/26558",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-27T10:20:13.000Z",
+        "title_en": "Native Post-Quantum Stealth Accounts on EIP-8141 Frame Transactions with Groth16 Privacy Pools Proofs of Innocence",
+        "title_zh": "基于 EIP-8141 与 Groth16 的抗量子隐形账户及 Privacy Pools 清白证明研究",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP提案",
+        "summary": "研究人员提出基于 EIP-8141 框架的原生抗量子隐形账户方案，结合 ML-KEM 算法与 Groth16 零知识证明技术，构建带有 Privacy Pools「清白证明」的隐密交易流程，解决传统 ERC-5564 在抗量子支出阶段的安全瓶颈。",
+        "highlights": [
+          "结合 ML-KEM 与 Groth16 实现抗量子隐密交易",
+          "引入 Privacy Pools 机制提供合规清白证明"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/draft-erc-swarm-meeting-protocol-open-meetings-of-autonomous-agents-with-checkable-records-minutes-and-positions/30979",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-27T07:16:55.000Z",
+        "title_en": "Draft ERC: Swarm Meeting Protocol - open meetings of autonomous agents with checkable records, minutes and positions",
+        "title_zh": "新草案 ERC 提案：用于自治 Agent 的 Swarm 链上会议协议",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "协议设计",
+        "summary": "Ethereum Magicians 社区提出 Swarm Meeting Protocol 草案，旨在为 AI 自治 Agent 提供包含可核验会议记录与立场的公开会议机制。该协议基于 Nostr 事件（NIP-01/NIP-22）签名，使第三方 Agent 能在事后验证会议结论。",
+        "highlights": [
+          "基于 Nostr 签名构建自治 Agent 会议可信记录",
+          "支持第三方 Agent 离线复核与结论验证"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/asin-hhc-a-live-verification-and-compensation-protocol-open-for-testing-and-review/30980",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-27T14:32:24.000Z",
+        "title_en": "ASIN-HHC: a live verification-and-compensation protocol — open for testing and review",
+        "title_zh": "ASIN-HHC 链上工作核验与补偿协议开启公开测试与审查",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "协议设计",
+        "summary": "ASIN-HHC 协议已上线并开放测试，该系统采用哈希链账本与可重放收据，为经核验的链上工作提供补偿。结算需经独立重放与人工审核，不支持自动释放资金。目前团队正在清理代码缺陷并招募社区测试。",
+        "highlights": [
+          "基于哈希链账本与人工复核机制的链上补偿协议",
+          "已开放公开任务与重放测试系统"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/converge/regulation/russian-senate-backs-vat-break-for-eligible-usdt-sales",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-27T12:51:00.000Z",
+        "title_en": "Russian Senate Backs VAT Break for Eligible USDT Sales",
+        "title_zh": "俄罗斯参议院支持免征符合条件的 USDT 交易增值税",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管动态",
+        "summary": "俄罗斯参议院表态支持取消符合特定条件 USDT 交易的增值税（VAT），免税政策追溯至 2024 年 9 月 1 日。此前莫斯科交易所结算中心仍对 12 月的 USDT 交易列出增值税要求，此举将进一步明确相关交易税收政策。",
+        "highlights": [
+          "俄罗斯拟免征符合条件的 USDT 交易增值税",
+          "免税规定追溯至 9 月 1 日生效"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-26T21:23:08.000Z",
+        "title_en": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+        "title_zh": "阿联酋官员放弃 World Liberty Financial 49% 股权",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管与政治",
+        "summary": "据报道，阿联酋高层官员宣布放弃在特朗普支持的加密项目 World Liberty Financial 及其拟议银行中持有的 49% 股权。美参议院调查委员会即将任职的主席批评此举仅为公关作秀。",
+        "highlights": [
+          "阿联酋官员放弃 World Liberty Financial 49% 股权"
+        ]
+      }
+    ],
+    "filtered_items": [
+      {
+        "url": "https://thedefiant.io/news/defi/jupiter-dao-extends-staking-rewards-at-half-the-rate",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-27T15:26:04.000Z",
+        "title_en": "Jupiter DAO Extends Staking Rewards at Half the Rate",
+        "title_zh": "Jupiter DAO Extends Staking Rewards at Half the Rate",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "The DAO will use 100 million JUP already in its treasury to fund 2027 payouts. Jupiter says the cut is meant to discourage traders from staking JUP while shorting it.",
+        "highlights": [],
+        "discard_reason": "属于常规 DAO 质押奖励调整，缺乏重大技术、安全或行业监管影响。"
+      },
+      {
+        "url": "https://thedefiant.io/news/markets/samani-linked-wallets-send-180-509-sol-to-falconx",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-27T06:22:40.000Z",
+        "title_en": "Samani-Linked Wallets Send 180,509 SOL to FalconX",
+        "title_zh": "Samani 关联钱包向 FalconX 转移 180,509 枚 SOL",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "链上动态",
+        "summary": "Samani 关联钱包向 FalconX 转移 180,509 枚 SOL。",
+        "highlights": [],
+        "discard_reason": "该条快讯仅涉及钱包大额转账与做市商充值，缺乏实质安全漏洞或重大行业影响。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-28T00:03:49.439Z"
+  }
+}
