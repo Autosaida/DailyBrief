@@ -1,0 +1,363 @@
+{
+  "date": "2026-12-29",
+  "model": "openai-gemini-3.6-flash",
+  "generated_at": "2026-12-29T00:14:47.911Z",
+  "arxiv": {
+    "date": "2026-12-29",
+    "query_date": "2026-12-28",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "total_fetched": 0,
+    "kept_count": 0,
+    "filtered_count": 0,
+    "papers": [],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-29T00:13:09.499Z"
+  },
+  "venues": {
+    "date": "2026-12-29",
+    "query_date": "2026-12-28",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "venue_count": 68,
+    "total_fetched": 0,
+    "kept_count": 0,
+    "filtered_count": 0,
+    "papers": [],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-29T00:13:09.499Z"
+  },
+  "news": {
+    "date": "2026-12-29",
+    "query_date": "2026-12-28",
+    "source_count": 21,
+    "total_fetched": 20,
+    "kept_count": 17,
+    "filtered_count": 3,
+    "items": [
+      {
+        "url": "https://thedefiant.io/news/security/debank-says-it-refunded-users-after-hi-messaging-bug",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-28T15:55:58.000Z",
+        "title_en": "DeBank Says It Refunded Users After 'Hi' Messaging Bug",
+        "title_zh": "DeBank 修复 Hi 消息功能漏洞并完成受影响用户全额退款",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "漏洞退款",
+        "summary": "Web3 资产追踪平台 DeBank 宣布已修复与其「Hi」消息功能相关的安全漏洞，并恢复提现服务。该漏洞共影响 1,511 个地址，产生约 21,128 美元资金异常。DeBank 已全额补偿所有受影响用户。",
+        "highlights": [
+          "已完成 1,511 个地址共 2.1 万美元损失的全额退款"
+        ]
+      },
+      {
+        "url": "https://slowmist.medium.com/what-happens-to-users-who-have-transacted-with-a-sanctioned-exchange-b7c7594673b2?source=rss-4ceeedda40e8------2",
+        "source_name": "SlowMist 慢雾",
+        "source_group": "安全机构",
+        "published_at": "2026-12-28T11:07:15.000Z",
+        "title_en": "What Happens to Users Who Have Transacted with a Sanctioned Exchange?",
+        "title_zh": "慢雾分析：与受制裁交易所发生交互对用户有何影响",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "链上追踪",
+        "summary": "慢雾针对与受制裁交易所进行链上交互的用户风险展开分析，阐述了相关制裁机制对普通用户资产合规性、交易所风控拦截以及链上追踪审查的潜在影响与后果。",
+        "highlights": [
+          "分析与受制裁交易所交互的合规风险",
+          "提醒用户防范资产封锁与风控拦截"
+        ]
+      },
+      {
+        "url": "https://defillama.com/hacks",
+        "source_name": "DeFiLlama Hacks",
+        "source_group": "安全事件",
+        "published_at": "2026-12-28T00:00:00.000Z",
+        "title_en": "[Hack] Swerve ($112.8K · Ethereum)",
+        "title_zh": "DeFi 协议 Swerve 遭遇漏洞攻击，损失约 11.28 万美元",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "链上攻击",
+        "summary": "以太坊链上 DeFi 协议 Swerve 遭遇黑客攻击，损失约 11.28 万美元。攻击者利用了代币与份额会计（Token & Share Accounting）机制中不正确的份额计算漏洞（Incorrect Share Accounting），从协议资金池中抽离资金。",
+        "highlights": [
+          "以太坊 DeFi 协议 Swerve 资金池遭攻击",
+          "因份额会计计算错误导致损失 11.28 万美元"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-28T07:01:42.000Z",
+        "title_en": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
+        "title_zh": "Mt. Gox 暂停六个月后异动 16.6 亿美元比特币至新钱包",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "链上追踪",
+        "summary": "在暂停链上资金变动六个月后，破产加密交易所 Mt. Gox 相关地址将价值约 16.6 亿美元的比特币转移至全新地址。链上数据显示，接收钱包随后将这些比特币进一步转发至其他无历史交易记录的新钱包。",
+        "highlights": [
+          "Mt. Gox 时隔六个月重新转移 16.6 亿美元比特币",
+          "资金随后被分发至多个无历史记录的新地址"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/defi/lido-contributors-propose-post-quantum-validator-keys",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-28T15:58:29.000Z",
+        "title_en": "Lido Contributors Propose Post-Quantum Validator Keys",
+        "title_zh": "Lido 贡献者提出抗量子验证者密钥升级方案",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "抗量子安全",
+        "summary": "Lido 社区贡献者针对潜在的量子计算威胁提出抗量子验证者密钥方案。该计划拟暂缓社区质押模块中节点运营商的上线与密钥上传流程，以升级安全防护。方案指出 stETH 持有者无需采取任何操作。",
+        "highlights": [
+          "拟暂缓节点上线以升级抗量子验证者密钥结构"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/eip-editing-office-hour-eip-erc-meeting-124-december-29-2026/30997",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-28T15:24:55.000Z",
+        "title_en": "EIP Editing Office Hour (EIP + ERC ) Meeting #124, December 29, 2026",
+        "title_zh": "以太坊 EIP 编辑例会探讨 EIP-8141 与 EIP-8272 规范更新",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP提案",
+        "summary": "在第 124 次 EIP 编辑例会中，以太坊开发者重点探讨了底层 EIP 的修改进展。会议包含了 EIP-8141 关于提升数据效率及在 CALL 追踪规则中修改 SETCODEFROM 的更新，以及 EIP-8272 调整根验证器帧结构等内容。",
+        "highlights": [
+          "涉及 EIP-8141 数据效率及 EIP-8272 验证器帧结构更新"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/cve-hardened-101k-r1cs-secp256k1-ecdsa-and-poseidon2-glv-rlc-batch-plume-k-8-in-2-21-plonk-fft-on-bn254-in-gnark-lean-4/26568",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-28T10:11:19.000Z",
+        "title_en": "CVE-Hardened 101k-R1CS secp256k1 ECDSA and Poseidon2 GLV-RLC Batch-PLUME (K=8 in 2^21 PLONK FFT) on BN254 in gnark + Lean 4",
+        "title_zh": "开源基于 gnark 的 CVE 加固电路与 Lean 4 形式化验证",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "密码学研究",
+        "summary": "研究团队基于 gnark 与 Lean 4 发布开源电路，针对 CVE-2025-57801 与 GHSA-7fx8-hmgc-82jp 完成 5 层防范加固，优化了 BN254 上的 secp256k1 与 Poseidon2 证明性能。",
+        "highlights": [
+          "实现密码电路 5 层 CVE 安全加固",
+          "结合 Lean 4 完成形式化验证"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/matching-erc-7540-claims-to-request-ids-in-a-batch/30996",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-28T11:05:55.000Z",
+        "title_en": "Matching ERC-7540 claims to request IDs in a batch",
+        "title_zh": "以太坊社区探讨 ERC-7540 批量索取中的请求 ID 匹配歧义",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "协议研究",
+        "summary": "开发者在 Ethereum Magicians 针对 ERC-7540 异步金库标准展开讨论，分析在单笔交易内批量索取时，链上日志解析无法将特定请求 ID 准确绑定至用户份额的歧义问题并探索解法。",
+        "highlights": [
+          "探讨 ERC-7540 批量索取的日志歧义",
+          "分析链上索引器准确匹配请求的解法"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/smart-contracts-immutable-specifications-mutable-implementations/26566",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-27T22:35:09.000Z",
+        "title_en": "Smart Contracts: Immutable Specifications, Mutable Implementations",
+        "title_zh": "ethresear.ch 探讨基于数学证明的智能合约安全升级机制",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "合约架构",
+        "summary": "文章探讨了如何在保持外部协议信任保障的前提下升级智能合约实现。作者提出合约替换应提供符合固定规范的数学证明，而非仅依赖对升级者的信任，在 AI 编写与优化软件趋势下确保底层不可变约束。",
+        "highlights": [
+          "提出基于固定规范证明的合约升级新模式",
+          "旨在消除对合约升级管理者特权信任的依赖"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/eip-8588-disable-post-quantum-material-registration/30992",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-28T06:34:38.000Z",
+        "title_en": "EIP-8588: Disable Post-Quantum Material Registration",
+        "title_zh": "以太坊社区提出 EIP-8588：禁用后量子材料注册",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP提案",
+        "summary": "Ethereum Magicians 论坛发布了 EIP-8588（禁用后量子材料注册）的初始草案讨论帖。该提案聚焦于以太坊协议层面对后量子密码学准备路线的调整，针对后量子材料的注册机制提出限制与禁用规范。",
+        "highlights": [
+          "EIP-8588 初始草案提交社区讨论",
+          "涉及以太坊后量子密码学材料注册机制调整"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/verifying-falcon-signed-validator-headers-on-ethereum-and-base-with-a-custom-stark-verifier-design-gas-measurements-recursive-follow-up-and-staged-l2-rollout/26565",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-27T22:01:07.000Z",
+        "title_en": "Verifying Falcon-signed validator headers on Ethereum and Base with a custom STARK verifier: design, gas measurements, recursive follow-up and staged L2 rollout",
+        "title_zh": "基于 STARK 验证器在以太坊与 Base 上验证 Falcon 后量子签名",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "后量子密码学",
+        "summary": "研究人员提出一种基于自定义 STARK 验证器的后量子无信任跨链桥设计，可在以太坊和 Base 上验证由 Falcon-512 晶格签名签名的区块头。该方案无需依赖额外委员会或多签，能在 EVM 上高效验证验证者签名状态，并提供了 Gas 消耗测量与递归扩展规划。",
+        "highlights": [
+          "基于 Falcon-512 晶格签名与自定义 STARK 实现后量子跨链",
+          "无需依赖链外委员会或多签，直接在 EVM 上验证区块头"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/sponsored-eip-7702-stealth-sweeps-with-an-optional-groth16-proof-of-innocence/26561",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-27T18:41:35.000Z",
+        "title_en": "Sponsored EIP-7702 stealth sweeps with an optional Groth16 Proof of Innocence",
+        "title_zh": "结合 EIP-7702 与 Groth16 无辜证明的隐蔽地址代币划转方案",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "隐私与账户抽象",
+        "summary": "针对 ERC-5564 隐蔽地址缺乏 ETH 支付 Gas 而易泄漏主身份的问题，研究人员提出 StealthSweepPOI7702 方案。该方案结合 EIP-7702 代付 Gas 机制与 Groth16 零知识「无辜证明」，使用户能在不透露真实身份及资金来源的前提下完成隐私资金划转与合规验证。",
+        "highlights": [
+          "利用 EIP-7702 代付 Gas 避免隐蔽地址暴露主身份",
+          "结合 Groth16 零知识证明提供不泄漏隐私的关联集合合规证明"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-28T09:51:23.000Z",
+        "title_en": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
+        "title_zh": "韩国金融部门针对金融与加密领域公布后量子密码学计划",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管动态",
+        "summary": "韩国金融服务委员会（FSC）计划成立公私联合咨询机构，推动后量子密码学（PQC）在金融与加密货币领域的应用，拟制定全行业安全技术路线图与行业指导方针。",
+        "highlights": [
+          "韩国 FSC 布局后量子密码学防线",
+          "拟制定金融与加密行业技术路线图"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/tokens/metis-plans-automatic-1-1-conversion-for-regular-wallets",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-28T13:44:33.000Z",
+        "title_en": "Metis Plans Automatic 1:1 Conversion for Regular Wallets",
+        "title_zh": "Metis 计划在主网升级中为普通钱包自动进行 1:1 代币转换",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "协议升级",
+        "summary": "Metis 宣布计划在后续升级中为普通钱包自动完成 1:1 代币转换，而合格智能合约将继续使用 WrappedMetis。官方提醒 DeFi 项目方提前测试原生余额兼容性。",
+        "highlights": [
+          "普通钱包将实现 1:1 自动代币转换",
+          "提醒 DeFi 团队提早测试逻辑兼容"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/defi/ethena-adds-usat-as-a-usde-backing-and-redemption-asset",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-28T13:37:34.000Z",
+        "title_en": "Ethena Adds USAT as a USDe Backing and Redemption Asset",
+        "title_zh": "Ethena 拟引入 USAT 作为 USDe 储备支撑与兑换资产",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "稳定币动态",
+        "summary": "Ethena 风险委员会建议将新增的 USAT 储备上限暂定为 1 亿美元。因考虑到二级市场交易流动性较薄且大额兑换需依赖 Anchorage Digital Bank，故做出额度限制。",
+        "highlights": [
+          "USAT 被纳入 USDe 储备资产体系",
+          "初期上限设为 1 亿美元以控制风险"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-28T02:09:09.000Z",
+        "title_en": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
+        "title_zh": "以色列军官因利用军事情报在 Polymarket 下注被起诉",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "预测市场",
+        "summary": "一名以色列军官因涉嫌利用机密军事情报在预测市场 Polymarket 上进行内幕交易被检方起诉。调查显示，该军官不仅押注针对伊朗的行动，还在官方向公众发布警报前 23 分钟押注了也门空袭事件。",
+        "highlights": [
+          "以色列军官涉嫌利用军事情报在 Polymarket 下注获利",
+          "在官方预警前 23 分钟下注也门空袭事件"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-28T09:45:58.000Z",
+        "title_en": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
+        "title_zh": "野村证券拟因盈利低下向 Marex 出售加密子公司 Laser Digital",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "机构动态",
+        "summary": "由于加密业务盈利水平不及预期，日本金融巨头野村证券（Nomura）计划将其加密子公司 Laser Digital 出售给英国公司 Marex。出售完成后，野村预计将通过与 Marex 合作的形式继续参与加密业务。",
+        "highlights": [
+          "野村证券拟出售盈利低下的加密子公司 Laser Digital",
+          "交易后将通过与买方 Marex 合作继续覆盖加密市场"
+        ]
+      }
+    ],
+    "filtered_items": [
+      {
+        "url": "https://ethereum-magicians.org/t/all-core-devs-testing-acdt-110-jan-4-2027/30998",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-28T15:59:43.000Z",
+        "title_en": "All Core Devs - Testing (ACDT) #110, Jan 4, 2027",
+        "title_zh": "All Core Devs - Testing (ACDT) #110, Jan 4, 2027",
+        "keep": false,
+        "section": "安全与协议研究",
+        "topic": "快讯",
+        "summary": "Agenda TBD Meeting Time: Monday, January 04, 2027 at 14:00 UTC (90 minutes) GitHub Issue 1 post - 1 participant Read full topic",
+        "highlights": [],
+        "discard_reason": "常规以太坊核心开发者测试会议议程占位帖，无实质技术内容。"
+      },
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-28T15:58:28.000Z",
+        "title_en": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
+        "title_zh": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Strategy and Strive take different approaches to deploying capital as both sell more common stock.",
+        "highlights": [],
+        "discard_reason": "涉及公司股票回购与日常买币资金操作，缺乏链上技术或安全价值。"
+      },
+      {
+        "url": "https://thedefiant.io/frontier/regulation/pentagon-decides-to-drop-cxmt-from-chinese-military-list",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-28T14:13:51.000Z",
+        "title_en": "Pentagon Decides to Drop CXMT From Chinese Military List",
+        "title_zh": "Pentagon Decides to Drop CXMT From Chinese Military List",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "The delisting will lift a Pentagon procurement barrier once it takes effect. It does not change Commerce export controls or a separate law that restricts certain federal purchases involving CXMT chips starting in December 2027.",
+        "highlights": [],
+        "discard_reason": "传统芯片制造企业相关的地缘政治监管新闻，不属于 Web3 领域。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-29T00:14:47.911Z"
+  }
+}
