@@ -1,0 +1,589 @@
+{
+  "date": "2026-12-30",
+  "model": "openai-gemini-3.6-flash",
+  "generated_at": "2026-12-30T00:07:59.343Z",
+  "arxiv": {
+    "date": "2026-12-30",
+    "query_date": "2026-12-29",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "total_fetched": 10,
+    "kept_count": 6,
+    "filtered_count": 4,
+    "papers": [
+      {
+        "url": "https://arxiv.org/abs/2612.40408",
+        "arxiv_id": "2612.40408",
+        "pdf_url": "https://arxiv.org/pdf/2612.40408",
+        "title_en": "Demystifying Blockchain Application Attacks",
+        "title_zh": "解密区块链应用层攻击：基于 2050 起安全事件的链上全链路实证研究",
+        "authors": [
+          "Rui Xi",
+          "Zehua Wang",
+          "Karthik Pattabiraman"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-12-28T00:00:00.000Z",
+        "version": "v2",
+        "is_update": true,
+        "created_date": "2026-12-24",
+        "updated_date": "2026-12-28",
+        "keep": true,
+        "topic": "Web3应用层攻击全景实证",
+        "summary": "针对现有区块链安全研究中漏洞分析与资金流向孤立的问题，构建了涵盖 2050 起安全事件、累计损失超 110 亿美元的综合数据集，首次打通漏洞类型、攻击执行、资金去向及社交早警全链路。研究发现攻击重心已转向业务逻辑和访问控制缺陷；社交早警中位延迟为 4.39 小时，且 Tornado Cash 仍为最主要洗钱渠道。",
+        "highlights": [
+          "构建首个贯穿漏洞、资金流与公开报告的 2050 起 Web3 攻击数据集",
+          "揭示攻击重心已转向业务逻辑缺陷，社交早警中位延迟达 4.39 小时"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.35851",
+        "arxiv_id": "2611.35851",
+        "pdf_url": "https://arxiv.org/pdf/2611.35851",
+        "title_en": "Slow Cleanup, Fast Extraction: Persistent Permissions and Fund Activity during Recovery from Ethereum Authorization Incidents",
+        "title_zh": "慢清理与快提现：以太坊授权事件恢复中的持久权限与资金活动研究",
+        "authors": [
+          "Zhang Sheng",
+          "Yiran Huang",
+          "Shen Wang",
+          "Shengchen Duan",
+          "Shengrong Zhu",
+          "Benrui Chen",
+          "Qinlong Qiu",
+          "Dan Wang",
+          "Daoyuan Wu"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-12-27T00:00:00.000Z",
+        "version": "v2",
+        "is_update": true,
+        "created_date": "2026-11-26",
+        "updated_date": "2026-12-27",
+        "keep": true,
+        "topic": "以太坊授权漏洞实证与恢复",
+        "summary": "针对以太坊攻击后用户授权（Approval）无法自动撤销的暴露面风险，建立了基于授权生命周期的形式化恢复模型。通过对 6 起重大以太坊攻击事件及 Dexible、Multichain 等案例的链上交易与代码重构，揭示了“零余额不等于安全”及常规检查易误判已修复入口等事实，提出了 6 字段可验证修复记录与安全退出规则。",
+        "highlights": [
+          "揭示以太坊攻击后撤销授权滞后导致二次盗刷的机制与实证规律",
+          "提出包含 6 字段的可验证修复记录与决策时安全退出评估规则"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.43375",
+        "arxiv_id": "2612.43375",
+        "pdf_url": "https://arxiv.org/pdf/2612.43375",
+        "title_en": "Inside Job: Stake Concentration and Validator-Associated Extraction on Solana",
+        "title_zh": "监守自盗：Solana 链上权益集中度与验证者关联夹心攻击实证研究",
+        "authors": [
+          "Yujing Chen",
+          "Zhiyuan Wan",
+          "Difan Xie",
+          "Xiaohu Yang"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-12-27T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-27",
+        "updated_date": "2026-12-27",
+        "comment": "19 pages. Accepted to NDSS Symposium 2027",
+        "keep": true,
+        "topic": "Solana验证者特权与MEV实证",
+        "summary": "针对 Solana 高吞吐架构下验证者特权滥用问题，基于 2150 万个区块、10 亿次 Jito 交易捆绑及 60 万次夹心攻击数据进行了深度实证。研究发现由于跨实体共同控制，单验证者指标严重低估了权益集中度；同时证实部分验证者在其出块窗口内存在显著提升的 MEV 夹心攻击与自营资金流行为，揭示了验证者特权的经济抽取风险。",
+        "highlights": [
+          "基于 2150 万个 Solana 区块与 60 万次夹心攻击揭示权益集中度低估",
+          "首次证实 Solana 验证者利用出块窗口特权实施自营夹心抽取"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.44375",
+        "arxiv_id": "2612.44375",
+        "pdf_url": "https://arxiv.org/pdf/2612.44375",
+        "title_en": "Grant Once, Revoke Everywhere: Cross-Application AI Agent Authorization via On-Chain Credentials",
+        "title_zh": "一次授权全域撤销：基于链上凭证的跨应用 AI Agent 动态授权体系",
+        "authors": [
+          "Ko Fujimura"
+        ],
+        "categories": [
+          "cs.CR",
+          "cs.AI",
+          "cs.MA"
+        ],
+        "published_at": "2026-12-28T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-28",
+        "updated_date": "2026-12-28",
+        "comment": "6 pages, 1 figure, 5 tables. Presented at the 2026 IEEE International Conference on Agentic AI (ICA 2026), Kumamoto, Japan",
+        "keep": true,
+        "topic": "链上凭证与AI Agent授权",
+        "summary": "针对自主 AI Agent 跨工具授权分散且难以统一撤销的安全痛点，提出一种基于链上不可转让代币（SBT）凭证的去中心化授权架构。委托人通过铸造链上代币赋予 Agent 权限，并通过销毁代币实现“一键全域撤销”，无需目标系统协作。实验表明本地网关接入中位延迟仅 1.5 ms，测试网延迟 46 ms，有效解决了中途授权失效与权限残留问题。",
+        "highlights": [
+          "提出基于链上代币凭证的 AI Agent 跨应用统一授权与撤销机制",
+          "实现销毁代币即时全域撤销权限，本地接入中位延迟低至 1.5 ms"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.44604",
+        "arxiv_id": "2612.44604",
+        "pdf_url": "https://arxiv.org/pdf/2612.44604",
+        "title_en": "One Test is Enough: Blockchain-Enabled Trustworthy Distributed Computing",
+        "title_zh": "基于区块链与随机抽样验证的可信分布式计算框架",
+        "authors": [
+          "Yuwei Le",
+          "Xintong Ling",
+          "Kun Huang",
+          "Xiaoyang Zhou",
+          "Guilu Wu",
+          "Jiaheng Wang",
+          "Yongming Huang"
+        ],
+        "categories": [
+          "cs.DC"
+        ],
+        "published_at": "2026-12-28T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-28",
+        "updated_date": "2026-12-28",
+        "keep": true,
+        "topic": "可信去中心化计算",
+        "summary": "针对去中心化环境下分布式计算节点不可信的问题，提出一种结合区块链智能合约的随机抽样验证框架。客户将计算任务委托给远程节点，仅验证随机抽样的极小部分输出，智能合约根据抽样结果自动执行支付、退款与惩罚。通过将客户与节点的交互建模为 Stackelberg 博弈并求解纳什均衡，证明在特定激励机制下「单次测试」即可威慑违规行为并保障计算可信性。",
+        "highlights": [
+          "提出基于智能合约与随机抽检的去中心化计算验证框架",
+          "构建 Stackelberg 博弈，证明单次测试即可保证计算可信",
+          "显著降低验证开销的同时实现了自动化的链上惩罚与支付"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.45046",
+        "arxiv_id": "2612.45046",
+        "pdf_url": "https://arxiv.org/pdf/2612.45046",
+        "title_en": "SoK: Economics for Decentralization",
+        "title_zh": "去中心化经济学 SoK：区块链市场、数据市场与去中心化 AI 的机制设计",
+        "authors": [
+          "Zishuo Zhao"
+        ],
+        "categories": [
+          "cs.GT",
+          "cs.AI",
+          "cs.CR",
+          "cs.DC",
+          "econ.TH"
+        ],
+        "published_at": "2026-12-28T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-28",
+        "updated_date": "2026-12-28",
+        "keep": true,
+        "topic": "去中心化经济学",
+        "summary": "基于组织经济学与机制设计理论，系统化梳理去中心化系统中知识分布、行动激励与控制权分配之间的内在张力。针对区块链市场，揭示了即使提议权去中心化，订单流（Order Flow）接入权仍会导致出块构建集中的经济逻辑；同时分析了数据到达顺序对 AI 模型贡献归因以及计算挑战权市场有效性的影响，为去中心化机制设计提供了评估框架。",
+        "highlights": [
+          "从组织经济学视角解析去中心化控制权与知识获取的内在矛盾",
+          "揭示订单流接入权导致区块链出块构建集中的经济学根源",
+          "剖析去中心化 AI 数据市场与计算挑战市场的博弈机制"
+        ]
+      }
+    ],
+    "filtered_papers": [
+      {
+        "url": "https://arxiv.org/abs/2612.31308",
+        "arxiv_id": "2612.31308",
+        "pdf_url": "https://arxiv.org/pdf/2612.31308",
+        "title_en": "IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication",
+        "title_zh": "IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication",
+        "authors": [
+          "Swagatika Sahoo",
+          "Hamidreza Fereidouni",
+          "Abdelhakim Senhaji Hafid"
+        ],
+        "categories": [
+          "cs.CR",
+          "cs.LG"
+        ],
+        "published_at": "2026-12-18T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-18",
+        "updated_date": "2026-12-18",
+        "keep": false,
+        "topic": "其他",
+        "summary": "The rapid growth of Internet of Things (IoT) devices calls for authentication that is private, scalable and decentralized at the same time. Current frameworks often rely on centralized trust, disclose user data, or incur high computation and communication over",
+        "highlights": [],
+        "discard_reason": "属于物联网跨界应用，重点为身份认证与加密，缺乏区块链核心技术突破。"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.44320",
+        "arxiv_id": "2612.44320",
+        "pdf_url": "https://arxiv.org/pdf/2612.44320",
+        "title_en": "DyG-LA: Dynamic Graph Learning via Linear Attention and Recurrent Matrix States",
+        "title_zh": "DyG-LA: Dynamic Graph Learning via Linear Attention and Recurrent Matrix States",
+        "authors": [
+          "Hayatullah Hassanpour",
+          "Josue Obregon"
+        ],
+        "categories": [
+          "cs.LG"
+        ],
+        "published_at": "2026-12-28T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-28",
+        "updated_date": "2026-12-28",
+        "comment": "27 pages, 4 figures, 14 tables. Code: https://github.com/hayat711/DyG-LA",
+        "keep": false,
+        "topic": "其他",
+        "summary": "Continuous-time dynamic graphs (CTDGs) represent interactions as timestamped events, as in social, e-learning, and decentralized finance (DeFi) networks. Existing models trade sequence cost against memory capacity: Transformer encoders become expensive on long",
+        "highlights": [],
+        "discard_reason": "本质为动态图神经网络算法研究，DeFi仅为测试集，无区块链系统贡献。"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.44401",
+        "arxiv_id": "2612.44401",
+        "pdf_url": "https://arxiv.org/pdf/2612.44401",
+        "title_en": "Strategic Interventions in Metric-Based Voting",
+        "title_zh": "Strategic Interventions in Metric-Based Voting",
+        "authors": [
+          "Eyal Briman",
+          "Bin sun",
+          "Nimrod Talmon"
+        ],
+        "categories": [
+          "cs.GT",
+          "cs.MA"
+        ],
+        "published_at": "2026-12-28T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-28",
+        "updated_date": "2026-12-28",
+        "keep": false,
+        "topic": "其他",
+        "summary": "Metric-based voting allows a group of agents to evaluate projects by reporting how much importance they assign to different metrics. The reports are aggregated into metric weights, which are then combined with the projects' metric values to determine their sco",
+        "highlights": [],
+        "discard_reason": "属于计算社会选择理论研究，区块链仅为应用背景，缺乏区块链技术贡献。"
+      },
+      {
+        "url": "https://arxiv.org/abs/2505.18892",
+        "arxiv_id": "2505.18892",
+        "pdf_url": "https://arxiv.org/pdf/2505.18892",
+        "title_en": "Climate Implications of Diffusion-based Generative Visual AI Systems and their Mass Adoption",
+        "title_zh": "Climate Implications of Diffusion-based Generative Visual AI Systems and their Mass Adoption",
+        "authors": [
+          "Vanessa Utz",
+          "Steve DiPaola"
+        ],
+        "categories": [
+          "cs.CY",
+          "cs.AI"
+        ],
+        "published_at": "2025-05-24T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2025-05-24",
+        "updated_date": "2025-05-24",
+        "comment": "International Conference on Computational Creativity",
+        "journal_ref": "Utz, V., & DiPaola, S. (2023). Climate implications of diffusion-based generative visual AI systems and their mass adoption. Proceedings of the 14th International Conference on Computational Creativity, 264-272",
+        "keep": false,
+        "topic": "其他",
+        "summary": "Climate implications of rapidly developing digital technologies, such as blockchains and the associated crypto mining and NFT minting, have been well documented and their massive GPU energy use has been identified as a cause for concern. However, we postulate ",
+        "highlights": [],
+        "discard_reason": "仅以区块链为背景对比，主旨为生成式AI能耗，缺乏区块链核心贡献。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-30T00:07:03.072Z"
+  },
+  "venues": {
+    "date": "2026-12-30",
+    "query_date": "2026-12-29",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "venue_count": 68,
+    "total_fetched": 0,
+    "kept_count": 0,
+    "filtered_count": 0,
+    "papers": [],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-30T00:07:03.072Z"
+  },
+  "news": {
+    "date": "2026-12-30",
+    "query_date": "2026-12-29",
+    "source_count": 21,
+    "total_fetched": 16,
+    "kept_count": 14,
+    "filtered_count": 2,
+    "items": [
+      {
+        "url": "https://thedefiant.io/news/defi/solana-lender-save-to-shut-down-citing-ai-security-risks",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-29T15:29:32.000Z",
+        "title_en": "Solana Lender Save to Shut Down, Citing AI Security Risks",
+        "title_zh": "Solana 生态借贷协议 Save 因 AI 安全风险宣布关停",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "协议关停",
+        "summary": "Solana 生态借贷协议 Save（原 Solend）出于对 AI 带来的安全风险担忧，宣布将逐步停止运营。官方要求借款人于 2027 年 1 月 12 日前还清债务，前端网站将于 3 月 1 日下线，但用户届时仍可通过链上合约直接提取资产。",
+        "highlights": [
+          "Save 要求借款人在 2027 年前还清债务",
+          "网站 3 月 1 日下线后仍支持链上直接提现"
+        ]
+      },
+      {
+        "url": "https://defillama.com/hacks",
+        "source_name": "DeFiLlama Hacks",
+        "source_group": "安全事件",
+        "published_at": "2026-12-29T00:00:00.000Z",
+        "title_en": "[Hack] Brasil Bitcoin ($6.70M · Tron, Bitcoin, Ethereum, XRPL, Solana, Base, Polygon, BSC)",
+        "title_zh": "巴西加密交易所 Brasil Bitcoin 遭黑客攻击，损失约 670 万美元",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "交易所攻击",
+        "summary": "巴西加密货币交易所 Brasil Bitcoin 遭黑客攻击，涉及 Tron、Bitcoin、Ethereum、XRPL、Solana、Base、Polygon 及 BSC 等多条区块链，估计总损失金额达到 670 万美元。",
+        "highlights": [
+          "损失总计约 670 万美元",
+          "涉及 Tron、BTC、ETH、Solana 等多链"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/policy-bound-mandates-for-autonomous-agents-commitment-backed-spend-caps-payee-bound-allowlists-and-epoch-kill-switches/26575",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-29T13:01:37.000Z",
+        "title_en": "Policy-Bound Mandates for Autonomous Agents: Commitment-Backed Spend Caps, Payee-Bound Allowlists, and Epoch Kill-Switches",
+        "title_zh": "ethresear.ch 提出自主 AI 智能体策略受限支付授权方案",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "智能合约安全",
+        "summary": "针对自主 AI 智能体的链上支付权限管理问题，研究者在 ethresear.ch 上提出一种基于 Vault 的受限授权方案。该方案引入承诺支出上限、收款人白名单、ASP 无辜性检查以及周期撤销机制，能在不公开策略细节的前提下限制 Agent 的资金支出风险。",
+        "highlights": [
+          "引入支出上限、白名单与 ASP 检查",
+          "支持在单一区块内一键撤销所有 Agent 授权"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/blockchains/injective-opens-frontier-its-post-quantum-testnet",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-29T15:45:35.000Z",
+        "title_en": "Injective Opens Frontier, Its Post-Quantum Testnet",
+        "title_zh": "Injective 推出后量子测试网 Frontier 以防范未来量子威胁",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "后量子密码学",
+        "summary": "Injective 启动名为 Frontier 的后量子测试网，允许用户在无需转移资产或平仓的情况下测试更换签名密钥。上线时，所有活跃的 Frontier 验证者均已同时支持两种签名方案，以提升公链防范量子计算攻击的技术储备。",
+        "highlights": [
+          "支持更换签名密钥而无需平仓或转移资产",
+          "上线时所有验证者即兼容双签名方案"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/blockchains/starknet-poll-favors-bitcoin-mining-for-new-chain",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-29T15:30:00.000Z",
+        "title_en": "Starknet Poll Favors Bitcoin Mining for New Chain",
+        "title_zh": "Starknet 社区民意调查倾向采用比特币挖矿作为新链机制",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "共识机制研究",
+        "summary": "Starknet 举行的一项非约束性社区投票显示，多数参与者倾向于允许比特币矿工通过现有算力挖取 STRK 激励并为新链提供算力。该投票不会直接改变当前 Starknet 的交易结算逻辑，但展示了 Layer2 生态探索比特币算力复用的新方向。",
+        "highlights": [
+          "比特币矿工有望通过算力获得 STRK 收益",
+          "该民意调查为非约束性，不影响当前 Starknet 结算"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/eip-8592-frame-scoped-sstore-write-firewall/31016",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-29T08:16:06.000Z",
+        "title_en": "EIP-8592: Frame-Scoped SSTORE Write Firewall",
+        "title_zh": "EIP-8592 提案：引入 SPROTECT 指令实现持久化存储写入防火墙",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP 提案",
+        "summary": "Ethereum Magicians 论坛提出 EIP-8592（SPROTECT），该 Core 操作码可在子调用帧中将当前账户的特定持久化存储槽设为只读。该限制跨越 DELEGATECALL 和重入 CALL 生效，并在当前帧退出时自动失效，用于有效防范重入与未授权状态篡改。",
+        "highlights": [
+          "引入 SPROTECT 操作码防止子调用帧篡改持久化存储",
+          "支持跨 DELEGATECALL 和重入调用建立只读防护"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/two-axis-orthogonal-fenced-high-availability-for-stateful-leanxmss-validators-with-tla-tlc-proof/26574",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-29T08:27:13.000Z",
+        "title_en": "Two-Axis Orthogonal Fenced High Availability for Stateful leanXMSS Validators (with TLA+/TLC Proof)",
+        "title_zh": "以太坊后量子 leanXMSS 验证者高可用架构提案与 TLA+ 证明",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "抗量子共识",
+        "summary": "针对以太坊后量子共识（EIP-8483/EIP-8530/EIP-8558）采用的有状态 leanXMSS 签名机制，研究者提出双轴正交隔离的高可用故障转移方案。该架构通过 TLA+/TLC 形式化验证，避免了主备节点因叶片重用或分裂脑导致被罚押（Slashing）的风险。",
+        "highlights": [
+          "解决后量子 leanXMSS 有状态签名下的验证者罚押风险",
+          "通过 TLA+/TLC 形式化验证主备硬件无缝故障转移"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/new-eip-intent-contracts/31015",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-29T07:36:29.000Z",
+        "title_en": "New EIP: intent contracts",
+        "title_zh": "新 EIP 提案讨论：意图合约架构允许升级代码同时保留不可变规则",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP 提案",
+        "summary": "开发者在 Ethereum Magicians 提出意图合约（Intent Contracts）概念。传统合约绑定静态代码，面临漏洞无法修复或管理员权限过大的两难；新方案拟让协议在每次调用后校验结果是否符合不可变规则，允许代码升级的同时保障核心约束不变。",
+        "highlights": [
+          "提出合约意图约束机制，允许代码升级同时固定不可变规则",
+          "在协议层自动回滚违反核心约束的违规调用"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/intent-based-pq-smart-contracts/26571",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-28T22:26:47.000Z",
+        "title_en": "Intent based pq smart contracts",
+        "title_zh": "ethresear.ch 探讨基于意图与抗量子攻击的智能合约架构",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "协议架构研究",
+        "summary": "ethresear.ch 社区探讨了一种基于意图（Intent-based）的智能合约架构方案。该方案将合约拆分为可变逻辑部分、不可变意图规则部分及管理员角色，旨在仅对意图进行承诺而非代码，从而提升后量子时代的安全性与灵活性。",
+        "highlights": [
+          "拆分合约为可变逻辑与不可变意图规则",
+          "探索后量子时代的安全合约架构"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/regulation/india-says-it-has-no-plan-for-a-full-crypto-exchange-rulebook",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-29T15:28:01.000Z",
+        "title_en": "India Says It Has No Plan for a Full Crypto Exchange Rulebook",
+        "title_zh": "印度政府明确暂无出台全面加密货币交易所监管框架的计划",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管动态",
+        "summary": "印度政府表示目前暂无制定全面加密货币交易所规则手册的计划，但服务印度用户的平台仍须严格遵守反洗钱（AML）法规。同时，印度对加密收益征收的 30% 税率以及 1% 的预扣税（TDS）制度仍将维持不变。",
+        "highlights": [
+          "暂不推出专门交易规则，维持现行 AML 要求",
+          "保留 30% 加密收益税与 1% 预扣税制度"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-29T08:12:31.000Z",
+        "title_en": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
+        "title_zh": "韩国拟放宽金融机构区块链监管并优化流动性提供者限制",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管动态",
+        "summary": "韩国公正交易委员会（FTC）及金融监管部门计划放宽限制，以促进金融机构采用区块链技术。此外，监管层还计划允许流动性提供者（LP）降低在头部加密交易所的集中度，推动市场流动性多元化分布。",
+        "highlights": [
+          "韩国计划放宽金融机构采用区块链技术的监管限制",
+          "拟允许流动性提供者降低在头部交易所的集中度"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-29T04:36:52.000Z",
+        "title_en": "Putin signs law imposing up to five years in prison for illegal crypto mining",
+        "title_zh": "俄罗斯总统签署新规：非法加密挖矿最高可判处 5 年监禁",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管动态",
+        "summary": "俄罗斯总统普京签署法律，将非法加密货币挖矿及运营未注册挖矿基础设施列为刑事犯罪。对于严重违法行为或加重情节，涉案人员将面临最高 5 年的监禁处罚，全面加强对未授权挖矿行为的打击力度。",
+        "highlights": [
+          "俄罗斯将非法加密挖矿及未注册设施运营列入刑法",
+          "情节严重者将面临最高 5 年的有期徒刑"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-29T09:17:57.000Z",
+        "title_en": "Artemis shuts down crypto business following acquisition by Token Terminal",
+        "title_zh": "加密数据分析平台 Artemis 在被 Token Terminal 收购后停止运营",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "基础设施",
+        "summary": "加密数据分析平台 Artemis 联合创始人 Jon Ma 证实，公司在被 Token Terminal 收购后已正式停止加密业务服务，包括关闭 Classic Terminal 和 Artemis Sheets 插件，后续数据整合将移交 Token Terminal。",
+        "highlights": [
+          "Artemis 正式停止加密服务并关闭数据插件",
+          "团队及业务已由 Token Terminal 整合收购"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-28T18:45:16.000Z",
+        "title_en": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
+        "title_zh": "越南颁发首张加密货币交易所牌照，批准 SCEX 运营",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "合规与监管",
+        "summary": "越南官方已正式批准 Sacom Crypto Asset Exchange（SCEX），向其颁发该国首张加密货币交易所牌照，标志着越南加密监管市场正加速形成。",
+        "highlights": [
+          "SCEX 获得越南首张加密交易所牌照",
+          "标志越南合规加密监管框架逐步落地"
+        ]
+      }
+    ],
+    "filtered_items": [
+      {
+        "url": "https://thedefiant.io/frontier/infrastructure/italy-drops-bid-for-eu-backed-ai-data-center-bloomberg",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-29T15:33:47.000Z",
+        "title_en": "Italy Drops Bid for EU-Backed AI Data Center: Bloomberg",
+        "title_zh": "Italy Drops Bid for EU-Backed AI Data Center: Bloomberg",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "The Italian consortium was pursuing a large gigafactory project under an EU program designed to buy AI computing time with public funds.",
+        "highlights": [],
+        "discard_reason": "该条目属于传统 AI 数据中心与公共采购政策，与 Web3 或区块链无直接关系。"
+      },
+      {
+        "url": "https://a16zfrontier.com/posts/article/power-myth-unix-gilgamesh/",
+        "source_name": "a16z Crypto",
+        "source_group": "协议研究",
+        "published_at": "2026-12-28T20:09:28.000Z",
+        "title_en": "The power of myth: Unix as our Gilgamesh",
+        "title_zh": "The power of myth: Unix as our Gilgamesh",
+        "keep": false,
+        "section": "安全与协议研究",
+        "topic": "快讯",
+        "summary": "Unix has been compared to the ancient Epic of Gilgamesh, but that actually undervalues Unix’s sheer antiquity.",
+        "highlights": [],
+        "discard_reason": "属于偏离 Web3 与区块链主题的技术文化随笔，缺乏实际加密技术或安全信息量。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-30T00:07:59.343Z"
+  }
+}
