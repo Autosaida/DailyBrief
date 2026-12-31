@@ -1,0 +1,459 @@
+{
+  "date": "2026-12-31",
+  "model": "openai-gemini-3.6-flash",
+  "generated_at": "2026-12-31T00:06:24.933Z",
+  "arxiv": {
+    "date": "2026-12-31",
+    "query_date": "2026-12-30",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "total_fetched": 4,
+    "kept_count": 4,
+    "filtered_count": 0,
+    "papers": [
+      {
+        "url": "https://arxiv.org/abs/2612.47003",
+        "arxiv_id": "2612.47003",
+        "pdf_url": "https://arxiv.org/pdf/2612.47003",
+        "title_en": "Parallel Jellyfish Merkle Tree Construction and Storage for Blockchain State Commitment",
+        "title_zh": "用于区块链状态承诺的并行 Jellyfish Merkle 树构建与存储",
+        "authors": [
+          "Parwat Singh Anjana",
+          "Rohit Kapoor"
+        ],
+        "categories": [
+          "cs.DC",
+          "cs.CR",
+          "cs.DB"
+        ],
+        "published_at": "2026-12-29T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-29",
+        "updated_date": "2026-12-29",
+        "comment": "28 pages, 10 figures, 7 tables, 6 algorithms",
+        "keep": true,
+        "topic": "区块链状态承诺优化",
+        "summary": "该研究揭示了在主网区块重放中，状态 Merkle 化构建已取代交易执行成为区块生产的核心瓶颈。针对 Reth 引擎构建 MPT 耗时占区块处理 65% 的问题，提出并行 Jellyfish Merkle 树（pJMT）方案。pJMT 动态将树拆分至设定深度并并行化处理批量更新，同时采用单陈旧节点列表记录替换版本并跨 16 个分片数据库存储。在 2.5 万 Ethereum 主网区块测试中，其构建根节点速度比 Reth 顺序 MPT 快 41.1 倍，端到端区块耗时缩短 3.18 倍。",
+        "highlights": [
+          "揭示状态 Merkle 化占 Ethereum 区块处理高达 65% 耗时的瓶颈",
+          "提出 pJMT 实现深度拆分并行构建与 16 分片数据库存储",
+          "根构建速度达顺序 MPT 的 41.1 倍，端到端耗时缩短 3.18 倍"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.46232",
+        "arxiv_id": "2612.46232",
+        "pdf_url": "https://arxiv.org/pdf/2612.46232",
+        "title_en": "TS-HotIndex: Time-Series-Aware Predictive Query Indexing for Blockchain Data Retrieval",
+        "title_zh": "TS-HotIndex：面向区块链数据检索的时序感知预测查询索引",
+        "authors": [
+          "Chenchen Yan",
+          "Junchang Xin",
+          "Yusen Mao",
+          "Zhiqiong Wang"
+        ],
+        "categories": [
+          "cs.DB"
+        ],
+        "published_at": "2026-12-29T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-29",
+        "updated_date": "2026-12-29",
+        "keep": true,
+        "topic": "区块链数据检索索引",
+        "summary": "针对传统区块链检索方案难以应对周期性需求和热点迁移的问题，提出时序感知预测查询索引框架 TS-HotIndex。该框架将分片级访问日志归纳为五个可解释的时间因子，预测下一时段分片热点并构建绑定存储位置与验证引用的两级索引。查询先经由时间热点桶预检索，并结合 Merkle 验证承诺保障正确性。实验表明，相较于静态可验证索引，TS-HotIndex 将查询延迟降低 18.2%，吞吐量提升 22.3%，且在热点迁移场景下延迟降低 21.1%。",
+        "highlights": [
+          "提出结合时序因子预测分片热点的两级可验证索引框架",
+          "在热点迁移场景下查询延迟显著降低 21.1%",
+          "提升 22.3% 吞吐量且仅需 412 字节生成证明"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.46375",
+        "arxiv_id": "2612.46375",
+        "pdf_url": "https://arxiv.org/pdf/2612.46375",
+        "title_en": "HotBC: A Data Hotness-Aware Blockchain Storage Mechanism through Off-Chain Offloading",
+        "title_zh": "HotBC：基于链下卸载的数据热度感知区块链存储机制",
+        "authors": [
+          "Chenchen Yan",
+          "Zhongming Yao",
+          "Zhiqiong Wang",
+          "Kun Hao",
+          "Yusen Mao",
+          "Yushuai Li",
+          "Tianyi Li",
+          "Junchang Xin"
+        ],
+        "categories": [
+          "cs.DB",
+          "cs.CR"
+        ],
+        "published_at": "2026-12-29T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-29",
+        "updated_date": "2026-12-29",
+        "keep": true,
+        "topic": "区块链数据存储优化",
+        "summary": "纠删码分片虽能缓解区块链全副本存储压力，但仍面临节点解码计算重与缺乏热度调度的顺序访问低效难题。为此提出链下卸载与热度感知存储机制 HotBC。该机制将数据在链上分片，同时将解码与验证开销卸载至链下，在保障数据完整性的同时降低存储与检索延迟；同时引入热度感知分片机制，动态管理分片的副本数量与放置策略。实验表明，HotBC 在读写延迟、系统吞吐量及存储利用率方面均优于现有最先进方案。",
+        "highlights": [
+          "结合链下卸载将分片解码与验证计算移至链下",
+          "提出热度感知分片机制实现动态副本管理与放置",
+          "显著降低存储开销并提升数据读写吞吐量与检索性能"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2608.22645",
+        "arxiv_id": "2608.22645",
+        "pdf_url": "https://arxiv.org/pdf/2608.22645",
+        "title_en": "Obscura-PQ: Security Analysis and On-Chain Verification of a Lattice-Based Linkable Ring Signature on the Algorand Blockchain",
+        "title_zh": "Obscura-PQ：Algorand 区块链上基于格的可链接环签名安全分析与链上验证",
+        "authors": [
+          "Navid Azimi"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-12-29T00:00:00.000Z",
+        "version": "v2",
+        "is_update": true,
+        "created_date": "2026-08-23",
+        "updated_date": "2026-12-29",
+        "keep": true,
+        "topic": "抗量子链上隐私验证",
+        "summary": "公链隐私协议依赖离散对数假设，易遭受抗量子后向分析。针对链上虚拟机算力限制，研究基于格的可链接环签名链上验证的可行性。提出 Obscura-PQ 协议，结合 Module-SIS 铸币承诺、Ring-LWE 序列号及 AOS 式挑战链，并在随机预言机模型下证明了序列号健全性、不可伪造性与匿名性。针对 Algorand 虚拟机设计不完全 NTT 评估与可恢复阶段状态机以分步验证。测试网测量显示，环大小为 1 至 10 时提款耗时 3.6 至 34.2 分钟。",
+        "highlights": [
+          "提出首个在 Algorand 虚拟机上实现的格基后量子可链接环签名",
+          "采用不完全 NTT 与可恢复阶段状态机突破链上算力约束",
+          "在古典随机预言机模型下给出完整的安全性与参数界限证明"
+        ]
+      }
+    ],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-31T00:04:55.429Z"
+  },
+  "venues": {
+    "date": "2026-12-31",
+    "query_date": "2026-12-30",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "venue_count": 68,
+    "total_fetched": 0,
+    "kept_count": 0,
+    "filtered_count": 0,
+    "papers": [],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-31T00:04:55.430Z"
+  },
+  "news": {
+    "date": "2026-12-31",
+    "query_date": "2026-12-30",
+    "source_count": 21,
+    "total_fetched": 19,
+    "kept_count": 13,
+    "filtered_count": 6,
+    "items": [
+      {
+        "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-30T09:01:02.000Z",
+        "title_en": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
+        "title_zh": "DefiLlama：2026 年加密领域黑客盗取金额达 90 亿美元创历史新高",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "安全报告",
+        "summary": "据 DefiLlama 统计，2026 年加密领域因黑客攻击造成的损失资金达 90 亿美元，较 2025 年激增逾三倍。数据显示，损失主要源于私钥管理漏洞、基础设施缺陷与流程失控，而非单一的智能合约漏洞。",
+        "highlights": [
+          "2026 年黑客损失达 90 亿美元，同比翻三倍以上",
+          "私钥管理与基础设施问题成为最主要失控风险"
+        ]
+      },
+      {
+        "url": "https://defillama.com/hacks",
+        "source_name": "DeFiLlama Hacks",
+        "source_group": "安全事件",
+        "published_at": "2026-12-30T00:00:00.000Z",
+        "title_en": "[Hack] Bittensor ($12.36M · Bittensor)",
+        "title_zh": "Bittensor 链遭遇签名验证漏洞攻击，损失达 1236 万美元",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "链上攻击",
+        "summary": "据 DeFiLlama Hacks 监测，去中心化 AI 网络 Bittensor 链遭遇 Input Validation 及签名验证缺陷攻击，涉案损失达 1236 万美元，目标类型为区块链底层。攻击者利用了链上签名验证逻辑缺陷实施资金盗取。",
+        "highlights": [
+          "Bittensor 链因签名验证缺陷损失 1236 万美元"
+        ]
+      },
+      {
+        "url": "https://slowmist.medium.com/critical-cvss-10-0-vulnerability-discovered-in-bytedances-open-source-ai-tool-dfaef71cac8e?source=rss-4ceeedda40e8------2",
+        "source_name": "SlowMist 慢雾",
+        "source_group": "安全机构",
+        "published_at": "2026-12-30T06:59:04.000Z",
+        "title_en": "Critical CVSS 10.0 Vulnerability Discovered in ByteDance’s Open-Source AI Tool",
+        "title_zh": "慢雾披露字节跳动开源 AI 工具存在 CVSS 10.0 极危漏洞",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "漏洞披露",
+        "summary": "慢雾（SlowMist）安全团队发布报告，披露字节跳动旗下某开源 AI 工具中存在 CVSS 评分达 10.0 的最高级别严重漏洞。该漏洞可能导致供应链与系统风险，提醒 Web3 与 AI 生态开发者及基础设施维护者及时修复。",
+        "highlights": [
+          "慢雾披露字节开源 AI 工具存在 CVSS 10.0 漏洞"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-30T15:40:48.000Z",
+        "title_en": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
+        "title_zh": "以太坊研究员提出 AI 辅助椭圆曲线密码分析新方法",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "密码学研究",
+        "summary": "以太坊研究员 Antonio Sanso 及其团队开发出一种 AI 辅助的密码分析新方案，在破解 P-521 椭圆曲线方面的表现已超越标准攻击手段。团队目前正在对广泛应用的 P-256 椭圆曲线开展进一步分析研究，但尚未公开具体技术细节。",
+        "highlights": [
+          "AI 辅助密码分析攻克 P-521 椭圆曲线",
+          "P-256 曲线相关分析研究仍在进行中"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/erc-8596-conservation-of-authority-migration-gate/31037",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-30T14:04:16.000Z",
+        "title_en": "ERC-8596: Conservation of Authority Migration Gate",
+        "title_zh": "ERC-8596：针对智能合约账户密钥变更的权限守卫标准提案",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP 提案",
+        "summary": "ERC-8596 提出了智能合约账户在更换签署策略时的接口标准。在安装新策略前，该接口能对比新旧策略下的密钥控制权，防止多签或 DAO 执行器在更换签署者时出现无意间的单人越权风险。",
+        "highlights": [
+          "自动对比新旧策略的密钥权限分布",
+          "防止多签账户变更时引发权限越权风险"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/eip-8595-shake-beacon-block-root-in-the-evm/31036",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-30T12:45:07.000Z",
+        "title_en": "EIP-8595: SHAKE Beacon Block Root in the EVM",
+        "title_zh": "EIP-8595：拟在 EVM 中引入 SHAKE 信标块根以防证明失效",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP 提案",
+        "summary": "EIP-8595 提议在 EVM 中增加对 SHAKE 格式信标块根的支持。随着以太坊信标链未来拟升级至 SHAKE256/320 格式（40字节），现有依赖 EIP-4788（32字节）校验的不可升级合约将面临证明失效和资金冻结风险。",
+        "highlights": [
+          "应对信标链哈希算法升级潜在的兼容性断层",
+          "保护不可升级合约免受信标块根格式变更影响"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/migration-for-independently-generated-non-bip39-never-used-eoas/26580",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-30T11:42:21.000Z",
+        "title_en": "Migration for Independently-Generated Non-BIP39 & Never Used EOAs",
+        "title_zh": "以太坊研究员探讨后量子时代非 BIP39 未使用 EOA 的迁移方案",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "后量子密码学",
+        "summary": "ethresear.ch 最新讨论聚焦于后量子时代下 ECDSA 算法失效后的地址迁移问题。文章探讨了针对独立生成且从未发送过交易的非 BIP39 EOA 地址，是否能通过构建 STARK 证明器等机制将其安全迁移至抗量子地址。",
+        "highlights": [
+          "探讨 ECDSA 失效背景下的抗量子迁移方案",
+          "专注于非 BIP39 且 nonce 为 0 的账户安全性"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/the-3-party-problem/26578",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-30T09:09:29.000Z",
+        "title_en": "The 3 party problem",
+        "title_zh": "三方架构中的合约约束问题：利用机器可校验规则防范 Hook 风险",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "合约安全",
+        "summary": "ethresear.ch 探讨了开放平台（如 Morpho Blue 或 Uniswap v4 Hooks）中由三方代码引入的安全风险。提出平台应发布可由机器校验的规则，由开发者提供代码合规证明，使用户免受转账重入等隐式风险。",
+        "highlights": [
+          "提出基于程序证明的约束校验机制",
+          "解决应用协议对第三方 Hook 的信任安全难题"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/erc-8580-private-account-abstraction/31031",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-30T03:32:56.000Z",
+        "title_en": "ERC-8580: Private Account Abstraction",
+        "title_zh": "ERC-8580 草案：基于私有策略密钥库实现隐私账户抽象",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "隐私账户",
+        "summary": "以太坊论坛提出 ERC-8580 草案，设计了一种私有策略密钥库（Private Policy Keystore）。该方案将授权策略存储于专用合约并结合零知识证明读取，实现控制策略与账户地址的公开解耦，支持智能账户与隐私协议共享策略。",
+        "highlights": [
+          "利用零知识证明将账户控制策略与地址公开解耦"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/erc-8593-accounts-with-rolling-one-time-keys/31026",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-29T21:06:41.000Z",
+        "title_en": "ERC-8593: Accounts with Rolling One-Time Keys",
+        "title_zh": "ERC-8593 草案：提出基于滚动一次性密钥的智能账户标准",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP 提案",
+        "summary": "以太坊论坛讨论了 ERC-8593 草案，旨在为基于哈希的短一次性签名智能账户制定标准。该提案要求每次交易在外部调用前自动滚动安装下一个密钥，即使调用失败也会轮换，防止密钥重用并提供无状态恢复机制。",
+        "highlights": [
+          "规范一次性签名密钥在交易中的自动滚动与更新"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/keystore-breakout-1-december-30-2026/31021",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-29T16:01:01.000Z",
+        "title_en": "Keystore Breakout #1, December 30, 2026",
+        "title_zh": "以太坊研讨会聚焦 EIP-8571 密钥库与 EIP-8141 交互机制",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP 提案",
+        "summary": "Ethereum Magicians 组织研讨会议，重点讨论 EIP-8571 Keystore 提案及其与 EIP-8141 框架默认账户的协同机制。会议议题涵盖 Keystore 优缺点分析、标准规范选择（ERC 或 EIP）、安全与内存池考量，以及验证器 Authenticator 与 Verifier 的关联设计。",
+        "highlights": [
+          "探讨 EIP-8571 与 EIP-8141 提案的协同与设计选择",
+          "评估密钥库机制的安全隐患及对内存池的影响"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/converge/regulation/new-york-adopts-stablecoin-rules-to-align-with-genius-act",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-30T14:51:35.000Z",
+        "title_en": "New York Adopts Stablecoin Rules to Align With GENIUS Act",
+        "title_zh": "纽约州通过稳定币新规以对接 GENIUS 法案",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管动态",
+        "summary": "纽约州正式通过稳定币监管规则，以与联邦 GENIUS 法案保持一致。规则要求现有稳定币发行方须在 180 天内通过反洗钱（AML）和制裁合规计划认证，并在一年内全面符合绝大多数新规监管要求。",
+        "highlights": [
+          "发行方须在 180 天内认证反洗钱与制裁程序",
+          "现有发行方获一年全面合规过渡期"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-29T18:54:26.000Z",
+        "title_en": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
+        "title_zh": "美国法官暂停 CFTC 对单股票永续合约的批准裁决",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管动态",
+        "summary": "针对美国商品期货交易委员会（CFTC）此前批准单股票永续合约的决定，美国法官在 Citadel Securities 等机构联合起诉后裁定 CFTC 行为违法并暂停该批准。该裁决对永续合约衍生品在合规市场的落地产生重大影响。",
+        "highlights": [
+          "法官认定 CFTC 违法并叫停单股票永续合约批准"
+        ]
+      }
+    ],
+    "filtered_items": [
+      {
+        "url": "https://thedefiant.io/converge/tradfi-and-fintech/hong-kong-banks-tap-hkma-for-hk-35-3-billion-overnight",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-30T15:16:40.000Z",
+        "title_en": "Hong Kong Banks Tap HKMA for HK$35.3 Billion Overnight",
+        "title_zh": "香港银行向金管局借款 353 亿港元隔夜资金",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "传统金融",
+        "summary": "The draw was about 23 times the previous one and was reversed the next day. Standard Chartered said its outage delayed interbank payments and may have affected borrowing.",
+        "highlights": [],
+        "discard_reason": "该条涉及传统金融银行隔夜借贷与系统故障，与 Web3 及区块链生态无关。"
+      },
+      {
+        "url": "https://thedefiant.io/frontier/infrastructure/bot-traffic-nearly-doubled-in-cloudflare-s-2026-sample",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-30T15:15:09.000Z",
+        "title_en": "Bot Traffic Nearly Doubled in Cloudflare’s 2026 Sample",
+        "title_zh": "Cloudflare 统计显示自动化机器人流量近乎翻倍",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "通用网络",
+        "summary": "Human requests rose 27% on the same sites from January to late November. Google led Cloudflare’s November ranking of verified bot operators.",
+        "highlights": [],
+        "discard_reason": "该新闻属于 Web2 通用网络流量与 Bot 统计，缺乏区块链或加密生态实质信息。"
+      },
+      {
+        "url": "https://thedefiant.io/news/cefi/kraken-bank-transfer-disruption-persists-in-latin-america",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-30T15:12:03.000Z",
+        "title_en": "Kraken Bank Transfer Disruption Persists in Latin America",
+        "title_zh": "Kraken 在拉丁美洲的银行转账服务持续受阻",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "交易所动态",
+        "summary": "The disruption affects deposits and withdrawals in Brazil, Mexico and Argentina. Kraken says accounts that support Argentine pesos have no backup funding method.",
+        "highlights": [],
+        "discard_reason": "该条涉及交易所区域性法币通道运维故障，缺乏实质性安全或底层技术价值。"
+      },
+      {
+        "url": "https://thedefiant.io/frontier/ai/pickle-tops-2-million-daily-users-in-south-korea-wiseapp-estimates",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-30T14:50:08.000Z",
+        "title_en": "Pickle Tops 2 Million Daily Users in South Korea, Wiseapp Estimates",
+        "title_zh": "韩国 AI 应用 Pickle 日活跃用户数突破 200 万",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "Web2 动态",
+        "summary": "The app, which makes calls and books appointments, drew about 2.6 times as many South Korean mobile users as Meta’s Muse on Dec. 28, Wiseapp estimates show.",
+        "highlights": [],
+        "discard_reason": "该条属于 Web2 应用的用户数据统计，与区块链安全及 Web3 生态无关。"
+      },
+      {
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-30T14:46:11.000Z",
+        "title_en": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
+        "title_zh": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "A Coinbase executive has released his findings on the Bitcoin creator's early mining activity, inviting independent examination of the data.",
+        "highlights": [],
+        "discard_reason": "该快讯探讨中本聪早期挖矿资产推测，缺乏实质性技术、安全或行业影响量。"
+      },
+      {
+        "url": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-30T01:07:39.000Z",
+        "title_en": "Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit",
+        "title_zh": "Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "监管动态",
+        "summary": "A judge denied Kalshi’s motion to dismiss the state’s complaint, which alleges the platform illegally offered sports betting.",
+        "highlights": [],
+        "discard_reason": "该条目涉及非加密预测市场的州诉讼，对区块链生态缺乏实质影响。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2026-12-31T00:06:24.933Z"
+  }
+}
