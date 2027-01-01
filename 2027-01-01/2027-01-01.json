@@ -1,0 +1,496 @@
+{
+  "date": "2027-01-01",
+  "model": "openai-gemini-3.6-flash",
+  "generated_at": "2027-01-01T00:06:05.852Z",
+  "arxiv": {
+    "date": "2027-01-01",
+    "query_date": "2026-12-31",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "total_fetched": 4,
+    "kept_count": 2,
+    "filtered_count": 2,
+    "papers": [
+      {
+        "url": "https://arxiv.org/abs/2605.18990",
+        "arxiv_id": "2605.18990",
+        "pdf_url": "https://arxiv.org/pdf/2605.18990",
+        "title_en": "Concave is the New Linear: Sybil Attacks Collapse Anti-Plutocratic DAO Voting",
+        "title_zh": "凹性即线性：女巫攻击摧毁反财阀DAO投票机制",
+        "authors": [
+          "Austin Bennett",
+          "Preston Vander Vos",
+          "Mira Belenkiy",
+          "Duc V. Le"
+        ],
+        "categories": [
+          "cs.GT",
+          "cs.CR"
+        ],
+        "published_at": "2026-12-29T00:00:00.000Z",
+        "version": "v3",
+        "is_update": true,
+        "created_date": "2026-05-18",
+        "updated_date": "2026-12-29",
+        "keep": true,
+        "topic": "DAO治理安全",
+        "summary": "针对去中心化自治组织（DAO）采用二次方投票（QV）等次线性规则抑制大户统治的问题，证明了在无准入区块链上，任何仅依赖钱包余额的凹性投票规则均无法抵御女巫攻击。研究在包含钱包拆分、交易手续费与最低余额限制的真实摩擦模型下证明，攻击者通过将代币拆分至多钱包，其获得的治理权重渐近线性增长。对ENS、Uniswap、Arbitrum等5个主流DAO的实证重放表明，二次方投票下的女巫放大系数高达1172至4039倍。",
+        "highlights": [
+          "证明无准入链上基于余额的凹性投票规则无法抵御女巫拆分",
+          "重放主流DAO提案发现QV的女巫放大系数高达1172至4039倍"
+        ]
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.35465",
+        "arxiv_id": "2612.35465",
+        "pdf_url": "https://arxiv.org/pdf/2612.35465",
+        "title_en": "Winter Solstice: A Compact Constant-Sum Winternitz One-Time Signature for Quantum-Secure Blockchains",
+        "title_zh": "Winter Solstice：面向抗量子区块链的高效常数和Winternitz一次性签名",
+        "authors": [
+          "Markus Jakobsson",
+          "Chanathip Namprempre",
+          "Keir Finlow-Bates"
+        ],
+        "categories": [
+          "cs.CR",
+          "cs.CY",
+          "cs.ET"
+        ],
+        "published_at": "2026-12-30T00:00:00.000Z",
+        "version": "v2",
+        "is_update": true,
+        "created_date": "2026-12-21",
+        "updated_date": "2026-12-30",
+        "comment": "14 pages, 11 tables",
+        "keep": true,
+        "topic": "抗量子数字签名",
+        "summary": "针对量子计算机威胁下传统公钥签名失效的问题，提出基于Winternitz一次性签名（WOTS）改进的区块链抗量子签名方案Winter Solstice。该方案利用代币转移场景中公钥仅在交易时公开且一次性使用的特性，对哈希输出进行安全截断。在提供足额抗伪造精度的同时，将签名长度大幅压缩至198至227字节，其长度与验证开销接近ECDSA。安全性评估表明，攻击者需耗费超1.42年乃至335年计算量方可破解。",
+        "highlights": [
+          "优化WOTS一次性签名，将抗量子签名长度压缩至198-227字节",
+          "利用链上公钥单次公开机制，使签名与验证效率逼近ECDSA"
+        ]
+      }
+    ],
+    "filtered_papers": [
+      {
+        "url": "https://arxiv.org/abs/2505.01866",
+        "arxiv_id": "2505.01866",
+        "pdf_url": "https://arxiv.org/pdf/2505.01866",
+        "title_en": "PQS-BFL: A Post-Quantum Secure Blockchain-Based Federated Learning Framework",
+        "title_zh": "PQS-BFL: A Post-Quantum Secure Blockchain-Based Federated Learning Framework",
+        "authors": [
+          "Daniel Commey",
+          "Garth V. Crosby"
+        ],
+        "categories": [
+          "cs.CR",
+          "cs.LG"
+        ],
+        "published_at": "2026-12-29T00:00:00.000Z",
+        "version": "v2",
+        "is_update": true,
+        "created_date": "2025-05-03",
+        "updated_date": "2026-12-29",
+        "comment": "12 pages, 6 figures, 4 tables. v2: updated protocol implementation and full-participation deterministic evaluation of Expert Systems with Applications, vol. 312, art. 131449 (2026) under Ethereum Prague (EIP-7623)",
+        "journal_ref": "Expert Systems with Applications, vol. 312, 131449 (2026)",
+        "keep": false,
+        "topic": "其他",
+        "summary": "Federated learning (FL) enables collaborative model training without centralizing raw data, yet classical client authentication schemes such as RSA and ECDSA are vulnerable to quantum attacks. We present PQS-BFL (Post-Quantum Secure Blockchain-Based Federated ",
+        "highlights": [],
+        "discard_reason": "属于联邦学习跨界应用，仅将区块链用于存证，缺乏区块链核心技术创新。"
+      },
+      {
+        "url": "https://arxiv.org/abs/2201.04754",
+        "arxiv_id": "2201.04754",
+        "pdf_url": "https://arxiv.org/pdf/2201.04754",
+        "title_en": "Everything You wanted to Know about Smart Agriculture",
+        "title_zh": "Everything You wanted to Know about Smart Agriculture",
+        "authors": [
+          "Alakananda Mitra",
+          "Sukrutha L. T. Vangipuram",
+          "Anand K. Bapatla",
+          "Venkata K. V. V. Bathalapalli",
+          "Saraju P. Mohanty",
+          "Elias Kougianos",
+          "Chittaranjan Ray"
+        ],
+        "categories": [
+          "cs.CY"
+        ],
+        "published_at": "2022-01-13T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2022-01-13",
+        "updated_date": "2022-01-13",
+        "comment": "45 pages, 27 Figures",
+        "journal_ref": "SN Computer Science 5, 969 (2024)",
+        "keep": false,
+        "topic": "其他",
+        "summary": "The world population is anticipated to increase by close to 2 billion by 2050 causing a rapid escalation of food demand. A recent projection shows that the world is lagging behind accomplishing the \"Zero Hunger\" goal, in spite of some advancements. Socio-econo",
+        "highlights": [],
+        "discard_reason": "本文为智慧农业领域综述，仅泛泛提及区块链技术，对区块链核心无实质贡献。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2027-01-01T00:04:32.560Z"
+  },
+  "venues": {
+    "date": "2027-01-01",
+    "query_date": "2026-12-31",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "venue_count": 68,
+    "total_fetched": 0,
+    "kept_count": 0,
+    "filtered_count": 0,
+    "papers": [],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2027-01-01T00:04:32.560Z"
+  },
+  "news": {
+    "date": "2027-01-01",
+    "query_date": "2026-12-31",
+    "source_count": 21,
+    "total_fetched": 21,
+    "kept_count": 18,
+    "filtered_count": 3,
+    "items": [
+      {
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-31T14:54:45.000Z",
+        "title_en": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
+        "title_zh": "卡巴斯基预警伪装成 VPN 应用的安卓后门程序窃取私钥",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "安全威胁",
+        "summary": "网络安全机构卡巴斯基发现一种伪装成 VPN 应用的安卓后门程序。该恶意软件可获取受害设备权限并直接窃取加密钱包私钥与助记词，研究人员提醒移动端用户注意防范。",
+        "highlights": [
+          "卡巴斯基披露伪装成 VPN 的安卓窃密后门程序"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/regulation/us-says-it-seized-nearly-475m-in-iran-linked-crypto",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-31T15:42:37.000Z",
+        "title_en": "US Says It Seized Nearly $475M in Iran-Linked Crypto",
+        "title_zh": "美国执法部门查获近 4.75 亿美元与伊朗相关加密资产",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "链上追踪",
+        "summary": "美国中央司令部（CENTCOM）宣布查获价值近 4.75 亿美元与伊朗相关的加密货币资产。据悉，相关资金正在按计划分发给超过 1300 名受影响的美军人员、文职承包商及烈属家庭。",
+        "highlights": [
+          "美政府查获近 4.75 亿美元与伊朗相关的加密资产"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-31T14:37:52.000Z",
+        "title_en": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
+        "title_zh": "Bittensor 因未及时部署安全补丁致 22.9 万枚 TAO 被盗",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "漏洞复盘",
+        "summary": "Bittensor 基金会表示，开发者在攻击发生前未及时应用此前已发布的安全补丁，攻击者利用钱包迁移逻辑漏洞实施盗窃，导致 22.9 万枚 TAO 代币被盗。",
+        "highlights": [
+          "黑客利用钱包迁移逻辑漏洞盗取 22.9 万枚 TAO",
+          "开发者未及时部署已知安全补丁导致损失"
+        ]
+      },
+      {
+        "url": "https://slowmist.medium.com/in-depth-analysis-of-the-coinbase-attack-a-new-variant-of-solana-fake-deposit-attacks-takes-87-56m-52b6514109d2?source=rss-4ceeedda40e8------2",
+        "source_name": "SlowMist 慢雾",
+        "source_group": "安全机构",
+        "published_at": "2026-12-31T09:50:40.000Z",
+        "title_en": "In-Depth Analysis of the Coinbase Attack: A New Variant of Solana Fake Deposit Attacks Takes $87.56M",
+        "title_zh": "慢雾深度复盘 Solana 假充值新型变体攻击：窃取 8756 万美元",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "漏洞复盘",
+        "summary": "慢雾（SlowMist）发布针对 Coinbase 相关 Solana 假充值攻击的深度复盘分析。黑客利用 Solana 链上假充值漏洞的新型变体成功绕过风控，导致高达 8756 万美元的资金损失。",
+        "highlights": [
+          "利用 Solana 假充值新型变体漏洞获利 8756 万美元",
+          "慢雾剖析绕过交易所充值风控校验的具体机制"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-31T09:13:35.000Z",
+        "title_en": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
+        "title_zh": "柬埔寨拘留涉嫌参与 12 亿美元比特币洗钱与诈骗的朝籍人员",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "链上犯罪追踪",
+        "summary": "柬埔寨警方拘留了一名朝鲜籍男子，该男子涉嫌参与针对美国和加拿大公民的大型网络诈骗与洗钱犯罪，涉及转账金额高达 12 亿美元的比特币交易。",
+        "highlights": [
+          "涉嫌参与针对美加公民的诈骗及 12 亿美元 BTC 洗钱",
+          "柬埔寨警方成功逮捕涉案朝籍犯罪嫌疑人"
+        ]
+      },
+      {
+        "url": "https://defillama.com/hacks",
+        "source_name": "DeFiLlama Hacks",
+        "source_group": "安全事件",
+        "published_at": "2026-12-31T00:00:00.000Z",
+        "title_en": "[Hack] Liberty Swap ($15.6K · PulseChain)",
+        "title_zh": "PulseChain 上的 Liberty Swap 遭协议逻辑漏洞攻击，损失 1.56 万美元",
+        "keep": true,
+        "section": "安全事件与情报",
+        "topic": "链上攻击",
+        "summary": "DeFi 协议 Liberty Swap 在 PulseChain 上遭受 Protocol Logic 逻辑漏洞攻击，主要原因为缺乏滑点检查（Missing Slippage Check），造成约 1.56 万美元损失。",
+        "highlights": [
+          "因缺少滑点检查遭协议逻辑漏洞攻击",
+          "损失金额约 1.56 万美元"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/blockchains/ethereum-plans-to-retire-legacy-0x00-staking-credentials",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-31T15:47:36.000Z",
+        "title_en": "Ethereum Plans to Retire Legacy 0x00 Staking Credentials",
+        "title_zh": "以太坊计划逐步废除旧版 0x00 质押提取凭证类型",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "协议升级",
+        "summary": "以太坊开发者计划废除旧版 0x00 质押提取凭证。在后续升级生效后，使用 0x00 凭证建立的新验证者存款将无法找回；现存 0x00 验证者必须在 Izar 升级前完成提取地址绑定。",
+        "highlights": [
+          "以太坊升级将不再支持旧版 0x00 质押凭证"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/pq-orbit-networking-making-room-for-larger-messages-with-gossipsub-plus-and-gossipsub-pushpull/26582",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-31T11:12:55.000Z",
+        "title_en": "PQ-Orbit networking: making room for larger messages with Gossipsub-Plus and Gossipsub-PushPull",
+        "title_zh": "面向抗量子签名的 Gossipsub 扩展网络传输优化方案",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "底层协议研究",
+        "summary": "针对抗量子（PQ）签名体积增大导致 Gossipsub 协议开销过高的瓶颈，研究者提出 Gossipsub-Plus 与 Gossipsub-PushPull 扩展方案。测试表明，Gossipsub-Plus 可使家庭节点平均减少 36% 至 58% 的重复区块接收。",
+        "highlights": [
+          "Gossipsub-Plus 在测试网减少 36%-58% 冗余区块接收",
+          "向下兼容现有节点，解决抗量子签名带来的带宽瓶颈"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/protocol-enforced-account-spending-limits/31046",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-30T17:53:43.000Z",
+        "title_en": "Protocol-Enforced Account Spending Limits",
+        "title_zh": "开发者提案在以太坊协议层实现原生账户支出限制机制",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "账户安全",
+        "summary": "旨在解决私钥泄露导致资产一次性清空的风险，研究人员提案在以太坊底层（ETH 资产及账户层）引入原生的支出限制与恢复机制，并已在 Geth 分叉中完成原型验证及形式化建模。",
+        "highlights": [
+          "在以太坊底层增加原生支出限制与防盗恢复",
+          "已在 Geth 客户端完成原型开发与验证"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/activation-for-dual-nature-token-pairs/31059",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-31T00:37:39.000Z",
+        "title_en": "Activation for Dual Nature Token Pairs",
+        "title_zh": "Ethereum Magicians 讨论 ERC-7631 扩展提案：支持双重特性代币对的「激活」功能",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "ERC 标准",
+        "summary": "该提案对 ERC-7631（绑定 ERC-20 与 ERC-721 的双重特性代币）进行扩展，允许持有者通过销毁特定 NFT 对应的 ERC-20 代币来「激活」该 NFT，同时保留或永久放弃未来赎回代币的权利。",
+        "highlights": [
+          "拓展 ERC-7631 双重特性代币机制",
+          "允许销毁 ERC-20 激活并锁定特定 NFT"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/eip-8591-system-registry/31051",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-30T22:36:36.000Z",
+        "title_en": "EIP-8591: System Registry",
+        "title_zh": "以太坊社区就 EIP-8591 系统注册表（System Registry）展开讨论",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "EIP 提案",
+        "summary": "EIP-8591 提案旨在规范以太坊的系统注册表（System Registry），涵盖注册表部署地址、账户前置状态（prestate）以及初始消费者权限分配等底层规范细则。",
+        "highlights": [
+          "规范以太坊系统注册表部署与权限分配",
+          "明确账户前置状态与消费者授权细则"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/should-an-erc-7540-claim-job-stop-if-another-operator-has-already-claimed/31043",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-30T16:57:50.000Z",
+        "title_en": "Should an ERC-7540 claim job stop if another operator has already claimed?",
+        "title_zh": "针对 ERC-7540 异动清算中多 Operator 提款逻辑的探讨",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "协议标准讨论",
+        "summary": "开发者在 Ethereum Magicians 讨论 ERC-7540（异步 Vault）标准中 Keeper 提取头寸时的竞争条件问题。文章探讨了在多 Operator 场景下，如何避免重复索取及如何精确检测状态变化。",
+        "highlights": [
+          "探讨 ERC-7540 异步金库头寸提取逻辑",
+          "防范多 Operator 机制下的竞态与状态异常"
+        ]
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/pq-el-breakout-2-january-5-2027/31044",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-30T17:44:43.000Z",
+        "title_en": "PQ-EL Breakout #2, January 5, 2027",
+        "title_zh": "以太坊 Magicians 探讨后量子执行层与后量子账户架构",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "后量子密码",
+        "summary": "以太坊社区围绕后量子执行层（PQ-EL）展开专项研讨，核心议题聚焦于后量子账户（PQ Accounts）的设计与实现，旨在为以太坊底层密码学升级至抗量子攻击奠定技术架构基础。",
+        "highlights": [
+          "聚焦后量子账户（PQ Accounts）架构设计",
+          "探索以太坊底层抗量子密码学升级路径"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/regulation/blumenthal-presses-polymarket-over-cuba-strike-bets",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-31T15:49:57.000Z",
+        "title_en": "Blumenthal Presses Polymarket Over Cuba Strike Bets",
+        "title_zh": "美参议员就古巴预测事件质询 Polymarket 合规记录",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管调查",
+        "summary": "美国参议员 Richard Blumenthal 向预测市场 Polymarket 发函，质询其是否冻结了针对古巴事件的可疑交易收益、是否保留完整记录并向执法部门报告，要求其说明反洗钱合规情况。",
+        "highlights": [
+          "美参议员就可疑交易针对 Polymarket 发起合规质询"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/converge/regulation/dec-31-was-a-target-for-ending-the-fed-s-account-pause",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-31T15:42:54.000Z",
+        "title_en": "Dec. 31 Was a Target for Ending the Fed’s Account Pause",
+        "title_zh": "美联储评估结束新型机构结算主账户暂停申请政策",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管政策",
+        "summary": "美联储此前将 12 月 31 日设为结束针对加密机构等新型金融实体的主账户申请暂停期的目标窗口。目前美联储要求地方联储推迟审核受严查机构，并同步开发有限支付账户试点。",
+        "highlights": [
+          "美联储评估结束加密机构主账户申请暂停期"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-31T07:42:59.000Z",
+        "title_en": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
+        "title_zh": "美国 NSA 发布补充通知：敦促加速向抗量子密码算法迁移",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管与安全标准",
+        "summary": "美国国家安全局（NSA）发布后续通告，再次强调传统椭圆曲线加密算法在量子计算威胁下的脆弱性，要求相关机构与基础设施以更高的紧迫感加速向抗量子密码学（PQC）算法迁移。",
+        "highlights": [
+          "NSA 警示椭圆曲线算法风险，要求加速 PQC 迁移",
+          "应对量子计算威胁，推动基础设施加密标准升级"
+        ]
+      },
+      {
+        "url": "https://www.trmlabs.com/resources/blog/december-2026-product-and-blockchain-intelligence-releases",
+        "source_name": "TRM Labs",
+        "source_group": "安全机构",
+        "published_at": "2026-12-30T18:17:38.000Z",
+        "title_en": "December 2026 Product Releases | TRM Labs",
+        "title_zh": "TRM Labs 发布 2026 年 12 月产品更新：新增数字资产风险与 Canton 网络风险分析",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "风控设施",
+        "summary": "TRM Labs 发布 12 月更新，新增数字资产风险评估模块、制裁政权分类、基于 UI 和 CSV 的规则测试工具，并首次支持在 Canton 区块链上对私有 USDC 进行风险识别。",
+        "highlights": [
+          "新增数字资产与制裁政权风险分类工具",
+          "支持 Canton 链上私有 USDC 的风险监控"
+        ]
+      },
+      {
+        "url": "https://www.trmlabs.com/resources/blog/onchain-payment-resiliency",
+        "source_name": "TRM Labs",
+        "source_group": "安全机构",
+        "published_at": "2026-12-30T16:23:25.000Z",
+        "title_en": "How Banks Can Build Payment Resiliency Into Stablecoin Infrastructure | TRM Labs",
+        "title_zh": "TRM Labs：银行如何构建兼顾反洗钱风控的稳定币支付韧性架构",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "稳定币风控",
+        "summary": "TRM Labs 针对金融机构发布指南，阐述银行在引入稳定币支付基础设施时，如何设计支付韧性与备用路由机制。报告强调在网络宕机或异常故障期间，仍需持续维持金融犯罪防护与反洗钱合规监控。",
+        "highlights": [
+          "指导银行构建稳定币支付冗余与备用路由",
+          "保障极端故障下的金融犯罪与反洗钱监控"
+        ]
+      }
+    ],
+    "filtered_items": [
+      {
+        "url": "https://thedefiant.io/frontier/technology/trump-signs-nasa-law-directing-work-on-a-moon-base",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-31T15:39:02.000Z",
+        "title_en": "Trump Signs NASA Law Directing Work on a Moon Base",
+        "title_zh": "Trump Signs NASA Law Directing Work on a Moon Base",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "NASA must prioritize putting the first pieces of a lunar outpost on the Moon by the end of 2030. The law does not appropriate money for construction.",
+        "highlights": [],
+        "discard_reason": "该新闻属于 NASA 航天工程立法，与区块链及 Web3 行业无关。"
+      },
+      {
+        "url": "https://ethereum-magicians.org/t/k-star-name-for-consensus-layer-upgrade/31074",
+        "source_name": "Ethereum Magicians",
+        "source_group": "协议研究",
+        "published_at": "2026-12-31T05:33:52.000Z",
+        "title_en": "K-star name for Consensus Layer upgrade",
+        "title_zh": "K-star name for Consensus Layer upgrade",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "A K-star name is needed for the Consensus Layer upgrade after the J-star upgrade. The consensus layer uses star names for upgrades whilst the execution layer uses Devcon cities. See: Post-Merge Network Upgrade Naming Schemes Recent upgrade ",
+        "highlights": [],
+        "discard_reason": "仅涉及以太坊升级命名讨论，缺乏实质性技术设计或安全信息量。"
+      },
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-30T22:31:02.000Z",
+        "title_en": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
+        "title_zh": "加密市场 2027 年展望：比特币复苏与 6000 亿美元稳定币市场",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "市场预测",
+        "summary": "Crypto heads into 2027 with hopes of a market recovery and a focus on real-world adoption.",
+        "highlights": [],
+        "discard_reason": "包含纯市场预测与行情分析，缺乏具体技术或安全实质信息。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2027-01-01T00:06:05.851Z"
+  }
+}
