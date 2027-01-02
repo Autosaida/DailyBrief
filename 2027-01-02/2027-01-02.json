@@ -1,0 +1,285 @@
+{
+  "date": "2027-01-02",
+  "model": "openai-gemini-3.6-flash",
+  "generated_at": "2027-01-02T00:05:25.710Z",
+  "arxiv": {
+    "date": "2027-01-02",
+    "query_date": "2027-01-01",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "total_fetched": 1,
+    "kept_count": 1,
+    "filtered_count": 0,
+    "papers": [
+      {
+        "url": "https://arxiv.org/abs/2612.50696",
+        "arxiv_id": "2612.50696",
+        "pdf_url": "https://arxiv.org/pdf/2612.50696",
+        "title_en": "Why Satoshi was a GPU miner",
+        "title_zh": "中本聪为何是 GPU 矿工：早期比特币区块的硬件指纹取证分析",
+        "authors": [
+          "Timo Hanke"
+        ],
+        "categories": [
+          "cs.CR"
+        ],
+        "published_at": "2026-12-31T00:00:00.000Z",
+        "version": "v1",
+        "is_update": false,
+        "created_date": "2026-12-31",
+        "updated_date": "2026-12-31",
+        "comment": "16 pages, 11 figures, 3 tables",
+        "keep": true,
+        "topic": "区块链历史数据取证",
+        "summary": "针对中本聪在比特币创世初期挖出约 110 万枚比特币的历史现象，该研究通过对早期比特币区块中嵌入的 Nonce 与时间戳数据进行深度取证分析，证实当时有 5 块 GPU 被用于挖矿，峰值总算力超过 70 MH/s。研究进一步精确定位出挖矿芯片为 GeForce 9600 GT 中的 Nvidia G94，且挖矿程序基于 CUDA 编写，为归因中本聪早期挖矿行为提供了关键的硬件指纹证据。",
+        "highlights": [
+          "证实中本聪早期使用了 5 块 GeForce 9600 GT GPU",
+          "推断挖矿程序由 CUDA 编写且峰值算力达 70 MH/s",
+          "基于区块 Nonce 与时间戳成功复原早期挖矿硬件指纹"
+        ]
+      }
+    ],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2027-01-02T00:04:38.948Z"
+  },
+  "venues": {
+    "date": "2027-01-02",
+    "query_date": "2027-01-01",
+    "keywords": [
+      "blockchain",
+      "smart contract",
+      "defi"
+    ],
+    "venue_count": 68,
+    "total_fetched": 1,
+    "kept_count": 1,
+    "filtered_count": 0,
+    "papers": [
+      {
+        "url": "https://doi.org/10.1109/tdsc.2026.3769381",
+        "doi": "https://doi.org/10.1109/tdsc.2026.3769381",
+        "title_en": "A Publicly Verifiable EVM-Based Smart Contract Cross-Language Implementation Scheme for Polynomial Calculation",
+        "authors": [
+          "Yunhua He (North China University of Technology)",
+          "Yuhang Cheng (North China University of Technology)",
+          "Bin Wu (Chinese Academy of Sciences)",
+          "Ke Xiao (North China University of Technology)",
+          "Chao Wang (North China University of Technology)",
+          "Xiuzhen Cheng (George Washington University)"
+        ],
+        "venue_abbr": "TDSC",
+        "venue_name": "IEEE Transactions on Dependable and Secure Computing",
+        "venue_tier": "CCF-A",
+        "pub_date": "2026-01-01",
+        "created_date": "2027-01-01",
+        "title_zh": "基于EVM的公开可验证多项式计算智能合约跨语言实现方案",
+        "keep": true,
+        "topic": "EVM智能合约跨语言计算",
+        "summary": "针对以太坊虚拟机（EVM）在链上进行高开销多项式计算时面临的资源限制与Gas成本过高问题，提出一种支持公开验证的智能合约跨语言实现方案。该方案将复杂的多项式计算逻辑下沉至更高效的非Solidity语言实现，同时在EVM链上保证计算结果的公开可验证性，为链上复杂数学运算开辟了兼顾执行效率与去中心化验证的新途径。",
+        "highlights": [
+          "提出基于EVM的公开可验证多项式计算跨语言方案",
+          "有效降低复杂数学运算在链上执行的Gas成本与计算开销"
+        ]
+      }
+    ],
+    "filtered_papers": [],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2027-01-02T00:04:44.437Z"
+  },
+  "news": {
+    "date": "2027-01-02",
+    "query_date": "2027-01-01",
+    "source_count": 21,
+    "total_fetched": 12,
+    "kept_count": 5,
+    "filtered_count": 7,
+    "items": [
+      {
+        "url": "https://ethresear.ch/t/how-much-of-l1-reaches-the-pairing-precompiles-a-one-week-sample/26586",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2027-01-01T00:09:22.000Z",
+        "title_en": "How much of L1 reaches the pairing precompiles? A one-week sample",
+        "title_zh": "以太坊 L1 配对预编译使用情况采样分析",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "密码学与协议",
+        "summary": "基于以太坊基金会近期对 BN254 配对密码学安全警示，研究人员对以太坊 L1 链上数据开展采样调取，评估涉及配对预编译调用的交易占比与合约层级，为后续抗量子或零知识证明密码学替代方案升级提供数据支撑。",
+        "highlights": [
+          "评估 BN254 预编译调用的链上实际使用占比",
+          "为以太坊密码学组件升级提供真实链上数据"
+        ]
+      },
+      {
+        "url": "https://ethresear.ch/t/a-build-receipt-for-go-ethereum-v1-17-12/26585",
+        "source_name": "ethresear.ch",
+        "source_group": "协议研究",
+        "published_at": "2026-12-31T16:25:54.000Z",
+        "title_en": "A build receipt for go-ethereum v1.17.12",
+        "title_zh": "Go-Ethereum v1.17.12 可重复构建验证分析",
+        "keep": true,
+        "section": "安全与协议研究",
+        "topic": "客户端安全",
+        "summary": "研究人员针对 Geth v1.17.12 发布了构建收据与哈希校验数据，验证源码 Commit、Go 编译器及生成二进制文件之间的映射关系，旨在推动以太坊客户端软供应链安全与链下构建确定性。",
+        "highlights": [
+          "提供 Geth v1.17.12 版本的构建收据校验",
+          "推进以太坊客户端可重复构建与供应链安全"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2027-01-01T15:01:02.000Z",
+        "title_en": "Prediction market mania: Where do they go from here?",
+        "title_zh": "加密预测市场交易量创历史新高，面临监管争议与流动性瓶颈",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "预测市场",
+        "summary": "随着加密预测市场在过去一年交易量与投资者关注度创下历史新高，该板块展现出强劲增长势头。然而，行业依然面临多地监管机构的合法性审查争议，以及部分长尾市场的流动性不足问题，未来合规与流动性深度的突破将成为发展关键。",
+        "highlights": [
+          "预测市场交易量创下历史新高",
+          "监管合规与流动性问题依然存在"
+        ]
+      },
+      {
+        "url": "https://thedefiant.io/news/regulation/romania-gives-asf-crypto-licensing-powers-under-mica",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2027-01-01T14:59:51.000Z",
+        "title_en": "Romania Gives ASF Crypto Licensing Powers Under MiCA",
+        "title_zh": "罗马尼亚根据欧盟 MiCA 法案授权 ASF 负责加密资产服务商发牌管理",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "MiCA监管",
+        "summary": "罗马尼亚政府发布紧急政令，于12月31日正式生效，正式授权金融监管局（ASF）作为该国根据欧盟 MiCA 框架监管加密资产服务提供商（CASP）的主管机关。相关的行政制裁与新增刑事处罚规定将于政令发布30天后全面生效。",
+        "highlights": [
+          "ASF 获授权负责 MiCA 框架下的加密牌照发放",
+          "相关行政与刑事处罚将于公布30天后生效"
+        ]
+      },
+      {
+        "url": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-31T17:41:02.000Z",
+        "title_en": "Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba",
+        "title_zh": "美国参议员就涉嫌内幕交易质询 Polymarket 首席执行官",
+        "keep": true,
+        "section": "行业与监管动态",
+        "topic": "监管动态",
+        "summary": "美国参议员就美军对古巴发起打击前的多笔可疑预测下注，向 Polymarket 首席执行官提出质询，批评该预测市场平台已成为内幕交易的高风险温床，显示去中心化预测平台正面临更严格的政府合规审查。",
+        "highlights": [
+          "参议员指责 Polymarket 涉及军事行动前内幕交易",
+          "去中心化预测市场面临的合规审查压力进一步升级"
+        ]
+      }
+    ],
+    "filtered_items": [
+      {
+        "url": "https://thedefiant.io/frontier/ai/openai-details-an-agent-s-unreported-training-data-cut",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2027-01-01T15:08:29.000Z",
+        "title_en": "OpenAI Details an Agent’s Unreported Training Data Cut",
+        "title_zh": "OpenAI Details an Agent’s Unreported Training Data Cut",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "In its review of internal research, OpenAI found that Codex mentioned just under half of the more consequential research design decisions it examined in the agent’s final answers.",
+        "highlights": [],
+        "discard_reason": "纯 Web2 AI 模型训练细节讨论，缺乏区块链或 Web3 领域实质关联。"
+      },
+      {
+        "url": "https://thedefiant.io/frontier/ai/yann-lecun-cites-research-constraints-in-meta-exit",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2027-01-01T14:51:11.000Z",
+        "title_en": "Yann LeCun Cites Research Constraints in Meta Exit",
+        "title_zh": "Yann LeCun Cites Research Constraints in Meta Exit",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Meta’s former chief AI scientist says its research lab moved to disband a robotics group and put limits on publishing and open-source releases.",
+        "highlights": [],
+        "discard_reason": "纯 Web2 AI 高管离职与研究政策调整新闻，缺乏区块链生态关联。"
+      },
+      {
+        "url": "https://thedefiant.io/frontier/regulation/washington-requires-hourly-ai-companion-notices-for-minors",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2027-01-01T14:16:20.000Z",
+        "title_en": "Washington Requires Hourly AI Companion Notices for Minors",
+        "title_zh": "Washington Requires Hourly AI Companion Notices for Minors",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "The law also requires operators to take reasonable steps to prevent bots from claiming to be human, even when users ask.",
+        "highlights": [],
+        "discard_reason": "纯传统 AI 聊天机器人州立保护规定，不属于加密货币与 Web3 领域。"
+      },
+      {
+        "url": "https://thedefiant.io/frontier/regulation/california-s-ai-workplace-surveillance-limits-take-effect",
+        "source_name": "The Defiant",
+        "source_group": "行业快讯",
+        "published_at": "2027-01-01T14:01:37.000Z",
+        "title_en": "California’s AI Workplace Surveillance Limits Take Effect",
+        "title_zh": "California’s AI Workplace Surveillance Limits Take Effect",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "The law restricts employers’ use of AI-enabled workplace surveillance tools to infer employees’ emotions or collect neural data. The scope of its safety exception is unsettled.",
+        "highlights": [],
+        "discard_reason": "传统企业劳动监管与 AI 监控限制规则，无区块链或安全实质信息。"
+      },
+      {
+        "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-31T22:32:13.000Z",
+        "title_en": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+        "title_zh": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Prediction markets accounted for 27% of crypto venture funding in 2026, according to The Block Pro data dashboard.",
+        "highlights": [],
+        "discard_reason": "纯属行业年度融资与市场统计数据，缺乏实质性技术或安全研判。"
+      },
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-31T19:31:02.000Z",
+        "title_en": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
+        "title_zh": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "Crypto stocks had a rough 2026. MSTR fell 60% and COIN 58%, while Riot gained on AI data center deals. GEMI and XXII dropped over 90%.",
+        "highlights": [],
+        "discard_reason": "该内容纯属美股加密相关概念股的行情盘点，缺乏技术与安全价值。"
+      },
+      {
+        "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+        "source_name": "The Block",
+        "source_group": "行业快讯",
+        "published_at": "2026-12-31T19:01:38.000Z",
+        "title_en": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+        "title_zh": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+        "keep": false,
+        "section": "行业与监管动态",
+        "topic": "快讯",
+        "summary": "CryptoQuant's downside, base, and upside estimates for bitcoin's 2027 high are $74,000, $84,000, and $99,000.",
+        "highlights": [],
+        "discard_reason": "该内容属于比特币价格分析与预测，符合去噪标准中的价格预测范畴。"
+      }
+    ],
+    "model": "openai-gemini-3.6-flash",
+    "generated_at": "2027-01-02T00:05:25.710Z"
+  }
+}

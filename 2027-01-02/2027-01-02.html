@@ -1,0 +1,701 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>区块链每日论文追踪 · 2027-01-02</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f7f8fa;
+    --card: #ffffff;
+    --border: #e5e7eb;
+    --text: #111827;
+    --title-en: #374151;
+    --authors: #0f766e;
+    --muted: #6b7280;
+    --accent: #2563eb;
+    --accent-soft: #eff6ff;
+    --tag-bg: #f3f4f6;
+    --notice-bg: #f0f9ff;
+    --notice-border: #bae6fd;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1117;
+      --card: #171b24;
+      --border: #262c3a;
+      --text: #f3f4f6;
+      --title-en: #d1d5db;
+      --authors: #5eead4;
+      --muted: #9ca3af;
+      --accent: #60a5fa;
+      --accent-soft: #1e293b;
+      --tag-bg: #232938;
+      --notice-bg: #112236;
+      --notice-border: #1e3a5f;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+  }
+  .wrap {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 4rem;
+  }
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 1rem;
+    padding-bottom: 1.15rem;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 1.25rem;
+  }
+  h1 {
+    margin: 0;
+    font-size: 1.65rem;
+    letter-spacing: -0.02em;
+  }
+  .subtitle {
+    margin: 0.25rem 0 0;
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+  .model-subtle {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.78rem;
+    color: var(--muted);
+    opacity: 0.78;
+    margin-left: 0.45rem;
+  }
+  .archive-link {
+    color: var(--accent);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+  }
+  .archive-link:hover { text-decoration: underline; }
+
+  /* Primary Tabs */
+  .primary-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-bottom: 1.4rem;
+  }
+  .primary-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--text);
+    border-radius: 10px;
+    padding: 0.6rem 1.1rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .primary-tab:hover { border-color: var(--accent); color: var(--accent); }
+  .primary-tab.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+  .tab-badge {
+    display: inline-block;
+    min-width: 1.4rem;
+    text-align: center;
+    padding: 0.05rem 0.45rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    background: var(--tag-bg);
+    color: var(--text);
+  }
+  .primary-tab.active .tab-badge {
+    background: rgba(255, 255, 255, 0.22);
+    color: #ffffff;
+  }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+
+  /* Secondary Venue Sub-tabs */
+  .subtab-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  .subtab-btn {
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--text);
+    border-radius: 999px;
+    padding: 0.35rem 0.85rem;
+    font-size: 0.84rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .subtab-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .subtab-btn.active {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  .stats-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-bottom: 1rem;
+  }
+  .stat-pill {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 0.3rem 0.85rem;
+    font-size: 0.84rem;
+    color: var(--muted);
+  }
+  .stat-pill strong { color: var(--text); }
+  .date-notice {
+    background: var(--notice-bg);
+    border: 1px solid var(--notice-border);
+    border-radius: 10px;
+    padding: 0.65rem 1rem;
+    font-size: 0.88rem;
+    margin-bottom: 1.35rem;
+  }
+  .date-notice code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.85em;
+  }
+  .paper-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+  }
+  .paper-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.25rem 1.35rem;
+  }
+  .paper-meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+    margin-bottom: 0.65rem;
+  }
+  .tag {
+    display: inline-block;
+    font-size: 0.78rem;
+    padding: 0.15rem 0.55rem;
+    border-radius: 6px;
+    font-weight: 500;
+  }
+  .tag-topic {
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+  .tag-new {
+    background: #dcfce7;
+    color: #166534;
+  }
+  .tag-update {
+    background: #fef3c7;
+    color: #92400e;
+  }
+  .tag-venue-ccfa {
+    background: #ede9fe;
+    color: #5b21b6;
+    font-weight: 600;
+  }
+  .tag-venue-custom {
+    background: #fce7f3;
+    color: #9d174d;
+    font-weight: 600;
+  }
+  .tag-sec-alert {
+    background: #fee2e2;
+    color: #991b1b;
+    font-weight: 600;
+  }
+  .tag-sec-research {
+    background: #e0f2fe;
+    color: #075985;
+    font-weight: 600;
+  }
+  .tag-sec-industry {
+    background: #f3f4f6;
+    color: #374151;
+    font-weight: 600;
+  }
+  @media (prefers-color-scheme: dark) {
+    .tag-new { background: #14532d; color: #86efac; }
+    .tag-update { background: #451a03; color: #fcd34d; }
+    .tag-venue-ccfa { background: #3b0764; color: #ddd6fe; }
+    .tag-venue-custom { background: #500724; color: #fbcfe8; }
+    .tag-sec-alert { background: #7f1d1d; color: #fecaca; }
+    .tag-sec-research { background: #0c4a6e; color: #bae6fd; }
+    .tag-sec-industry { background: #374151; color: #e5e7eb; }
+  }
+  .tag-cat {
+    background: var(--tag-bg);
+    color: var(--muted);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .paper-id {
+    margin-left: auto;
+    font-size: 0.78rem;
+    color: var(--muted);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .paper-title-zh {
+    margin: 0 0 0.3rem;
+    font-size: 1.12rem;
+    line-height: 1.45;
+  }
+  .paper-title-zh a {
+    color: var(--text);
+    text-decoration: none;
+  }
+  .paper-title-zh a:hover { color: var(--accent); text-decoration: underline; }
+  .paper-title-en {
+    font-size: 0.9rem;
+    color: var(--title-en);
+    font-weight: 500;
+    margin-bottom: 0.4rem;
+    line-height: 1.5;
+  }
+  .paper-authors {
+    font-size: 0.84rem;
+    color: var(--authors);
+    margin-bottom: 0.5rem;
+    line-height: 1.55;
+  }
+  .authors-label, .comment-label { font-weight: 600; }
+  .paper-comment {
+    font-size: 0.82rem;
+    color: var(--muted);
+    margin-bottom: 0.75rem;
+    line-height: 1.5;
+  }
+  .paper-summary {
+    margin: 0 0 0.75rem;
+    font-size: 0.95rem;
+  }
+  .highlights {
+    margin: 0 0 0.85rem;
+    padding-left: 1.2rem;
+    font-size: 0.88rem;
+    color: var(--muted);
+  }
+  .highlights li { margin-bottom: 0.25rem; }
+  .paper-actions {
+    display: flex;
+    gap: 0.75rem;
+    padding-top: 0.65rem;
+    border-top: 1px dashed var(--border);
+  }
+  .btn-link {
+    font-size: 0.84rem;
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .btn-link:hover { text-decoration: underline; }
+  .empty-state {
+    background: var(--card);
+    border: 1px dashed var(--border);
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  .filtered-box {
+    margin-top: 2rem;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 0.9rem 1.2rem;
+  }
+  .filtered-box summary {
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: var(--muted);
+    font-weight: 500;
+  }
+  .filtered-list {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+  .filtered-item {
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--border);
+  }
+  .filtered-head {
+    font-size: 0.92rem;
+    font-weight: 500;
+  }
+  .filtered-head a { color: var(--text); text-decoration: none; }
+  .filtered-head a:hover { color: var(--accent); text-decoration: underline; }
+  .filtered-en { font-size: 0.84rem; color: var(--title-en); margin-top: 0.15rem; }
+  .filtered-authors { font-size: 0.8rem; color: var(--authors); margin-top: 0.15rem; }
+  .filtered-reason { font-size: 0.84rem; color: var(--muted); margin-top: 0.3rem; }
+  footer {
+    margin-top: 2.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.82rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>区块链每日论文追踪</h1>
+      <p class="subtitle">2027年1月2日周六 <span class="model-subtle" title="当日生成所用大模型">· openai-gemini-3.6-flash</span></p>
+    </div>
+    <a class="archive-link" href="../archive.html">← 历史归档</a>
+  </header>
+
+  <nav class="primary-tabs" id="primaryTabs" role="tablist">
+    <button class="primary-tab active" data-tab="arxiv" role="tab" aria-selected="true">
+      arXiv 今日论文（区块链）
+      <span class="tab-badge">1</span>
+    </button>
+    <button class="primary-tab" data-tab="venues" role="tab" aria-selected="false">
+      会议 / 期刊正式发表论文
+      <span class="tab-badge">1</span>
+    </button>
+    <button class="primary-tab" data-tab="news" role="tab" aria-selected="false">
+      安全与行业快讯
+      <span class="tab-badge">5</span>
+    </button>
+  </nav>
+
+  <section class="tab-panel active" id="panel-arxiv" role="tabpanel">
+    <div class="stats-row">
+    <span class="stat-pill">检索候选 <strong>1</strong> 篇</span>
+    <span class="stat-pill">保留 <strong>1</strong> 篇</span>
+    <span class="stat-pill">去噪过滤 <strong>0</strong> 篇</span>
+    <span class="stat-pill">关键词 <strong>blockchain / smart contract / defi</strong></span>
+  </div>
+  <div class="date-notice">查询日期：<code>2027-01-01</code>（arXiv OAI-PMH <code>set=cs</code> 全量增量检索，含新投稿与版本更新）</div>
+  <div class="paper-list">
+    <article class="paper-card">
+  <div class="paper-meta-row">
+    <span class="tag tag-new">v1 新投稿</span>
+    <span class="tag tag-topic">区块链历史数据取证</span>
+    <span class="tag tag-cat">cs.CR</span>
+    <span class="paper-id">arXiv:2612.50696</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://arxiv.org/abs/2612.50696" target="_blank" rel="noopener noreferrer">中本聪为何是 GPU 矿工：早期比特币区块的硬件指纹取证分析</a>
+  </h3>
+  <div class="paper-title-en">Why Satoshi was a GPU miner</div>
+  <div class="paper-authors"><span class="authors-label">作者：</span>Timo Hanke</div>
+  <div class="paper-comment"><span class="comment-label">备注：</span>16 pages, 11 figures, 3 tables</div>
+  <p class="paper-summary">针对中本聪在比特币创世初期挖出约 110 万枚比特币的历史现象，该研究通过对早期比特币区块中嵌入的 Nonce 与时间戳数据进行深度取证分析，证实当时有 5 块 GPU 被用于挖矿，峰值总算力超过 70 MH/s。研究进一步精确定位出挖矿芯片为 GeForce 9600 GT 中的 Nvidia G94，且挖矿程序基于 CUDA 编写，为归因中本聪早期挖矿行为提供了关键的硬件指纹证据。</p>
+  <ul class="highlights"><li>证实中本聪早期使用了 5 块 GeForce 9600 GT GPU</li><li>推断挖矿程序由 CUDA 编写且峰值算力达 70 MH/s</li><li>基于区块 Nonce 与时间戳成功复原早期挖矿硬件指纹</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://arxiv.org/abs/2612.50696" target="_blank" rel="noopener noreferrer">arXiv 摘要页 ↗</a>
+    <a class="btn-link btn-pdf" href="https://arxiv.org/pdf/2612.50696" target="_blank" rel="noopener noreferrer">PDF 原文 ↗</a>
+  </div>
+</article>
+  </div>
+  
+  </section>
+
+  <section class="tab-panel" id="panel-venues" role="tabpanel">
+    <div class="stats-row">
+    <span class="stat-pill">追踪会议 / 期刊 <strong>68</strong> 个</span>
+    <span class="stat-pill">新入库候选 <strong>1</strong> 篇</span>
+    <span class="stat-pill">保留 <strong>1</strong> 篇</span>
+    <span class="stat-pill">去噪过滤 <strong>0</strong> 篇</span>
+  </div>
+  <div class="date-notice">查询 OpenAlex 入库日期：<code>2027-01-01</code></div>
+  <div class="subtab-bar" id="venueSubtabBar">
+  <button class="subtab-btn active" data-venue-filter="ALL">全部 (1)</button>
+  <button class="subtab-btn" data-venue-filter="TDSC">TDSC (1)</button>
+</div>
+  <div class="paper-list" id="venuePaperList">
+    <article class="paper-card venue-card" data-venue="TDSC">
+  <div class="paper-meta-row">
+    <span class="tag tag-venue-ccfa">TDSC · CCF-A</span>
+    <span class="tag tag-topic">EVM智能合约跨语言计算</span>
+    <span class="paper-id">2026-01-01</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://doi.org/10.1109/tdsc.2026.3769381" target="_blank" rel="noopener noreferrer">基于EVM的公开可验证多项式计算智能合约跨语言实现方案</a>
+  </h3>
+  <div class="paper-title-en">A Publicly Verifiable EVM-Based Smart Contract Cross-Language Implementation Scheme for Polynomial Calculation</div>
+  <div class="paper-authors"><span class="authors-label">作者：</span>Yunhua He (North China University of Technology), Yuhang Cheng (North China University of Technology), Bin Wu (Chinese Academy of Sciences), Ke Xiao (North China University of Technology), Chao Wang (North China University of Technology), Xiuzhen Cheng (George Washington University)</div>
+  <div class="paper-comment"><span class="comment-label">出处：</span>IEEE Transactions on Dependable and Secure Computing · 发表 2026-01-01 · 入库 2027-01-01</div>
+  <p class="paper-summary">针对以太坊虚拟机（EVM）在链上进行高开销多项式计算时面临的资源限制与Gas成本过高问题，提出一种支持公开验证的智能合约跨语言实现方案。该方案将复杂的多项式计算逻辑下沉至更高效的非Solidity语言实现，同时在EVM链上保证计算结果的公开可验证性，为链上复杂数学运算开辟了兼顾执行效率与去中心化验证的新途径。</p>
+  <ul class="highlights"><li>提出基于EVM的公开可验证多项式计算跨语言方案</li><li>有效降低复杂数学运算在链上执行的Gas成本与计算开销</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://doi.org/10.1109/tdsc.2026.3769381" target="_blank" rel="noopener noreferrer">DOI 论文页 ↗</a>
+    
+  </div>
+</article>
+  </div>
+  
+  </section>
+
+  <section class="tab-panel" id="panel-news" role="tabpanel">
+    <div class="stats-row">
+    <span class="stat-pill">监控信源 <strong>21</strong> 个</span>
+    <span class="stat-pill">前日候选 <strong>12</strong> 条</span>
+    <span class="stat-pill">保留 <strong>5</strong> 条</span>
+    <span class="stat-pill">去噪过滤 <strong>7</strong> 条</span>
+  </div>
+  <div class="date-notice">查询发布日期：<code>2027-01-01</code>（覆盖链上攻击事件、安全情报机构、核心协议研究论坛与主流行业媒体）</div>
+  <div class="subtab-bar" id="newsSubtabBar">
+  <button class="subtab-btn active" data-news-filter="ALL">全部 (5)</button>
+  <button class="subtab-btn" data-news-filter="安全与协议研究">安全与协议研究 (2)</button>
+  <button class="subtab-btn" data-news-filter="行业与监管动态">行业与监管动态 (3)</button>
+</div>
+  <div class="paper-list" id="newsItemList">
+    <article class="paper-card news-card" data-news-section="安全与协议研究">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-research">安全与协议研究</span>
+    <span class="tag tag-topic">密码学与协议</span>
+    <span class="tag tag-cat">ethresear.ch</span>
+    <span class="paper-id">2027-01-01</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://ethresear.ch/t/how-much-of-l1-reaches-the-pairing-precompiles-a-one-week-sample/26586" target="_blank" rel="noopener noreferrer">以太坊 L1 配对预编译使用情况采样分析</a>
+  </h3>
+  <div class="paper-title-en">How much of L1 reaches the pairing precompiles? A one-week sample</div>
+  <p class="paper-summary">基于以太坊基金会近期对 BN254 配对密码学安全警示，研究人员对以太坊 L1 链上数据开展采样调取，评估涉及配对预编译调用的交易占比与合约层级，为后续抗量子或零知识证明密码学替代方案升级提供数据支撑。</p>
+  <ul class="highlights"><li>评估 BN254 预编译调用的链上实际使用占比</li><li>为以太坊密码学组件升级提供真实链上数据</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://ethresear.ch/t/how-much-of-l1-reaches-the-pairing-precompiles-a-one-week-sample/26586" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="安全与协议研究">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-research">安全与协议研究</span>
+    <span class="tag tag-topic">客户端安全</span>
+    <span class="tag tag-cat">ethresear.ch</span>
+    <span class="paper-id">2026-12-31</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://ethresear.ch/t/a-build-receipt-for-go-ethereum-v1-17-12/26585" target="_blank" rel="noopener noreferrer">Go-Ethereum v1.17.12 可重复构建验证分析</a>
+  </h3>
+  <div class="paper-title-en">A build receipt for go-ethereum v1.17.12</div>
+  <p class="paper-summary">研究人员针对 Geth v1.17.12 发布了构建收据与哈希校验数据，验证源码 Commit、Go 编译器及生成二进制文件之间的映射关系，旨在推动以太坊客户端软供应链安全与链下构建确定性。</p>
+  <ul class="highlights"><li>提供 Geth v1.17.12 版本的构建收据校验</li><li>推进以太坊客户端可重复构建与供应链安全</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://ethresear.ch/t/a-build-receipt-for-go-ethereum-v1-17-12/26585" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="行业与监管动态">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-industry">行业与监管动态</span>
+    <span class="tag tag-topic">预测市场</span>
+    <span class="tag tag-cat">The Block</span>
+    <span class="paper-id">2027-01-01</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911" target="_blank" rel="noopener noreferrer">加密预测市场交易量创历史新高，面临监管争议与流动性瓶颈</a>
+  </h3>
+  <div class="paper-title-en">Prediction market mania: Where do they go from here?</div>
+  <p class="paper-summary">随着加密预测市场在过去一年交易量与投资者关注度创下历史新高，该板块展现出强劲增长势头。然而，行业依然面临多地监管机构的合法性审查争议，以及部分长尾市场的流动性不足问题，未来合规与流动性深度的突破将成为发展关键。</p>
+  <ul class="highlights"><li>预测市场交易量创下历史新高</li><li>监管合规与流动性问题依然存在</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="行业与监管动态">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-industry">行业与监管动态</span>
+    <span class="tag tag-topic">MiCA监管</span>
+    <span class="tag tag-cat">The Defiant</span>
+    <span class="paper-id">2027-01-01</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://thedefiant.io/news/regulation/romania-gives-asf-crypto-licensing-powers-under-mica" target="_blank" rel="noopener noreferrer">罗马尼亚根据欧盟 MiCA 法案授权 ASF 负责加密资产服务商发牌管理</a>
+  </h3>
+  <div class="paper-title-en">Romania Gives ASF Crypto Licensing Powers Under MiCA</div>
+  <p class="paper-summary">罗马尼亚政府发布紧急政令，于12月31日正式生效，正式授权金融监管局（ASF）作为该国根据欧盟 MiCA 框架监管加密资产服务提供商（CASP）的主管机关。相关的行政制裁与新增刑事处罚规定将于政令发布30天后全面生效。</p>
+  <ul class="highlights"><li>ASF 获授权负责 MiCA 框架下的加密牌照发放</li><li>相关行政与刑事处罚将于公布30天后生效</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://thedefiant.io/news/regulation/romania-gives-asf-crypto-licensing-powers-under-mica" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+<article class="paper-card news-card" data-news-section="行业与监管动态">
+  <div class="paper-meta-row">
+    <span class="tag tag-sec-industry">行业与监管动态</span>
+    <span class="tag tag-topic">监管动态</span>
+    <span class="tag tag-cat">The Block</span>
+    <span class="paper-id">2026-12-31</span>
+  </div>
+  <h3 class="paper-title-zh">
+    <a href="https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102" target="_blank" rel="noopener noreferrer">美国参议员就涉嫌内幕交易质询 Polymarket 首席执行官</a>
+  </h3>
+  <div class="paper-title-en">Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba</div>
+  <p class="paper-summary">美国参议员就美军对古巴发起打击前的多笔可疑预测下注，向 Polymarket 首席执行官提出质询，批评该预测市场平台已成为内幕交易的高风险温床，显示去中心化预测平台正面临更严格的政府合规审查。</p>
+  <ul class="highlights"><li>参议员指责 Polymarket 涉及军事行动前内幕交易</li><li>去中心化预测市场面临的合规审查压力进一步升级</li></ul>
+  <div class="paper-actions">
+    <a class="btn-link" href="https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+  </div>
+</article>
+  </div>
+  <details class="filtered-box">
+  <summary>已去噪过滤论文（7 篇）— 点击展开复查</summary>
+  <ul class="filtered-list">
+<li class="filtered-item">
+  <div class="filtered-head">
+    <span class="tag tag-cat" style="margin-right:0.4rem">The Defiant</span>
+    <a href="https://thedefiant.io/frontier/ai/openai-details-an-agent-s-unreported-training-data-cut" target="_blank" rel="noopener noreferrer">OpenAI Details an Agent’s Unreported Training Data Cut</a>
+  </div>
+  <div class="filtered-en">OpenAI Details an Agent’s Unreported Training Data Cut</div>
+  
+  <div class="filtered-reason">去噪原因：纯 Web2 AI 模型训练细节讨论，缺乏区块链或 Web3 领域实质关联。</div>
+</li>
+<li class="filtered-item">
+  <div class="filtered-head">
+    <span class="tag tag-cat" style="margin-right:0.4rem">The Defiant</span>
+    <a href="https://thedefiant.io/frontier/ai/yann-lecun-cites-research-constraints-in-meta-exit" target="_blank" rel="noopener noreferrer">Yann LeCun Cites Research Constraints in Meta Exit</a>
+  </div>
+  <div class="filtered-en">Yann LeCun Cites Research Constraints in Meta Exit</div>
+  
+  <div class="filtered-reason">去噪原因：纯 Web2 AI 高管离职与研究政策调整新闻，缺乏区块链生态关联。</div>
+</li>
+<li class="filtered-item">
+  <div class="filtered-head">
+    <span class="tag tag-cat" style="margin-right:0.4rem">The Defiant</span>
+    <a href="https://thedefiant.io/frontier/regulation/washington-requires-hourly-ai-companion-notices-for-minors" target="_blank" rel="noopener noreferrer">Washington Requires Hourly AI Companion Notices for Minors</a>
+  </div>
+  <div class="filtered-en">Washington Requires Hourly AI Companion Notices for Minors</div>
+  
+  <div class="filtered-reason">去噪原因：纯传统 AI 聊天机器人州立保护规定，不属于加密货币与 Web3 领域。</div>
+</li>
+<li class="filtered-item">
+  <div class="filtered-head">
+    <span class="tag tag-cat" style="margin-right:0.4rem">The Defiant</span>
+    <a href="https://thedefiant.io/frontier/regulation/california-s-ai-workplace-surveillance-limits-take-effect" target="_blank" rel="noopener noreferrer">California’s AI Workplace Surveillance Limits Take Effect</a>
+  </div>
+  <div class="filtered-en">California’s AI Workplace Surveillance Limits Take Effect</div>
+  
+  <div class="filtered-reason">去噪原因：传统企业劳动监管与 AI 监控限制规则，无区块链或安全实质信息。</div>
+</li>
+<li class="filtered-item">
+  <div class="filtered-head">
+    <span class="tag tag-cat" style="margin-right:0.4rem">The Block</span>
+    <a href="https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118" target="_blank" rel="noopener noreferrer">Crypto VC funding fell 40% in 2026, with fewer but larger deals</a>
+  </div>
+  <div class="filtered-en">Crypto VC funding fell 40% in 2026, with fewer but larger deals</div>
+  
+  <div class="filtered-reason">去噪原因：纯属行业年度融资与市场统计数据，缺乏实质性技术或安全研判。</div>
+</li>
+<li class="filtered-item">
+  <div class="filtered-head">
+    <span class="tag tag-cat" style="margin-right:0.4rem">The Block</span>
+    <a href="https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332" target="_blank" rel="noopener noreferrer">Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide</a>
+  </div>
+  <div class="filtered-en">Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide</div>
+  
+  <div class="filtered-reason">去噪原因：该内容纯属美股加密相关概念股的行情盘点，缺乏技术与安全价值。</div>
+</li>
+<li class="filtered-item">
+  <div class="filtered-head">
+    <span class="tag tag-cat" style="margin-right:0.4rem">The Block</span>
+    <a href="https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106" target="_blank" rel="noopener noreferrer">CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments</a>
+  </div>
+  <div class="filtered-en">CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments</div>
+  
+  <div class="filtered-reason">去噪原因：该内容属于比特币价格分析与预测，符合去噪标准中的价格预测范畴。</div>
+</li>
+  </ul>
+</details>
+  </section>
+
+  <footer>
+    <span>数据来源：arXiv OAI-PMH · OpenAlex · 安全机构与行业 RSS · 仅作研究摘要与去噪参考</span>
+    <span>模型：openai-gemini-3.6-flash</span>
+  </footer>
+</div>
+
+<script>
+(function() {
+  const primaryBar = document.getElementById("primaryTabs");
+  if (primaryBar) {
+    const tabs = primaryBar.querySelectorAll(".primary-tab");
+    const panels = document.querySelectorAll(".tab-panel");
+    primaryBar.addEventListener("click", (e) => {
+      const btn = e.target.closest(".primary-tab");
+      if (!btn) return;
+      const target = btn.getAttribute("data-tab");
+      tabs.forEach((t) => {
+        const active = t === btn;
+        t.classList.toggle("active", active);
+        t.setAttribute("aria-selected", String(active));
+      });
+      panels.forEach((p) => {
+        p.classList.toggle("active", p.id === "panel-" + target);
+      });
+    });
+  }
+
+  const subBar = document.getElementById("venueSubtabBar");
+  if (subBar) {
+    const btns = subBar.querySelectorAll(".subtab-btn");
+    const cards = document.querySelectorAll(".venue-card");
+    subBar.addEventListener("click", (e) => {
+      const btn = e.target.closest(".subtab-btn");
+      if (!btn) return;
+      const filter = btn.getAttribute("data-venue-filter");
+      btns.forEach((b) => b.classList.toggle("active", b === btn));
+      cards.forEach((c) => {
+        const show = filter === "ALL" || c.getAttribute("data-venue") === filter;
+        c.style.display = show ? "" : "none";
+      });
+    });
+  }
+  const newsSubBar = document.getElementById("newsSubtabBar");
+  if (newsSubBar) {
+    const btns = newsSubBar.querySelectorAll(".subtab-btn");
+    const cards = document.querySelectorAll(".news-card");
+    newsSubBar.addEventListener("click", (e) => {
+      const btn = e.target.closest(".subtab-btn");
+      if (!btn) return;
+      const filter = btn.getAttribute("data-news-filter");
+      btns.forEach((b) => b.classList.toggle("active", b === btn));
+      cards.forEach((c) => {
+        const show = filter === "ALL" || c.getAttribute("data-news-section") === filter;
+        c.style.display = show ? "" : "none";
+      });
+    });
+  }
+})();
+</script>
+</body>
+</html>
